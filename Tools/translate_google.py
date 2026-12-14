@@ -8,9 +8,11 @@ def main():
     target = pathlib.Path(args.cache); target.parent.mkdir(parents=True, exist_ok=True); done = {}
     if target.exists():
         for line in target.read_text(encoding="utf-8").splitlines():
-            try: r = json.loads(line); done[r["key"]] = r
+            try:
+                r = json.loads(line)
+                if r.get("translation"): done[r["key"]] = r
             except Exception: pass
-    records = [json.loads(line) for line in pathlib.Path(args.wordlist).read_text(encoding="utf-8").splitlines()]
+    records = [json.loads(line) for line in pathlib.Path(args.wordlist).read_text(encoding="utf-8").splitlines() if line.strip()]
     records = [r for r in records if r["key"] not in done]; records = records[:args.limit] if args.limit else records
     lock = threading.Lock(); rate = threading.Lock(); next_start = [0.0]; count = [len(done)]
     def throttle():

@@ -14,8 +14,12 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.13"
+      - name: Install Lua
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq lua5.4
       - name: Bounded Lua chunks support incremental imports
         run: python3 Tools/test_dictionary_chunks.py
+      - name: Incremental translation offline test (real Lua calls, retry, append-only merge)
+        run: python3 Tools/test_translate_incremental.py --lua lua5.4
       - name: No unmarked curator-confirmed proper names
         # Exits 1 if any word==translation + proper-shape entry with a
         # curator note (proper/npc/creature/place/faction) still lacks
