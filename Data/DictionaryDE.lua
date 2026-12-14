@@ -143076,3 +143076,6967 @@ WordHunterWoW_Dictionary_DE["übungskanone"] = { word = "Übungskanone", transla
 WordHunterWoW_Dictionary_DE["ünderer"] = { word = "ünderer", translation = "other", note = "" }
 WordHunterWoW_Dictionary_DE["ündige"] = { word = "ündige", translation = "sin", note = "" }
 end)()
+
+-- Incremental public-corpus vocabulary; existing entries above remain byte-for-byte unchanged.
+;(function()
+WordHunterWoW_Dictionary_DE["aamelia"] = { word = "Aamelia", translation = "Aamelia", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["aana"] = { word = "Aana", translation = "Aana", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["aanders"] = { word = "Aanders", translation = "Aanders", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["adaegus"] = { word = "Adaegus", translation = "Adaegus", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["aetheen"] = { word = "Aetheen", translation = "Aetheen", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["afrasa"] = { word = "Afrasa", translation = "Afrasa", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["ahnzon"] = { word = "Ahnzon", translation = "Ahnzon", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["ailith"] = { word = "Ailith", translation = "Ailith", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["aisarra"] = { word = "Aisarra", translation = "Aisarra", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["al'dalil"] = { word = "Al'dalil", translation = "Al'dalil", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["ala'ro"] = { word = "Ala'ro", translation = "Ala'ro", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["alvarion"] = { word = "Alvarion", translation = "Alvarion", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["amanitar"] = { word = "Amanitar", translation = "Amanitar", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["andros"] = { word = "Andros", translation = "Andros", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["anhuur"] = { word = "Anhuur", translation = "Anhuur", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["anraphet"] = { word = "Anraphet", translation = "Anraphet", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["antu'suls"] = { word = "Antu'suls", translation = "Antu'suls", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["anub'esset"] = { word = "Anub'esset", translation = "Anub'esset", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["anub'shiah"] = { word = "Anub'shiah", translation = "Anub'shiah", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["anund"] = { word = "Anund", translation = "Anund", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["ar'lia"] = { word = "Ar'lia", translation = "Ar'lia", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["archimtiros"] = { word = "Archimtiros", translation = "Archimtiros", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["argaloth"] = { word = "Argaloth", translation = "Argaloth", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["arlokk"] = { word = "Arlokk", translation = "Arlokk", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["aryn"] = { word = "Aryn", translation = "Aryn", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["astra"] = { word = "Astra", translation = "Astra", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["atal'alarions"] = { word = "Atal'alarions", translation = "Atal'alarions", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["atun"] = { word = "Atun", translation = "Atun", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["auebry"] = { word = "Auebry", translation = "Auebry", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["augh"] = { word = "Augh", translation = "Augh", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["ayamiss"] = { word = "Ayamiss", translation = "Ayamiss", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["azoras"] = { word = "Azoras", translation = "Azoras", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["azshari"] = { word = "Azshari", translation = "Azshari", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["ba'so"] = { word = "Ba'so", translation = "Ba'so", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["barim"] = { word = "Barim", translation = "Barim", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["barthilas"] = { word = "Barthilas", translation = "Barthilas", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["bellowveil"] = { word = "Bellowveil", translation = "Bellowveil", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["bennic"] = { word = "Bennic", translation = "Bennic", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["bialon"] = { word = "Bialon", translation = "Bialon", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["bitterwind"] = { word = "Bitterwind", translation = "Bitterwind", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["blaumeux"] = { word = "Blaumeux", translation = "Blaumeux", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["blazeroar"] = { word = "Blazeroar", translation = "Blazeroar", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["blixie"] = { word = "Blixie", translation = "Blixie", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["broggok"] = { word = "Broggok", translation = "Broggok", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["buru"] = { word = "Buru", translation = "Buru", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["by'zaali"] = { word = "By'zaali", translation = "By'zaali", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["cainwyn"] = { word = "Cainwyn", translation = "Cainwyn", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["cariel"] = { word = "Cariel", translation = "Cariel", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["castigaar"] = { word = "Castigaar", translation = "Castigaar", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["cho'rush"] = { word = "Cho'Rush", translation = "Cho'Rush", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["chol'aruks"] = { word = "Chol'aruks", translation = "Chol'aruks", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["cloudcrush"] = { word = "Cloudcrush", translation = "Cloudcrush", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["coriella"] = { word = "Coriella", translation = "Coriella", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["d'sak"] = { word = "D'sak", translation = "D'sak", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["d'saks"] = { word = "D'Saks", translation = "D'Saks", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["dae'gun"] = { word = "Dae'gun", translation = "Dae'gun", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["danarii"] = { word = "Danarii", translation = "Danarii", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["dangui"] = { word = "Dangui", translation = "Dangui", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["darkhallow"] = { word = "Darkhallow", translation = "Darkhallow", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["deeproar"] = { word = "Deeproar", translation = "Deeproar", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["delwynna"] = { word = "Delwynna", translation = "Delwynna", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["deni"] = { word = "Deni", translation = "Deni", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["dirgehammer"] = { word = "Dirgehammer", translation = "Dirgehammer", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["dorac"] = { word = "Dorac", translation = "Dorac", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["dorana"] = { word = "Dorana", translation = "Dorana", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["dormus"] = { word = "Dormus", translation = "Dormus", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["dory"] = { word = "Dory", translation = "Dory", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["draenil'dur"] = { word = "Draenil'dur", translation = "Draenil'dur", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["dro'zems"] = { word = "Dro'zems", translation = "Dro'zems", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["drog"] = { word = "Drog", translation = "Drog", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["dun'baldar"] = { word = "Dun'Baldar", translation = "Dun'Baldar", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["durgaz"] = { word = "Durgaz", translation = "Durgaz", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["dusksong"] = { word = "Dusksong", translation = "Dusksong", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["ealaane"] = { word = "Ealaane", translation = "Ealaane", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["elchaver"] = { word = "Elchaver", translation = "Elchaver", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["eldrun"] = { word = "Eldrun", translation = "Eldrun", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["elegael"] = { word = "Elegael", translation = "Elegael", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["eluvi'ana"] = { word = "Eluvi'ana", translation = "Eluvi'ana", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["eluvi'tor"] = { word = "Eluvi'tor", translation = "Eluvi'tor", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["emeriss"] = { word = "Emeriss", translation = "Emeriss", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["enie"] = { word = "Enie", translation = "Enie", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["erekem"] = { word = "Erekem", translation = "Erekem", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["esoteria"] = { word = "Esoteria", translation = "Esoteria", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["fa'thuul"] = { word = "Fa'thuul", translation = "Fa'thuul", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["falric"] = { word = "Falric", translation = "Falric", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["fel'dans"] = { word = "Fel'dans", translation = "Fel'dans", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["feng"] = { word = "Feng", translation = "Feng", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["ferauu"] = { word = "Ferauu", translation = "Ferauu", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["fillion"] = { word = "Fillion", translation = "Fillion", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["firewind"] = { word = "Firewind", translation = "Firewind", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["fitch"] = { word = "Fitch", translation = "Fitch", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["fitzwink"] = { word = "Fitzwink", translation = "Fitzwink", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["flamebreeze"] = { word = "Flamebreeze", translation = "Flamebreeze", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["franzok"] = { word = "Franzok", translation = "Franzok", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["galleon"] = { word = "Galleon", translation = "Galleon", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["gamn"] = { word = "Gamn", translation = "Gamn", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["gekkan"] = { word = "Gekkan", translation = "Gekkan", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["gelk"] = { word = "Gelk", translation = "Gelk", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["geo"] = { word = "Geo", translation = "Geo", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["ghansurok"] = { word = "Ghansurok", translation = "Ghansurok", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["gharalis"] = { word = "Gharalis", translation = "Gharalis", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["gizlock"] = { word = "Gizlock", translation = "Gizlock", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["gnarr"] = { word = "Gnarr", translation = "Gnarr", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["go'rath"] = { word = "Go'rath", translation = "Go'rath", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["gog'duh"] = { word = "Gog'duh", translation = "Gog'duh", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["gol'gere"] = { word = "Gol'gere", translation = "Gol'gere", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["gorek"] = { word = "Gorek", translation = "Gorek", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["grates"] = { word = "Grates", translation = "Grates", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["grubthor"] = { word = "Grubthor", translation = "Grubthor", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["grunters"] = { word = "Grunters", translation = "Grunters", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["gul'gaschs"] = { word = "Gul'gaschs", translation = "Gul'gaschs", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["gurky"] = { word = "Gurky", translation = "Gurky", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["hakoo"] = { word = "Hakoo", translation = "Hakoo", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["halanox"] = { word = "Halanox", translation = "Halanox", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["hamish"] = { word = "Hamish", translation = "Hamish", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["hamma"] = { word = "Hamma", translation = "Hamma", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["hanaar"] = { word = "Hanaar", translation = "Hanaar", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["hara"] = { word = "Hara", translation = "Hara", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["haromm"] = { word = "Haromm", translation = "Haromm", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["hasabel"] = { word = "Hasabel", translation = "Hasabel", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["huangtze"] = { word = "Huangtze", translation = "Huangtze", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["i'lalai"] = { word = "I'lalai", translation = "I'lalai", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["iaadaria"] = { word = "Iaadaria", translation = "Iaadaria", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["ionar"] = { word = "Ionar", translation = "Ionar", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["j'eevees"] = { word = "J'eevees", translation = "J'eevees", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["jalak"] = { word = "Jalak", translation = "Jalak", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["jard"] = { word = "Jard", translation = "Jard", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["jasaan"] = { word = "Jasaan", translation = "Jasaan", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["je'neus"] = { word = "Je'neus", translation = "Je'neus", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["jedoga"] = { word = "Jedoga", translation = "Jedoga", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["jennre"] = { word = "Jennre", translation = "Jennre", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["jes"] = { word = "Jes", translation = "Jes", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["ji'zhi"] = { word = "Ji'zhi", translation = "Ji'zhi", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["jorul"] = { word = "Jorul", translation = "Jorul", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["jumanza"] = { word = "Jumanza", translation = "Jumanza", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["junni"] = { word = "Junni", translation = "Junni", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["kala'ths"] = { word = "Kala'ths", translation = "Kala'ths", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["kargathia"] = { word = "Kargathia", translation = "Kargathia", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["kathris"] = { word = "Kathris", translation = "Kathris", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["ketharas"] = { word = "Ketharas", translation = "Ketharas", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["khonshu"] = { word = "Khonshu", translation = "Khonshu", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["khonsu"] = { word = "Khonsu", translation = "Khonsu", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["kin'garoths"] = { word = "Kin'garoths", translation = "Kin'garoths", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["kolk"] = { word = "Kolk", translation = "Kolk", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["korelor"] = { word = "Korelor", translation = "Korelor", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["korth'azz"] = { word = "Korth'azz", translation = "Korth'azz", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["krengaath"] = { word = "Krengaath", translation = "Krengaath", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["kresh"] = { word = "Kresh", translation = "Kresh", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["kula"] = { word = "Kula", translation = "Kula", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["kuo"] = { word = "Kuo", translation = "Kuo", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["kyrak"] = { word = "Kyrak", translation = "Kyrak", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["lasitor"] = { word = "Lasitor", translation = "Lasitor", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["lavanthor"] = { word = "Lavanthor", translation = "Lavanthor", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["leeroy"] = { word = "Leeroy", translation = "Leeroy", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["lirath"] = { word = "Lirath", translation = "Lirath", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["loa'rer"] = { word = "Loa'rer", translation = "Loa'rer", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["loresinger"] = { word = "Loresinger", translation = "Loresinger", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["lowe"] = { word = "Lowe", translation = "Lowe", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["lupos"] = { word = "Lupos", translation = "Lupos", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["lyn"] = { word = "Lyn", translation = "Lyn", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["m'grrgl"] = { word = "M'grrgl", translation = "M'grrgl", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["ma'ra"] = { word = "Ma'ra", translation = "Ma'ra", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["maerion"] = { word = "Maerion", translation = "Maerion", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["magefire"] = { word = "Magefire", translation = "Magefire", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["magmatus"] = { word = "Magmatus", translation = "Magmatus", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["magmolatus"] = { word = "Magmolatus", translation = "Magmolatus", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["magra"] = { word = "Magra", translation = "Magra", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["malathrom"] = { word = "Malathrom", translation = "Malathrom", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["maldazzar"] = { word = "Maldazzar", translation = "Maldazzar", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["malduko"] = { word = "Malduko", translation = "Malduko", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["malown"] = { word = "Malown", translation = "Malown", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["manadar"] = { word = "Manadar", translation = "Manadar", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["manceroy"] = { word = "Manceroy", translation = "Manceroy", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["mandu"] = { word = "Mandu", translation = "Mandu", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["mar'lis"] = { word = "Mar'lis", translation = "Mar'lis", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["maraudos"] = { word = "Maraudos", translation = "Maraudos", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["marwyn"] = { word = "Marwyn", translation = "Marwyn", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["medran"] = { word = "Medran", translation = "Medran", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["melris"] = { word = "Melris", translation = "Melris", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["merektha"] = { word = "Merektha", translation = "Merektha", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["mestrah"] = { word = "Mestrah", translation = "Mestrah", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["mi'kai"] = { word = "Mi'kai", translation = "Mi'kai", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["min'loth"] = { word = "Min'loth", translation = "Min'loth", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["minderel"] = { word = "Minderel", translation = "Minderel", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["moade"] = { word = "Moade", translation = "Moade", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["mok"] = { word = "Mok", translation = "Mok", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["mokwa"] = { word = "Mokwa", translation = "Mokwa", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["mol'dars"] = { word = "Mol'dars", translation = "Mol'dars", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["mongress"] = { word = "Mongress", translation = "Mongress", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["mor'ladims"] = { word = "Mor'Ladims", translation = "Mor'Ladims", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["moragg"] = { word = "Moragg", translation = "Moragg", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["mowgh"] = { word = "Mowgh", translation = "Mowgh", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["murki"] = { word = "Murki", translation = "Murki", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["mus'hales"] = { word = "Mus'hales", translation = "Mus'hales", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["mystaria"] = { word = "Mystaria", translation = "Mystaria", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["nal"] = { word = "Nal", translation = "Nal", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["nanaya"] = { word = "Nanaya", translation = "Nanaya", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["naraxis"] = { word = "Naraxis", translation = "Naraxis", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["nargurk"] = { word = "Nargurk", translation = "Nargurk", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["nerub'enkan"] = { word = "Nerub'enkan", translation = "Nerub'enkan", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["netherwinds"] = { word = "Netherwinds", translation = "Netherwinds", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["nhallish"] = { word = "Nhallish", translation = "Nhallish", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["nightmeadow"] = { word = "Nightmeadow", translation = "Nightmeadow", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["nightrain"] = { word = "Nightrain", translation = "Nightrain", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["nitrogg"] = { word = "Nitrogg", translation = "Nitrogg", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["nyassa"] = { word = "Nyassa", translation = "Nyassa", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["nythus"] = { word = "Nythus", translation = "Nythus", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["o'breens"] = { word = "O'Breens", translation = "O'Breens", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["or'kalars"] = { word = "Or'Kalars", translation = "Or'Kalars", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["oulfarran"] = { word = "Oulfarran", translation = "Oulfarran", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["pelford"] = { word = "Pelford", translation = "Pelford", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["pengu"] = { word = "Pengu", translation = "Pengu", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["piffeny"] = { word = "Piffeny", translation = "Piffeny", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["poley"] = { word = "Poley", translation = "Poley", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["ptah"] = { word = "Ptah", translation = "Ptah", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["putridus"] = { word = "Putridus", translation = "Putridus", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["pyrox"] = { word = "Pyrox", translation = "Pyrox", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["quel'ana"] = { word = "Quel'ana", translation = "Quel'ana", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["quel'dora"] = { word = "Quel'dora", translation = "Quel'dora", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["quel'dorai"] = { word = "Quel'dorai", translation = "Quel'dorai", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["quickgale"] = { word = "Quickgale", translation = "Quickgale", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["quikswitch"] = { word = "Quikswitch", translation = "Quikswitch", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["raan"] = { word = "Raan", translation = "Raan", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["raluk"] = { word = "Raluk", translation = "Raluk", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["rath'mael"] = { word = "Rath'mael", translation = "Rath'mael", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["rath'maels"] = { word = "Rath'maels", translation = "Rath'maels", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["renalard"] = { word = "Renalard", translation = "Renalard", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["resaan"] = { word = "Resaan", translation = "Resaan", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["reshii"] = { word = "Reshii", translation = "Reshii", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["rethress"] = { word = "Rethress", translation = "Rethress", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["rhut'van"] = { word = "Rhut'van", translation = "Rhut'van", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["ri'mok"] = { word = "Ri'mok", translation = "Ri'mok", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["ro'shaks"] = { word = "Ro'shaks", translation = "Ro'shaks", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["roame"] = { word = "Roame", translation = "Roame", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["rohashi"] = { word = "Rohashi", translation = "Rohashi", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["rotwick"] = { word = "Rotwick", translation = "Rotwick", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["rumsey"] = { word = "Rumsey", translation = "Rumsey", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["ruth'theran"] = { word = "Ruth'theran", translation = "Ruth'theran", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["ruvaraad"] = { word = "Ruvaraad", translation = "Ruvaraad", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["sael'orn"] = { word = "Sael'orn", translation = "Sael'orn", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["saidan"] = { word = "Saidan", translation = "Saidan", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["sakrasis"] = { word = "Sakrasis", translation = "Sakrasis", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["sandarr"] = { word = "Sandarr", translation = "Sandarr", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["sania"] = { word = "Sania", translation = "Sania", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["scaldaron"] = { word = "Scaldaron", translation = "Scaldaron", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["selwyn"] = { word = "Selwyn", translation = "Selwyn", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["senthii"] = { word = "Senthii", translation = "Senthii", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["sephuz"] = { word = "Sephuz", translation = "Sephuz", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["serra'kis"] = { word = "Serra'kis", translation = "Serra'kis", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["shal'mas"] = { word = "Shal'mas", translation = "Shal'mas", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["shalla'kal"] = { word = "Shalla'kal", translation = "Shalla'kal", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["shatterspear"] = { word = "Shatterspear", translation = "Shatterspear", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["shirvallah"] = { word = "Shirvallah", translation = "Shirvallah", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["shri"] = { word = "Shri", translation = "Shri", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["shu'ma"] = { word = "Shu'ma", translation = "Shu'ma", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["si'vashi"] = { word = "Si'vashi", translation = "Si'vashi", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["silverlaine"] = { word = "Silverlaine", translation = "Silverlaine", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["silverstream"] = { word = "Silverstream", translation = "Silverstream", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["skarloc"] = { word = "Skarloc", translation = "Skarloc", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["skoldus"] = { word = "Skoldus", translation = "Skoldus", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["skum"] = { word = "Skum", translation = "Skum", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["slip'kiks"] = { word = "Slip'kiks", translation = "Slip'kiks", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["smoldar"] = { word = "Smoldar", translation = "Smoldar", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["smorc"] = { word = "Smorc", translation = "Smorc", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["smorcs"] = { word = "Smorcs", translation = "Smorcs", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["snarlfang"] = { word = "Snarlfang", translation = "Snarlfang", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["softbreeze"] = { word = "Softbreeze", translation = "Softbreeze", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["sorranos"] = { word = "Sorranos", translation = "Sorranos", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["stiltz"] = { word = "Stiltz", translation = "Stiltz", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["stormbreaker"] = { word = "Stormbreaker", translation = "Stormbreaker", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["stormfist"] = { word = "Stormfist", translation = "Stormfist", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["sunlance"] = { word = "Sunlance", translation = "Sunlance", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["swiftdraught"] = { word = "Swiftdraught", translation = "Swiftdraught", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["syriel"] = { word = "Syriel", translation = "Syriel", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["ta'kierthan"] = { word = "Ta'Kierthan", translation = "Ta'Kierthan", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["tahonda"] = { word = "Tahonda", translation = "Tahonda", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["tannin"] = { word = "Tannin", translation = "Tannin", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["taurenbane"] = { word = "Taurenbane", translation = "Taurenbane", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["tharil'zuns"] = { word = "Tharil'zuns", translation = "Tharil'zuns", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["thekal"] = { word = "Thekal", translation = "Thekal", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["thelrin"] = { word = "Thelrin", translation = "Thelrin", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["thogar"] = { word = "Thogar", translation = "Thogar", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["thok"] = { word = "Thok", translation = "Thok", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["thornpaw"] = { word = "Thornpaw", translation = "Thornpaw", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["thul"] = { word = "Thul", translation = "Thul", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["ti'iks"] = { word = "Ti'iks", translation = "Ti'iks", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["tillers"] = { word = "Tillers", translation = "Tillers", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["tok'kars"] = { word = "Tok'Kars", translation = "Tok'Kars", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["tolven"] = { word = "Tolven", translation = "Tolven", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["tor'rel"] = { word = "Tor'Rel", translation = "Tor'Rel", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["tremayne"] = { word = "Tremayne", translation = "Tremayne", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["tricktotem"] = { word = "Tricktotem", translation = "Tricktotem", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["tsol"] = { word = "Tsol", translation = "Tsol", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["tualiq"] = { word = "Tualiq", translation = "Tualiq", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["tyriona"] = { word = "Tyriona", translation = "Tyriona", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["ularogg"] = { word = "Ularogg", translation = "Ularogg", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["ulrok"] = { word = "Ulrok", translation = "Ulrok", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["umbrinoth"] = { word = "Umbrinoth", translation = "Umbrinoth", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["urs'anah"] = { word = "Urs'anah", translation = "Urs'anah", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["ursol'loks"] = { word = "Ursol'loks", translation = "Ursol'loks", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["vaaniel"] = { word = "Vaaniel", translation = "Vaaniel", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["valyri"] = { word = "Valyri", translation = "Valyri", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["var'taka"] = { word = "Var'taka", translation = "Var'taka", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["varrox"] = { word = "Varrox", translation = "Varrox", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["vateya"] = { word = "Vateya", translation = "Vateya", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["ve'han"] = { word = "Ve'han", translation = "Ve'han", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["vek'lor"] = { word = "Vek'lor", translation = "Vek'lor", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["vek'nilash"] = { word = "Vek'nilash", translation = "Vek'nilash", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["vek'zol"] = { word = "Vek'zol", translation = "Vek'zol", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["velarok"] = { word = "Velarok", translation = "Velarok", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["veng"] = { word = "Veng", translation = "Veng", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["verd"] = { word = "Verd", translation = "Verd", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["vethriz"] = { word = "Vethriz", translation = "Vethriz", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["vis'era"] = { word = "Vis'era", translation = "Vis'era", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["viscidus"] = { word = "Viscidus", translation = "Viscidus", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["vulgara"] = { word = "Vulgara", translation = "Vulgara", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["vultros"] = { word = "Vultros", translation = "Vultros", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["wai"] = { word = "Wai", translation = "Wai", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["waterlords"] = { word = "Waterlords", translation = "Waterlords", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["wildwind"] = { word = "Wildwind", translation = "Wildwind", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["winder"] = { word = "Winder", translation = "Winder", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["windfang"] = { word = "Windfang", translation = "Windfang", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["windwall"] = { word = "Windwall", translation = "Windwall", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["wrex"] = { word = "Wrex", translation = "Wrex", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["xevozz"] = { word = "Xevozz", translation = "Xevozz", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["xil'yeh"] = { word = "Xil'yeh", translation = "Xil'yeh", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["yao"] = { word = "Yao", translation = "Yao", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["yjn'raathma"] = { word = "Yjn'raathma", translation = "Yjn'raathma", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["zaxasj"] = { word = "Zaxasj", translation = "Zaxasj", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["zeb'alar"] = { word = "Zeb'Alar", translation = "Zeb'Alar", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["zed"] = { word = "Zed", translation = "Zed", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["zeliek"] = { word = "Zeliek", translation = "Zeliek", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["zephrali"] = { word = "Zephrali", translation = "Zephrali", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["zerella"] = { word = "Zerella", translation = "Zerella", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["zerril"] = { word = "Zerril", translation = "Zerril", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["zhun"] = { word = "Zhun", translation = "Zhun", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["ziggler"] = { word = "Ziggler", translation = "Ziggler", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["zigris"] = { word = "Zigris", translation = "Zigris", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["zilbagob"] = { word = "Zilbagob", translation = "Zilbagob", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["ziruss"] = { word = "Ziruss", translation = "Ziruss", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["zoatroid"] = { word = "Zoatroid", translation = "Zoatroid", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["zor'loks"] = { word = "Zor'loks", translation = "Zor'loks", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["zua'tec"] = { word = "Zua'tec", translation = "Zua'tec", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["zul'farraks"] = { word = "Zul'Farraks", translation = "Zul'Farraks", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["zul'serak"] = { word = "Zul'Serak", translation = "Zul'Serak", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["aasfressersturzflug"] = { word = "Aasfressersturzflug", translation = "scavenger dive", note = "" }
+WordHunterWoW_Dictionary_DE["abbauens"] = { word = "Abbauens", translation = "dismantling", note = "" }
+WordHunterWoW_Dictionary_DE["abbausicht"] = { word = "Abbausicht", translation = "dismantling view", note = "" }
+WordHunterWoW_Dictionary_DE["abendblüte"] = { word = "Abendblüte", translation = "evening bloom", note = "" }
+WordHunterWoW_Dictionary_DE["abendgarderobe"] = { word = "Abendgarderobe", translation = "evening wear", note = "" }
+WordHunterWoW_Dictionary_DE["abenteuerliche"] = { word = "abenteuerliche", translation = "adventurous", note = "" }
+WordHunterWoW_Dictionary_DE["abenteuerveteranen"] = { word = "Abenteuerveteranen", translation = "adventure veterans", note = "" }
+WordHunterWoW_Dictionary_DE["abenteurerhilfsmittel"] = { word = "Abenteurerhilfsmittel", translation = "adventurer's Tools", note = "" }
+WordHunterWoW_Dictionary_DE["abenteurerumhang"] = { word = "Abenteurerumhang", translation = "adventurer's Cloak", note = "" }
+WordHunterWoW_Dictionary_DE["abenteurerzelt"] = { word = "Abenteurerzelt", translation = "adventurer's tent", note = "" }
+WordHunterWoW_Dictionary_DE["aberwitzigen"] = { word = "aberwitzigen", translation = "ludicrous", note = "" }
+WordHunterWoW_Dictionary_DE["abgelaufenes"] = { word = "Abgelaufenes", translation = "expired", note = "" }
+WordHunterWoW_Dictionary_DE["abgelenkten"] = { word = "abgelenkten", translation = "distracted", note = "" }
+WordHunterWoW_Dictionary_DE["abgesondertes"] = { word = "Abgesondertes", translation = "separate", note = "" }
+WordHunterWoW_Dictionary_DE["abgespaltet"] = { word = "abgespaltet", translation = "split off", note = "" }
+WordHunterWoW_Dictionary_DE["abgestrahlt"] = { word = "abgestrahlt", translation = "radiated", note = "" }
+WordHunterWoW_Dictionary_DE["abgewehrten"] = { word = "abgewehrten", translation = "fended off", note = "" }
+WordHunterWoW_Dictionary_DE["abgewendeten"] = { word = "abgewendeten", translation = "averted", note = "" }
+WordHunterWoW_Dictionary_DE["abgrundgriff"] = { word = "Abgrundgriff", translation = "abyssal Grip", note = "" }
+WordHunterWoW_Dictionary_DE["abgrundläufer"] = { word = "Abgrundläufer", translation = "abyss Runner", note = "" }
+WordHunterWoW_Dictionary_DE["abgrundmuschel"] = { word = "Abgrundmuschel", translation = "abyssal Shell", note = "" }
+WordHunterWoW_Dictionary_DE["abgrundpodium"] = { word = "Abgrundpodium", translation = "abyss podium", note = "" }
+WordHunterWoW_Dictionary_DE["abgründiger"] = { word = "Abgründiger", translation = "more profound", note = "" }
+WordHunterWoW_Dictionary_DE["abguss"] = { word = "Abguss", translation = "casting", note = "" }
+WordHunterWoW_Dictionary_DE["abhaltet"] = { word = "abhaltet", translation = "holds off", note = "" }
+WordHunterWoW_Dictionary_DE["abhängige"] = { word = "abhängige", translation = "dependent", note = "" }
+WordHunterWoW_Dictionary_DE["abhörzauber"] = { word = "Abhörzauber", translation = "eavesdropping spell", note = "" }
+WordHunterWoW_Dictionary_DE["abigails"] = { word = "Abigails", translation = "Abigail's", note = "" }
+WordHunterWoW_Dictionary_DE["abklingzeitabschluss"] = { word = "Abklingzeitabschluss", translation = "cooldown completion", note = "" }
+WordHunterWoW_Dictionary_DE["ablagern"] = { word = "ablagern", translation = "deposit", note = "" }
+WordHunterWoW_Dictionary_DE["ablaufende"] = { word = "Ablaufende", translation = "end of expiration", note = "" }
+WordHunterWoW_Dictionary_DE["ablaufendes"] = { word = "Ablaufendes", translation = "expiring", note = "" }
+WordHunterWoW_Dictionary_DE["ablenkendes"] = { word = "Ablenkendes", translation = "distracting", note = "" }
+WordHunterWoW_Dictionary_DE["abprallender"] = { word = "Abprallender", translation = "rebounding", note = "" }
+WordHunterWoW_Dictionary_DE["abpraller"] = { word = "Abpraller", translation = "rebound", note = "" }
+WordHunterWoW_Dictionary_DE["abprallschutz"] = { word = "Abprallschutz", translation = "ricochet protection; deflection guard", note = "" }
+WordHunterWoW_Dictionary_DE["abschirmend"] = { word = "Abschirmend", translation = "shielding", note = "" }
+WordHunterWoW_Dictionary_DE["abschlachtete"] = { word = "abschlachtete", translation = "slaughtered", note = "" }
+WordHunterWoW_Dictionary_DE["abschwächung"] = { word = "Abschwächung", translation = "weakening", note = "" }
+WordHunterWoW_Dictionary_DE["absolvent"] = { word = "Absolvent", translation = "graduate", note = "" }
+WordHunterWoW_Dictionary_DE["absorbierender"] = { word = "absorbierender", translation = "more absorbent", note = "" }
+WordHunterWoW_Dictionary_DE["absorptionen"] = { word = "Absorptionen", translation = "absorptions", note = "" }
+WordHunterWoW_Dictionary_DE["abstossung"] = { word = "Abstoßung", translation = "rejection", note = "" }
+WordHunterWoW_Dictionary_DE["abverlange"] = { word = "abverlange", translation = "demand", note = "" }
+WordHunterWoW_Dictionary_DE["abwehrender"] = { word = "Abwehrender", translation = "defensive", note = "" }
+WordHunterWoW_Dictionary_DE["abwind"] = { word = "Abwind", translation = "downdraft", note = "" }
+WordHunterWoW_Dictionary_DE["abyssalinfusion"] = { word = "Abyssalinfusion", translation = "abyssal infusion", note = "" }
+WordHunterWoW_Dictionary_DE["abyssalleitung"] = { word = "Abyssalleitung", translation = "abyssal conduit", note = "" }
+WordHunterWoW_Dictionary_DE["abysspartikel"] = { word = "Abysspartikel", translation = "abyss particles", note = "" }
+WordHunterWoW_Dictionary_DE["accessoireverzauberungen"] = { word = "Accessoireverzauberungen", translation = "accessory enchantments", note = "" }
+WordHunterWoW_Dictionary_DE["acherusritters"] = { word = "Acherusritters", translation = "acherus Knights", note = "" }
+WordHunterWoW_Dictionary_DE["achtfingerstulpen"] = { word = "Achtfingerstulpen", translation = "eight finger gauntlets", note = "" }
+WordHunterWoW_Dictionary_DE["achtklauenkettenstiefel"] = { word = "Achtklauenkettenstiefel", translation = "eight-claw chain boots", note = "" }
+WordHunterWoW_Dictionary_DE["achtlose"] = { word = "achtlose", translation = "careless", note = "" }
+WordHunterWoW_Dictionary_DE["achtsamkeit"] = { word = "Achtsamkeit", translation = "mindfulness", note = "" }
+WordHunterWoW_Dictionary_DE["adaptives"] = { word = "Adaptives", translation = "adaptive", note = "" }
+WordHunterWoW_Dictionary_DE["adlerkopfsiegel"] = { word = "Adlerkopfsiegel", translation = "eagle head seal", note = "" }
+WordHunterWoW_Dictionary_DE["adstringierendes"] = { word = "Adstringierendes", translation = "astringent", note = "" }
+WordHunterWoW_Dictionary_DE["agentenhose"] = { word = "Agentenhose", translation = "agent pants", note = "" }
+WordHunterWoW_Dictionary_DE["agenteninsignen"] = { word = "Agenteninsignen", translation = "agent insignia", note = "" }
+WordHunterWoW_Dictionary_DE["aggors"] = { word = "Aggors", translation = "Aggor's", note = "genitive of Aggor" }
+WordHunterWoW_Dictionary_DE["aggrends"] = { word = "Aggrends", translation = "Aggrend's", note = "genitive of Aggrend" }
+WordHunterWoW_Dictionary_DE["aggressionsbewältigung"] = { word = "Aggressionsbewältigung", translation = "anger management", note = "" }
+WordHunterWoW_Dictionary_DE["aggrozone"] = { word = "Aggrozone", translation = "aggro zone", note = "" }
+WordHunterWoW_Dictionary_DE["agons"] = { word = "Agons", translation = "Agon's", note = "genitive of Agon" }
+WordHunterWoW_Dictionary_DE["ahnenarmschienen"] = { word = "Ahnenarmschienen", translation = "ancestral Bracers", note = "" }
+WordHunterWoW_Dictionary_DE["ahnenheimat"] = { word = "Ahnenheimat", translation = "ancestral homeland", note = "" }
+WordHunterWoW_Dictionary_DE["ahnenhäuptlings"] = { word = "Ahnenhäuptlings", translation = "ancestral chieftain", note = "" }
+WordHunterWoW_Dictionary_DE["ahnenschutz"] = { word = "Ahnenschutz", translation = "ancestral protection", note = "" }
+WordHunterWoW_Dictionary_DE["aiguillehäuters"] = { word = "Aiguillehäuters", translation = "Aiguille skinner's", note = "" }
+WordHunterWoW_Dictionary_DE["akoliks"] = { word = "Akoliks", translation = "acolics", note = "" }
+WordHunterWoW_Dictionary_DE["akolythenessenz"] = { word = "Akolythenessenz", translation = "acolyte Essence", note = "" }
+WordHunterWoW_Dictionary_DE["akolythenklinge"] = { word = "Akolythenklinge", translation = "acolyte Blade", note = "" }
+WordHunterWoW_Dictionary_DE["akolythenverkleidung"] = { word = "Akolythenverkleidung", translation = "acolyte disguise", note = "" }
+WordHunterWoW_Dictionary_DE["akribischen"] = { word = "akribischen", translation = "meticulous", note = "" }
+WordHunterWoW_Dictionary_DE["aktivs"] = { word = "aktivs", translation = "actives", note = "" }
+WordHunterWoW_Dictionary_DE["akustischer"] = { word = "Akustischer", translation = "more acoustic", note = "" }
+WordHunterWoW_Dictionary_DE["alarm-o-bots"] = { word = "Alarm-O-Bots", translation = "Alarm-o-Bot's", note = "" }
+WordHunterWoW_Dictionary_DE["albatros"] = { word = "Albatros", translation = "albatross", note = "" }
+WordHunterWoW_Dictionary_DE["albinofellhandschutz"] = { word = "Albinofellhandschutz", translation = "albino fur handguards", note = "" }
+WordHunterWoW_Dictionary_DE["alchemieausrüstung"] = { word = "Alchemieausrüstung", translation = "alchemy equipment", note = "" }
+WordHunterWoW_Dictionary_DE["alchemiebedarf"] = { word = "Alchemiebedarf", translation = "alchemy supplies", note = "" }
+WordHunterWoW_Dictionary_DE["alchemieberufsausrüstung"] = { word = "Alchemieberufsausrüstung", translation = "alchemy profession equipment", note = "" }
+WordHunterWoW_Dictionary_DE["alchemielaboratorium"] = { word = "Alchemielaboratorium", translation = "alchemy laboratory", note = "" }
+WordHunterWoW_Dictionary_DE["alchemiereagenzien"] = { word = "Alchemiereagenzien", translation = "alchemy reagents", note = "" }
+WordHunterWoW_Dictionary_DE["alchemieschild"] = { word = "Alchemieschild", translation = "alchemy shield", note = "" }
+WordHunterWoW_Dictionary_DE["alchemieverfahren"] = { word = "Alchemieverfahren", translation = "alchemy process", note = "" }
+WordHunterWoW_Dictionary_DE["alchemiewaren"] = { word = "Alchemiewaren", translation = "alchemy goods", note = "" }
+WordHunterWoW_Dictionary_DE["alchemiewerkzeugen"] = { word = "Alchemiewerkzeugen", translation = "alchemy tools", note = "" }
+WordHunterWoW_Dictionary_DE["alchimiefertigkeit"] = { word = "Alchimiefertigkeit", translation = "alchemy skill", note = "" }
+WordHunterWoW_Dictionary_DE["alchimielaboratorium"] = { word = "Alchimielaboratorium", translation = "alchemy laboratory", note = "" }
+WordHunterWoW_Dictionary_DE["alchimieschutz"] = { word = "Alchimieschutz", translation = "alchemy protection", note = "" }
+WordHunterWoW_Dictionary_DE["alcors"] = { word = "Alcors", translation = "Alcor's", note = "genitive of Alcor" }
+WordHunterWoW_Dictionary_DE["algari-dungeon"] = { word = "Algari-Dungeon", translation = "algari Dungeon", note = "" }
+WordHunterWoW_Dictionary_DE["allbalg"] = { word = "Allbalg", translation = "all bellows", note = "" }
+WordHunterWoW_Dictionary_DE["allgegenwärtigsten"] = { word = "allgegenwärtigsten", translation = "most ubiquitous", note = "" }
+WordHunterWoW_Dictionary_DE["allianzfeuerwerk"] = { word = "Allianzfeuerwerk", translation = "Alliance fireworks", note = "" }
+WordHunterWoW_Dictionary_DE["allianzhauptstadt"] = { word = "Allianzhauptstadt", translation = "Alliance capital", note = "" }
+WordHunterWoW_Dictionary_DE["allianzoperationen"] = { word = "Allianzoperationen", translation = "Alliance operations", note = "" }
+WordHunterWoW_Dictionary_DE["allianzwährung"] = { word = "Allianzwährung", translation = "Alliance currency", note = "" }
+WordHunterWoW_Dictionary_DE["allistarjs"] = { word = "Allistarjs", translation = "Allistarj's", note = "genitive of Allistarj" }
+WordHunterWoW_Dictionary_DE["allschlag"] = { word = "Allschlag", translation = "all-strike", note = "" }
+WordHunterWoW_Dictionary_DE["alnmottensturm"] = { word = "Alnmottensturm", translation = "alnmoth storm", note = "" }
+WordHunterWoW_Dictionary_DE["alnstaubaufruhr"] = { word = "Alnstaubaufruhr", translation = "dust riot", note = "" }
+WordHunterWoW_Dictionary_DE["aloms"] = { word = "Aloms", translation = "Alom's", note = "genitive of Alom" }
+WordHunterWoW_Dictionary_DE["alptraumatem"] = { word = "Alptraumatem", translation = "nightmare Breath", note = "" }
+WordHunterWoW_Dictionary_DE["alptraumhaftes"] = { word = "Alptraumhaftes", translation = "nightmarish", note = "" }
+WordHunterWoW_Dictionary_DE["alptraumklingen"] = { word = "Alptraumklingen", translation = "nightmare Blades", note = "" }
+WordHunterWoW_Dictionary_DE["alptraumkönig"] = { word = "Alptraumkönig", translation = "nightmare King", note = "" }
+WordHunterWoW_Dictionary_DE["alptraumqual"] = { word = "Alptraumqual", translation = "nightmare torment", note = "" }
+WordHunterWoW_Dictionary_DE["alteisenproduktion"] = { word = "Alteisenproduktion", translation = "scrap iron production", note = "" }
+WordHunterWoW_Dictionary_DE["alteks"] = { word = "Alteks", translation = "Altek's", note = "genitive of Altek" }
+WordHunterWoW_Dictionary_DE["alvarions"] = { word = "Alvarions", translation = "alvarion", note = "" }
+WordHunterWoW_Dictionary_DE["amalgams"] = { word = "Amalgams", translation = "amalgam's", note = "" }
+WordHunterWoW_Dictionary_DE["amanianpassungen"] = { word = "Amanianpassungen", translation = "Amani adjustments", note = "" }
+WordHunterWoW_Dictionary_DE["amanireiches"] = { word = "Amanireiches", translation = "Amani empire", note = "" }
+WordHunterWoW_Dictionary_DE["amanisoldaten"] = { word = "Amanisoldaten", translation = "Amani soldiers", note = "" }
+WordHunterWoW_Dictionary_DE["amanistammes"] = { word = "Amanistammes", translation = "Amani tribe", note = "" }
+WordHunterWoW_Dictionary_DE["amberhalls"] = { word = "Amberhalls", translation = "Amberhall's", note = "genitive of Amberhall" }
+WordHunterWoW_Dictionary_DE["ambers"] = { word = "Ambers", translation = "Amber's", note = "" }
+WordHunterWoW_Dictionary_DE["ambitionierter"] = { word = "ambitionierter", translation = "more ambitious", note = "" }
+WordHunterWoW_Dictionary_DE["amethraxsplitter"] = { word = "Amethraxsplitter", translation = "amethrax shards", note = "" }
+WordHunterWoW_Dictionary_DE["amethyste"] = { word = "Amethyste", translation = "amethysts", note = "" }
+WordHunterWoW_Dictionary_DE["amethysten"] = { word = "Amethysten", translation = "amethysts", note = "" }
+WordHunterWoW_Dictionary_DE["amorphes"] = { word = "Amorphes", translation = "amorphous", note = "" }
+WordHunterWoW_Dictionary_DE["amtlich"] = { word = "amtlich", translation = "official", note = "" }
+WordHunterWoW_Dictionary_DE["anaias"] = { word = "Anaias", translation = "Anaia's", note = "genitive of Anaia" }
+WordHunterWoW_Dictionary_DE["anaras"] = { word = "Anaras", translation = "Anara's", note = "genitive of Anara" }
+WordHunterWoW_Dictionary_DE["anarchisten"] = { word = "Anarchisten", translation = "anarchists", note = "" }
+WordHunterWoW_Dictionary_DE["anayas"] = { word = "Anayas", translation = "Anaya's", note = "genitive of Anaya" }
+WordHunterWoW_Dictionary_DE["anfangsbuchstabe"] = { word = "Anfangsbuchstabe", translation = "initial letter", note = "" }
+WordHunterWoW_Dictionary_DE["angefügten"] = { word = "angefügten", translation = "attached", note = "" }
+WordHunterWoW_Dictionary_DE["angeklopfter"] = { word = "Angeklopfter", translation = "knocked on", note = "" }
+WordHunterWoW_Dictionary_DE["angekündigter"] = { word = "Angekündigter", translation = "announced", note = "" }
+WordHunterWoW_Dictionary_DE["angelaufenes"] = { word = "Angelaufenes", translation = "tarnished", note = "" }
+WordHunterWoW_Dictionary_DE["angelfertigkeit-köder"] = { word = "Angelfertigkeit-Köder", translation = "fishing Skill Lures", note = "" }
+WordHunterWoW_Dictionary_DE["angelgestell"] = { word = "Angelgestell", translation = "fishing rack", note = "" }
+WordHunterWoW_Dictionary_DE["angelhutköder"] = { word = "Angelhutköder", translation = "fishing hat bait", note = "" }
+WordHunterWoW_Dictionary_DE["angelistas"] = { word = "Angelistas", translation = "Angelista's", note = "genitive of Angelista" }
+WordHunterWoW_Dictionary_DE["angelköder"] = { word = "Angelköder", translation = "fishing lure", note = "" }
+WordHunterWoW_Dictionary_DE["angelnden"] = { word = "angelnden", translation = "fishing", note = "" }
+WordHunterWoW_Dictionary_DE["angelportal"] = { word = "Angelportal", translation = "fishing portal", note = "" }
+WordHunterWoW_Dictionary_DE["angelständer"] = { word = "Angelständer", translation = "fishing stand", note = "" }
+WordHunterWoW_Dictionary_DE["angelständers"] = { word = "Angelständers", translation = "fishing stand", note = "" }
+WordHunterWoW_Dictionary_DE["angepriesen"] = { word = "angepriesen", translation = "touted", note = "" }
+WordHunterWoW_Dictionary_DE["angeraten"] = { word = "angeraten", translation = "advised", note = "" }
+WordHunterWoW_Dictionary_DE["angeschafft"] = { word = "angeschafft", translation = "purchased", note = "" }
+WordHunterWoW_Dictionary_DE["angewandter"] = { word = "angewandter", translation = "more applied", note = "" }
+WordHunterWoW_Dictionary_DE["anglerfachmann"] = { word = "Anglerfachmann", translation = "fishing expert", note = "" }
+WordHunterWoW_Dictionary_DE["anglerwettbewerbs"] = { word = "Anglerwettbewerbs", translation = "fishing competition", note = "" }
+WordHunterWoW_Dictionary_DE["angreifbarer"] = { word = "angreifbarer", translation = "more vulnerable", note = "" }
+WordHunterWoW_Dictionary_DE["angriffskraftverringerung"] = { word = "Angriffskraftverringerung", translation = "attack power reduction", note = "" }
+WordHunterWoW_Dictionary_DE["angriffspunktquests"] = { word = "Angriffspunktquests", translation = "attack Point Quests", note = "" }
+WordHunterWoW_Dictionary_DE["angriffstempo-schwächungszauber"] = { word = "Angriffstempo-Schwächungszauber", translation = "attack speed debuff", note = "" }
+WordHunterWoW_Dictionary_DE["anhängerhalskette"] = { word = "Anhängerhalskette", translation = "pendant necklace", note = "" }
+WordHunterWoW_Dictionary_DE["animaanziehung"] = { word = "Animaanziehung", translation = "Anima attraction", note = "" }
+WordHunterWoW_Dictionary_DE["animaausstoss"] = { word = "Animaausstoß", translation = "Anima emission", note = "" }
+WordHunterWoW_Dictionary_DE["animabeschuss"] = { word = "Animabeschuss", translation = "Anima bombardment", note = "" }
+WordHunterWoW_Dictionary_DE["animabrunnen"] = { word = "Animabrunnen", translation = "Anima fountain", note = "" }
+WordHunterWoW_Dictionary_DE["animaentzug"] = { word = "Animaentzug", translation = "Anima deprivation", note = "" }
+WordHunterWoW_Dictionary_DE["animageschoss"] = { word = "Animageschoss", translation = "Anima bullet", note = "" }
+WordHunterWoW_Dictionary_DE["animagolems"] = { word = "Animagolems", translation = "anima golems", note = "anima + golems" }
+WordHunterWoW_Dictionary_DE["animalache"] = { word = "Animalache", translation = "anima pool", note = "anima + lache (puddle/pool)" }
+WordHunterWoW_Dictionary_DE["animaleere"] = { word = "Animaleere", translation = "anima void", note = "anima + leere (void)" }
+WordHunterWoW_Dictionary_DE["animaleine"] = { word = "Animaleine", translation = "anima leash", note = "anima + leine (leash)" }
+WordHunterWoW_Dictionary_DE["animalische"] = { word = "Animalische", translation = "animalistic", note = "" }
+WordHunterWoW_Dictionary_DE["animapfade"] = { word = "Animapfade", translation = "Anima paths", note = "" }
+WordHunterWoW_Dictionary_DE["animaquell"] = { word = "Animaquell", translation = "Anima source", note = "" }
+WordHunterWoW_Dictionary_DE["animaring"] = { word = "Animaring", translation = "animating", note = "" }
+WordHunterWoW_Dictionary_DE["animariss"] = { word = "Animariss", translation = "anima rift", note = "anima + riss (rift)" }
+WordHunterWoW_Dictionary_DE["animaseilrutsche"] = { word = "Animaseilrutsche", translation = "Anima zip line", note = "" }
+WordHunterWoW_Dictionary_DE["animaspeer"] = { word = "Animaspeer", translation = "Anima spear", note = "" }
+WordHunterWoW_Dictionary_DE["animasystem"] = { word = "Animasystem", translation = "Anima system", note = "" }
+WordHunterWoW_Dictionary_DE["animaturm"] = { word = "Animaturm", translation = "Anima tower", note = "" }
+WordHunterWoW_Dictionary_DE["anketten"] = { word = "anketten", translation = "chain", note = "" }
+WordHunterWoW_Dictionary_DE["anklagepunkte"] = { word = "Anklagepunkte", translation = "charges", note = "" }
+WordHunterWoW_Dictionary_DE["ankämpft"] = { word = "ankämpft", translation = "fought", note = "" }
+WordHunterWoW_Dictionary_DE["annäherungsmine"] = { word = "Annäherungsmine", translation = "proximity mine", note = "" }
+WordHunterWoW_Dictionary_DE["arathi-gegenständen"] = { word = "Arathi-Gegenständen", translation = "Arathi items", note = "" }
+WordHunterWoW_Dictionary_DE["arbeitshandschuhe"] = { word = "Arbeitshandschuhe", translation = "work gloves", note = "" }
+WordHunterWoW_Dictionary_DE["arbeitshemd"] = { word = "Arbeitshemd", translation = "work shirt", note = "" }
+WordHunterWoW_Dictionary_DE["arbeitsstationen"] = { word = "Arbeitsstationen", translation = "workstations", note = "" }
+WordHunterWoW_Dictionary_DE["archipelforscher"] = { word = "Archipelforscher", translation = "archipelago explorer", note = "" }
+WordHunterWoW_Dictionary_DE["archivdaten"] = { word = "Archivdaten", translation = "archive data", note = "" }
+WordHunterWoW_Dictionary_DE["archivdatenkarten"] = { word = "Archivdatenkarten", translation = "archival data cards", note = "" }
+WordHunterWoW_Dictionary_DE["archivergänzungen"] = { word = "Archivergänzungen", translation = "archive additions", note = "" }
+WordHunterWoW_Dictionary_DE["archivwaren"] = { word = "Archivwaren", translation = "archival goods", note = "" }
+WordHunterWoW_Dictionary_DE["archonfragment"] = { word = "Archonfragment", translation = "archon Fragment", note = "" }
+WordHunterWoW_Dictionary_DE["archäotüftologen"] = { word = "Archäotüftologen", translation = "archaeoftologists", note = "" }
+WordHunterWoW_Dictionary_DE["arenabeute"] = { word = "Arenabeute", translation = "arena loot", note = "" }
+WordHunterWoW_Dictionary_DE["arenaerschöpfung"] = { word = "Arenaerschöpfung", translation = "arena exhaustion", note = "" }
+WordHunterWoW_Dictionary_DE["arenatraining"] = { word = "Arenatraining", translation = "arena training", note = "" }
+WordHunterWoW_Dictionary_DE["arkanblüte"] = { word = "Arkanblüte", translation = "arcane Blossom", note = "" }
+WordHunterWoW_Dictionary_DE["arkanentzug"] = { word = "Arkanentzug", translation = "arcane Drain", note = "" }
+WordHunterWoW_Dictionary_DE["arkanetischer"] = { word = "Arkanetischer", translation = "more arcane", note = "" }
+WordHunterWoW_Dictionary_DE["arkangefährten"] = { word = "Arkangefährten", translation = "arcane Companions", note = "" }
+WordHunterWoW_Dictionary_DE["arkangespenst"] = { word = "Arkangespenst", translation = "arcane Specter", note = "" }
+WordHunterWoW_Dictionary_DE["arkangestalt"] = { word = "Arkangestalt", translation = "arcane Form", note = "" }
+WordHunterWoW_Dictionary_DE["arkangetränkte"] = { word = "Arkangetränkte", translation = "Arcane-Imbued", note = "" }
+WordHunterWoW_Dictionary_DE["arkangolem"] = { word = "Arkangolem", translation = "arcangolem", note = "" }
+WordHunterWoW_Dictionary_DE["arkanhagel"] = { word = "Arkanhagel", translation = "arcane hail", note = "" }
+WordHunterWoW_Dictionary_DE["arkanitschmiedehammer"] = { word = "Arkanitschmiedehammer", translation = "arcanite blacksmith's hammer", note = "" }
+WordHunterWoW_Dictionary_DE["arkankaskade"] = { word = "Arkankaskade", translation = "arcane cascade", note = "" }
+WordHunterWoW_Dictionary_DE["arkanosphäre"] = { word = "Arkanosphäre", translation = "arkanosphere", note = "" }
+WordHunterWoW_Dictionary_DE["arkanostoffballen"] = { word = "Arkanostoffballen", translation = "balls of arcane cloth", note = "" }
+WordHunterWoW_Dictionary_DE["arkanostoffumhang"] = { word = "Arkanostoffumhang", translation = "arcanocloth Cloak", note = "" }
+WordHunterWoW_Dictionary_DE["arkanotechnische"] = { word = "Arkanotechnische", translation = "arcanotechnical", note = "" }
+WordHunterWoW_Dictionary_DE["anpassbaren"] = { word = "anpassbaren", translation = "customizable", note = "" }
+WordHunterWoW_Dictionary_DE["anpassungsmedaillon"] = { word = "Anpassungsmedaillon", translation = "customization medallion", note = "" }
+WordHunterWoW_Dictionary_DE["anpassungsvermögen"] = { word = "Anpassungsvermögen", translation = "adaptability", note = "" }
+WordHunterWoW_Dictionary_DE["anreicherung"] = { word = "Anreicherung", translation = "enrichment", note = "" }
+WordHunterWoW_Dictionary_DE["antilos"] = { word = "Antilos", translation = "Antilos", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["antimagietrank"] = { word = "Antimagietrank", translation = "antimagic potion", note = "" }
+WordHunterWoW_Dictionary_DE["antimagischer"] = { word = "Antimagischer", translation = "antimagic", note = "" }
+WordHunterWoW_Dictionary_DE["antimaterie"] = { word = "Antimaterie", translation = "antimatter", note = "" }
+WordHunterWoW_Dictionary_DE["anvilmars"] = { word = "Anvilmars", translation = "Anvilmar's", note = "genitive of Anvilmar" }
+WordHunterWoW_Dictionary_DE["anwärtern"] = { word = "Anwärtern", translation = "candidates", note = "" }
+WordHunterWoW_Dictionary_DE["anzeigenfarbe"] = { word = "Anzeigenfarbe", translation = "ad color", note = "" }
+WordHunterWoW_Dictionary_DE["anziehungspunkts"] = { word = "Anziehungspunkts", translation = "point of attraction", note = "" }
+WordHunterWoW_Dictionary_DE["aondas"] = { word = "Aondas", translation = "Aonda's", note = "genitive of Aonda" }
+WordHunterWoW_Dictionary_DE["apexisartefakten"] = { word = "Apexisartefakten", translation = "apexis artifacts", note = "" }
+WordHunterWoW_Dictionary_DE["apfelsaft"] = { word = "Apfelsaft", translation = "apple juice", note = "" }
+WordHunterWoW_Dictionary_DE["aphotische"] = { word = "Aphotische", translation = "aphotic", note = "" }
+WordHunterWoW_Dictionary_DE["apocryphans"] = { word = "Apocryphans", translation = "Apocryphan's", note = "genitive of Apocryphan" }
+WordHunterWoW_Dictionary_DE["apokalyptischer"] = { word = "Apokalyptischer", translation = "more apocalyptic", note = "" }
+WordHunterWoW_Dictionary_DE["apothekermixtur"] = { word = "Apothekermixtur", translation = "pharmacist's mixture", note = "" }
+WordHunterWoW_Dictionary_DE["apothekerphiole"] = { word = "Apothekerphiole", translation = "apothecary vial", note = "" }
+WordHunterWoW_Dictionary_DE["apothekerphiolen"] = { word = "Apothekerphiolen", translation = "apothecary vials", note = "" }
+WordHunterWoW_Dictionary_DE["aqiritvorkommen"] = { word = "Aqiritvorkommen", translation = "aqirite deposits", note = "" }
+WordHunterWoW_Dictionary_DE["aquabombe"] = { word = "Aquabombe", translation = "aqua Bomb", note = "" }
+WordHunterWoW_Dictionary_DE["aquäusausbruch"] = { word = "Aquäusausbruch", translation = "aqueous eruption", note = "" }
+WordHunterWoW_Dictionary_DE["aquäusreliquiar"] = { word = "Aquäusreliquiar", translation = "aquatic reliquary", note = "" }
+WordHunterWoW_Dictionary_DE["arachnida"] = { word = "Arachnida", translation = "arachnida", note = "" }
+WordHunterWoW_Dictionary_DE["arachnomanten"] = { word = "Arachnomanten", translation = "arachnomancers", note = "" }
+WordHunterWoW_Dictionary_DE["aradnes"] = { word = "Aradnes", translation = "Aradne's", note = "genitive of Aradne" }
+WordHunterWoW_Dictionary_DE["aragriars"] = { word = "Aragriars", translation = "Aragriar's", note = "genitive of Aragriar" }
+WordHunterWoW_Dictionary_DE["arantirs"] = { word = "Arantirs", translation = "Arantir's", note = "genitive of Arantir" }
+WordHunterWoW_Dictionary_DE["arkanpartikel"] = { word = "Arkanpartikel", translation = "arcane particles", note = "" }
+WordHunterWoW_Dictionary_DE["arkanpuffer"] = { word = "Arkanpuffer", translation = "arcane Buffer", note = "" }
+WordHunterWoW_Dictionary_DE["arkanriss"] = { word = "Arkanriss", translation = "arcane Rift", note = "" }
+WordHunterWoW_Dictionary_DE["arkanverstärkung"] = { word = "Arkanverstärkung", translation = "arcane Enhancement", note = "" }
+WordHunterWoW_Dictionary_DE["arkanverteidigers"] = { word = "Arkanverteidigers", translation = "arcane Defender", note = "" }
+WordHunterWoW_Dictionary_DE["arkanvortex"] = { word = "Arkanvortex", translation = "arcane Vortex", note = "" }
+WordHunterWoW_Dictionary_DE["arkanweihrauchschwenker"] = { word = "Arkanweihrauchschwenker", translation = "arcane incense burner", note = "" }
+WordHunterWoW_Dictionary_DE["arkanzauberschaden"] = { word = "Arkanzauberschaden", translation = "arcane spell damage", note = "" }
+WordHunterWoW_Dictionary_DE["arktis"] = { word = "Arktis", translation = "arctic", note = "" }
+WordHunterWoW_Dictionary_DE["armeemesser"] = { word = "Armeemesser", translation = "army knife", note = "" }
+WordHunterWoW_Dictionary_DE["armfegers"] = { word = "Armfegers", translation = "arm sweeper's", note = "" }
+WordHunterWoW_Dictionary_DE["artefaktsuchers"] = { word = "Artefaktsuchers", translation = "artifact finder", note = "" }
+WordHunterWoW_Dictionary_DE["artefaktwissensforschung"] = { word = "Artefaktwissensforschung", translation = "artifact knowledge research", note = "" }
+WordHunterWoW_Dictionary_DE["artillerieaufklärer"] = { word = "Artillerieaufklärer", translation = "artillery reconnaissance", note = "" }
+WordHunterWoW_Dictionary_DE["artillerieexplosion"] = { word = "Artillerieexplosion", translation = "artillery explosion", note = "" }
+WordHunterWoW_Dictionary_DE["arysas"] = { word = "Arysas", translation = "Arysa's", note = "genitive of Arysa" }
+WordHunterWoW_Dictionary_DE["aschebesudelter"] = { word = "Aschebesudelter", translation = "ash-stained one", note = "" }
+WordHunterWoW_Dictionary_DE["ascheherrschaft"] = { word = "Ascheherrschaft", translation = "ash dominion", note = "" }
+WordHunterWoW_Dictionary_DE["aschener"] = { word = "Aschener", translation = "ashen", note = "inflected form of aschen (ashen)" }
+WordHunterWoW_Dictionary_DE["aschenes"] = { word = "Aschenes", translation = "ashen", note = "inflected form of aschen (ashen)" }
+WordHunterWoW_Dictionary_DE["aschenstoffgewand"] = { word = "Aschenstoffgewand", translation = "cindercloth robe", note = "" }
+WordHunterWoW_Dictionary_DE["aschenzungentalisman"] = { word = "Aschenzungentalisman", translation = "ashtongue talisman", note = "" }
+WordHunterWoW_Dictionary_DE["aschgrauen"] = { word = "aschgrauen", translation = "ashen", note = "" }
+WordHunterWoW_Dictionary_DE["aschgrauer"] = { word = "aschgrauer", translation = "ash gray", note = "" }
+WordHunterWoW_Dictionary_DE["ashcrombes"] = { word = "Ashcrombes", translation = "Ashcrombe's", note = "genitive of Ashcrombe" }
+WordHunterWoW_Dictionary_DE["ashwoods"] = { word = "Ashwoods", translation = "Ashwood's", note = "" }
+WordHunterWoW_Dictionary_DE["aspirantentablett"] = { word = "Aspirantentablett", translation = "aspirant tray", note = "" }
+WordHunterWoW_Dictionary_DE["assassinenhandschuhe"] = { word = "Assassinenhandschuhe", translation = "assassin's Gloves", note = "" }
+WordHunterWoW_Dictionary_DE["assimilierungsmagie"] = { word = "Assimilierungsmagie", translation = "assimilation magic", note = "" }
+WordHunterWoW_Dictionary_DE["astralbollwerk"] = { word = "Astralbollwerk", translation = "astral bulwark", note = "" }
+WordHunterWoW_Dictionary_DE["astralernte"] = { word = "Astralernte", translation = "astral harvesting", note = "" }
+WordHunterWoW_Dictionary_DE["astraleumraffinerie"] = { word = "Astraleumraffinerie", translation = "ethereum refinery", note = "" }
+WordHunterWoW_Dictionary_DE["astzauberstab"] = { word = "Astzauberstab", translation = "branch wand", note = "" }
+WordHunterWoW_Dictionary_DE["ataerics"] = { word = "Ataerics", translation = "Ataeric's", note = "genitive of Ataeric" }
+WordHunterWoW_Dictionary_DE["atal'aimojo"] = { word = "Atal'aimojo", translation = "Atal'ai mojo", note = "Atal'ai troll tribe + mojo" }
+WordHunterWoW_Dictionary_DE["athame"] = { word = "Athame", translation = "athame", note = "" }
+WordHunterWoW_Dictionary_DE["atrophischer"] = { word = "Atrophischer", translation = "more atrophic", note = "" }
+WordHunterWoW_Dictionary_DE["attumens"] = { word = "Attumens", translation = "Attumen's", note = "genitive of Attumen" }
+WordHunterWoW_Dictionary_DE["auchenaibewahrers"] = { word = "Auchenaibewahrers", translation = "auchenai keeper", note = "" }
+WordHunterWoW_Dictionary_DE["auchindoungeist"] = { word = "Auchindoungeist", translation = "auchindoun spirit", note = "" }
+WordHunterWoW_Dictionary_DE["audioverstärkungskristall"] = { word = "Audioverstärkungskristall", translation = "audio amplification crystal", note = "" }
+WordHunterWoW_Dictionary_DE["aufbereiteten"] = { word = "aufbereiteten", translation = "processed", note = "" }
+WordHunterWoW_Dictionary_DE["auferlegte"] = { word = "auferlegte", translation = "imposed", note = "" }
+WordHunterWoW_Dictionary_DE["auffindbaren"] = { word = "auffindbaren", translation = "discoverable", note = "" }
+WordHunterWoW_Dictionary_DE["auffüllungsborn"] = { word = "Auffüllungsborn", translation = "filling Born", note = "" }
+WordHunterWoW_Dictionary_DE["aufgabenmeister"] = { word = "Aufgabenmeister", translation = "task Master", note = "" }
+WordHunterWoW_Dictionary_DE["aufgegessener"] = { word = "aufgegessener", translation = "more eaten", note = "" }
+WordHunterWoW_Dictionary_DE["aufgelöste"] = { word = "Aufgelöste", translation = "dissolved", note = "" }
+WordHunterWoW_Dictionary_DE["aufgelöstes"] = { word = "Aufgelöstes", translation = "dissolved", note = "" }
+WordHunterWoW_Dictionary_DE["aufgemuntert"] = { word = "aufgemuntert", translation = "cheered up", note = "" }
+WordHunterWoW_Dictionary_DE["aufgeschlitzter"] = { word = "Aufgeschlitzter", translation = "slasher", note = "" }
+WordHunterWoW_Dictionary_DE["aufgeschobenes"] = { word = "Aufgeschobenes", translation = "postponed", note = "" }
+WordHunterWoW_Dictionary_DE["aufgetrennte"] = { word = "aufgetrennte", translation = "separated", note = "" }
+WordHunterWoW_Dictionary_DE["aufgewendeten"] = { word = "aufgewendeten", translation = "spent", note = "" }
+WordHunterWoW_Dictionary_DE["aufholjagd"] = { word = "Aufholjagd", translation = "catching up", note = "" }
+WordHunterWoW_Dictionary_DE["auflösungszauber"] = { word = "Auflösungszauber", translation = "dissolution spell", note = "" }
+WordHunterWoW_Dictionary_DE["aufregungsstufe"] = { word = "Aufregungsstufe", translation = "excitement level", note = "" }
+WordHunterWoW_Dictionary_DE["aufrief"] = { word = "aufrief", translation = "called out", note = "" }
+WordHunterWoW_Dictionary_DE["aufschlussreiche"] = { word = "aufschlussreiche", translation = "insightful", note = "" }
+WordHunterWoW_Dictionary_DE["aufseherhammer"] = { word = "Aufseherhammer", translation = "overseer's hammer", note = "" }
+WordHunterWoW_Dictionary_DE["aufseherklinge"] = { word = "Aufseherklinge", translation = "overseer Blade", note = "" }
+WordHunterWoW_Dictionary_DE["aufseherrundschild"] = { word = "Aufseherrundschild", translation = "overseer's round shield", note = "" }
+WordHunterWoW_Dictionary_DE["aufspaltet"] = { word = "aufspaltet", translation = "splits up", note = "" }
+WordHunterWoW_Dictionary_DE["aufspiessende"] = { word = "Aufspießende", translation = "impaling ends", note = "" }
+WordHunterWoW_Dictionary_DE["aufsteigend"] = { word = "Aufsteigend", translation = "ascending", note = "" }
+WordHunterWoW_Dictionary_DE["aufstellvorrichtung"] = { word = "Aufstellvorrichtung", translation = "mounting device; stand", note = "" }
+WordHunterWoW_Dictionary_DE["aufwertungssets"] = { word = "Aufwertungssets", translation = "upgrade sets", note = "" }
+WordHunterWoW_Dictionary_DE["aufwogen"] = { word = "Aufwogen", translation = "outweighed", note = "" }
+WordHunterWoW_Dictionary_DE["aufwühlender"] = { word = "Aufwühlender", translation = "more disturbing", note = "" }
+WordHunterWoW_Dictionary_DE["aufzugboss"] = { word = "Aufzugboss", translation = "elevator boss", note = "" }
+WordHunterWoW_Dictionary_DE["augarierweckers"] = { word = "Augarierweckers", translation = "augarian alarm clock", note = "" }
+WordHunterWoW_Dictionary_DE["augenfeuer"] = { word = "Augenfeuer", translation = "eyefire", note = "" }
+WordHunterWoW_Dictionary_DE["augmentiert"] = { word = "Augmentiert", translation = "augmented", note = "" }
+WordHunterWoW_Dictionary_DE["auktionatoren"] = { word = "Auktionatoren", translation = "auctioneers", note = "" }
+WordHunterWoW_Dictionary_DE["auktionserwerbungen"] = { word = "Auktionserwerbungen", translation = "auction acquisitions", note = "" }
+WordHunterWoW_Dictionary_DE["ausbildungspfeife"] = { word = "Ausbildungspfeife", translation = "training whistle", note = "" }
+WordHunterWoW_Dictionary_DE["ausblenden"] = { word = "ausblenden", translation = "hide", note = "" }
+WordHunterWoW_Dictionary_DE["auseinandersetzt"] = { word = "auseinandersetzt", translation = "explains", note = "" }
+WordHunterWoW_Dictionary_DE["ausfährt"] = { word = "ausfährt", translation = "drives out", note = "" }
+WordHunterWoW_Dictionary_DE["ausgab"] = { word = "ausgab", translation = "issued", note = "" }
+WordHunterWoW_Dictionary_DE["ausgangsteleporter"] = { word = "Ausgangsteleporter", translation = "exit teleporter", note = "" }
+WordHunterWoW_Dictionary_DE["ausgedient"] = { word = "Ausgedient", translation = "obsolete", note = "" }
+WordHunterWoW_Dictionary_DE["ausgefüllter"] = { word = "ausgefüllter", translation = "more filled out", note = "" }
+WordHunterWoW_Dictionary_DE["ausgegebenen"] = { word = "ausgegebenen", translation = "issued", note = "" }
+WordHunterWoW_Dictionary_DE["ausgeliefertes"] = { word = "ausgeliefertes", translation = "delivered", note = "" }
+WordHunterWoW_Dictionary_DE["ausgemerzte"] = { word = "ausgemerzte", translation = "eradicated", note = "" }
+WordHunterWoW_Dictionary_DE["ausgeschimpft"] = { word = "ausgeschimpft", translation = "scolded", note = "" }
+WordHunterWoW_Dictionary_DE["ausgewiesener"] = { word = "ausgewiesener", translation = "more designated", note = "" }
+WordHunterWoW_Dictionary_DE["ausgewirkt"] = { word = "ausgewirkt", translation = "impacted", note = "" }
+WordHunterWoW_Dictionary_DE["ausgewürgte"] = { word = "Ausgewürgte", translation = "choked out ones", note = "" }
+WordHunterWoW_Dictionary_DE["ausgrabungsmantel"] = { word = "Ausgrabungsmantel", translation = "excavation coat", note = "" }
+WordHunterWoW_Dictionary_DE["auskeilte"] = { word = "auskeilte", translation = "wedged out", note = "" }
+WordHunterWoW_Dictionary_DE["auslassstrahl"] = { word = "Auslassstrahl", translation = "exhaust jet", note = "" }
+WordHunterWoW_Dictionary_DE["auslaugen"] = { word = "auslaugen", translation = "leach out", note = "" }
+WordHunterWoW_Dictionary_DE["auslöschender"] = { word = "Auslöschender", translation = "more obliterating", note = "" }
+WordHunterWoW_Dictionary_DE["auslöschungsbogen"] = { word = "Auslöschungsbogen", translation = "extinction Arc", note = "" }
+WordHunterWoW_Dictionary_DE["auslöschungsstrahl"] = { word = "Auslöschungsstrahl", translation = "extinction Ray", note = "" }
+WordHunterWoW_Dictionary_DE["auspuffdämpfern"] = { word = "Auspuffdämpfern", translation = "exhaust mufflers", note = "" }
+WordHunterWoW_Dictionary_DE["auspuffrohre"] = { word = "Auspuffrohre", translation = "exhaust pipes", note = "" }
+WordHunterWoW_Dictionary_DE["ausrangierter"] = { word = "ausrangierter", translation = "discarded", note = "" }
+WordHunterWoW_Dictionary_DE["ausrottungsschlag"] = { word = "Ausrottungsschlag", translation = "extermination Strike", note = "" }
+WordHunterWoW_Dictionary_DE["ausrutscher"] = { word = "Ausrutscher", translation = "slip-up", note = "" }
+WordHunterWoW_Dictionary_DE["ausrüstbaren"] = { word = "ausrüstbaren", translation = "equippable", note = "" }
+WordHunterWoW_Dictionary_DE["ausrüstungsplätze"] = { word = "Ausrüstungsplätze", translation = "equipment slots", note = "" }
+WordHunterWoW_Dictionary_DE["ausrüstungsskalierung"] = { word = "Ausrüstungsskalierung", translation = "equipment scaling", note = "" }
+WordHunterWoW_Dictionary_DE["aussortierte"] = { word = "Aussortierte", translation = "sorted out", note = "" }
+WordHunterWoW_Dictionary_DE["ausstatterei"] = { word = "Ausstatterei", translation = "outfitting shop", note = "" }
+WordHunterWoW_Dictionary_DE["ausstatterstoffrüstung"] = { word = "Ausstatterstoffrüstung", translation = "outfitter's cloth armor", note = "" }
+WordHunterWoW_Dictionary_DE["ausstieg"] = { word = "Ausstieg", translation = "exit", note = "" }
+WordHunterWoW_Dictionary_DE["ausstossstrahl"] = { word = "Ausstoßstrahl", translation = "ejection jet", note = "" }
+WordHunterWoW_Dictionary_DE["ausströmender"] = { word = "Ausströmender", translation = "outflowing", note = "" }
+WordHunterWoW_Dictionary_DE["ausweichender"] = { word = "Ausweichender", translation = "more evasive", note = "" }
+WordHunterWoW_Dictionary_DE["auswirkten"] = { word = "auswirkten", translation = "impacted", note = "" }
+WordHunterWoW_Dictionary_DE["auswürgen"] = { word = "Auswürgen", translation = "choking out", note = "" }
+WordHunterWoW_Dictionary_DE["auszupeitschen"] = { word = "auszupeitschen", translation = "to whip", note = "" }
+WordHunterWoW_Dictionary_DE["avalas"] = { word = "Avalas", translation = "Avala's", note = "genitive of Avala" }
+WordHunterWoW_Dictionary_DE["avelinas"] = { word = "Avelinas", translation = "Avelina's", note = "genitive of Avelina" }
+WordHunterWoW_Dictionary_DE["avools"] = { word = "Avools", translation = "Avool's", note = "genitive of Avool" }
+WordHunterWoW_Dictionary_DE["axtnagel"] = { word = "Axtnagel", translation = "ax nail", note = "" }
+WordHunterWoW_Dictionary_DE["axtschmiedekunst"] = { word = "Axtschmiedekunst", translation = "ax forging", note = "" }
+WordHunterWoW_Dictionary_DE["aynashas"] = { word = "Aynashas", translation = "Aynasha's", note = "genitive of Aynasha" }
+WordHunterWoW_Dictionary_DE["azeritabsorbierung"] = { word = "Azeritabsorbierung", translation = "azerite Absorption", note = "" }
+WordHunterWoW_Dictionary_DE["azeritbeschuss"] = { word = "Azeritbeschuss", translation = "azerite bombardment", note = "" }
+WordHunterWoW_Dictionary_DE["azeritbrustharnisch"] = { word = "Azeritbrustharnisch", translation = "azerite breastplate", note = "" }
+WordHunterWoW_Dictionary_DE["azeritexplosion"] = { word = "Azeritexplosion", translation = "azerite explosion", note = "" }
+WordHunterWoW_Dictionary_DE["azeritgeschossabsorbierung"] = { word = "Azeritgeschossabsorbierung", translation = "azerite bullet absorption", note = "" }
+WordHunterWoW_Dictionary_DE["azeritgeschosse"] = { word = "Azeritgeschosse", translation = "azerite bullets", note = "" }
+WordHunterWoW_Dictionary_DE["azeritgewinn"] = { word = "Azeritgewinn", translation = "azerite gain", note = "" }
+WordHunterWoW_Dictionary_DE["azerithelm"] = { word = "Azerithelm", translation = "azerite helmet", note = "" }
+WordHunterWoW_Dictionary_DE["azeritinfusion"] = { word = "Azeritinfusion", translation = "azerite infusion", note = "" }
+WordHunterWoW_Dictionary_DE["azeritschiftung"] = { word = "Azeritschiftung", translation = "azerite Spaulders", note = "" }
+WordHunterWoW_Dictionary_DE["azeritschutz"] = { word = "Azeritschutz", translation = "azerite protection", note = "" }
+WordHunterWoW_Dictionary_DE["azeritverderbnis"] = { word = "Azeritverderbnis", translation = "azerite Corruption", note = "" }
+WordHunterWoW_Dictionary_DE["azerothiumbarren"] = { word = "Azerothiumbarren", translation = "Azerothium bars", note = "" }
+WordHunterWoW_Dictionary_DE["azerothiumbeinplatten"] = { word = "Azerothiumbeinplatten", translation = "Azerothium legplates", note = "" }
+WordHunterWoW_Dictionary_DE["azerothminis"] = { word = "Azerothminis", translation = "Azeroth minis", note = "" }
+WordHunterWoW_Dictionary_DE["azgalors"] = { word = "Azgalors", translation = "Azgalor's", note = "genitive of Azgalor" }
+WordHunterWoW_Dictionary_DE["azores"] = { word = "Azores", translation = "Azore's", note = "genitive of Azore" }
+WordHunterWoW_Dictionary_DE["azrethocs"] = { word = "Azrethocs", translation = "Azrethoc's", note = "genitive of Azrethoc" }
+WordHunterWoW_Dictionary_DE["azshara-krater"] = { word = "Azshara-Krater", translation = "Azshara Crater", note = "" }
+WordHunterWoW_Dictionary_DE["azurkatastrophe"] = { word = "Azurkatastrophe", translation = "azure Cataclysm", note = "" }
+WordHunterWoW_Dictionary_DE["azurlichtweisen"] = { word = "Azurlichtweisen", translation = "azure Light Sages", note = "" }
+WordHunterWoW_Dictionary_DE["azurschuppensiegels"] = { word = "Azurschuppensiegels", translation = "azurescale Seal", note = "" }
+WordHunterWoW_Dictionary_DE["babyfurbolg"] = { word = "Babyfurbolg", translation = "baby furbolg", note = "" }
+WordHunterWoW_Dictionary_DE["badabumm"] = { word = "Badabumm", translation = "kaboom; boom", note = "onomatopoeia for an explosion" }
+WordHunterWoW_Dictionary_DE["badbrück"] = { word = "Badbrück", translation = "Badbrück", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["baghnakh"] = { word = "Baghnakh", translation = "Baghnakh", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["balancierte"] = { word = "Balancierte", translation = "balanced", note = "" }
+WordHunterWoW_Dictionary_DE["balgbeinschützer"] = { word = "Balgbeinschützer", translation = "bellows leg guards", note = "" }
+WordHunterWoW_Dictionary_DE["balghelm"] = { word = "Balghelm", translation = "bellows helmet", note = "" }
+WordHunterWoW_Dictionary_DE["ballistenschuss"] = { word = "Ballistenschuss", translation = "ballista shot", note = "" }
+WordHunterWoW_Dictionary_DE["balnazzar-verwandlung"] = { word = "Balnazzar-Verwandlung", translation = "balnazzar transformation", note = "" }
+WordHunterWoW_Dictionary_DE["banalem"] = { word = "Banalem", translation = "banal", note = "" }
+WordHunterWoW_Dictionary_DE["bananenbreitseite"] = { word = "Bananenbreitseite", translation = "banana broadside", note = "" }
+WordHunterWoW_Dictionary_DE["banditenanführer"] = { word = "Banditenanführer", translation = "bandit leader", note = "" }
+WordHunterWoW_Dictionary_DE["banditenhöhle"] = { word = "Banditenhöhle", translation = "bandit cave", note = "" }
+WordHunterWoW_Dictionary_DE["banditenstrassenräubern"] = { word = "Banditenstraßenräubern", translation = "bandit highway robbers", note = "" }
+WordHunterWoW_Dictionary_DE["banditenwams"] = { word = "Banditenwams", translation = "bandit jerkin", note = "" }
+WordHunterWoW_Dictionary_DE["bandsägen-gelenkbänder"] = { word = "Bandsägen-Gelenkbänder", translation = "bandsaw bracers", note = "" }
+WordHunterWoW_Dictionary_DE["bangalashs"] = { word = "Bangalashs", translation = "Bangalash's", note = "genitive of Bangalash" }
+WordHunterWoW_Dictionary_DE["bankplätze"] = { word = "Bankplätze", translation = "bank places", note = "" }
+WordHunterWoW_Dictionary_DE["bankzugriff"] = { word = "Bankzugriff", translation = "bank access", note = "" }
+WordHunterWoW_Dictionary_DE["bannbrechers"] = { word = "Bannbrechers", translation = "spellbreaker", note = "" }
+WordHunterWoW_Dictionary_DE["banne"] = { word = "Banne", translation = "ban", note = "" }
+WordHunterWoW_Dictionary_DE["banneffektart"] = { word = "Banneffektart", translation = "spell effect type", note = "" }
+WordHunterWoW_Dictionary_DE["bannerfetzen"] = { word = "Bannerfetzen", translation = "banner scraps", note = "" }
+WordHunterWoW_Dictionary_DE["bannerträgers"] = { word = "Bannerträgers", translation = "standard bearer", note = "" }
+WordHunterWoW_Dictionary_DE["bansheeschrei"] = { word = "Bansheeschrei", translation = "banshee scream", note = "" }
+WordHunterWoW_Dictionary_DE["barbiersessel"] = { word = "Barbiersessel", translation = "barber chair", note = "" }
+WordHunterWoW_Dictionary_DE["bartons"] = { word = "Bartons", translation = "Barton's", note = "" }
+WordHunterWoW_Dictionary_DE["basilisken-sehnengürtel"] = { word = "Basilisken-Sehnengürtel", translation = "basilisk Tendon Belt", note = "" }
+WordHunterWoW_Dictionary_DE["basisrüstung"] = { word = "Basisrüstung", translation = "basic armor", note = "" }
+WordHunterWoW_Dictionary_DE["bast"] = { word = "Bast", translation = "bast; inner bark", note = "plant fiber; not English 'bast'" }
+WordHunterWoW_Dictionary_DE["bataari-invasion"] = { word = "Bataari-Invasion", translation = "bataari invasion", note = "" }
+WordHunterWoW_Dictionary_DE["batterieentladung"] = { word = "Batterieentladung", translation = "battery discharge", note = "" }
+WordHunterWoW_Dictionary_DE["baubarrikade"] = { word = "Baubarrikade", translation = "construction barricade", note = "" }
+WordHunterWoW_Dictionary_DE["bauchhautgamaschen"] = { word = "Bauchhautgamaschen", translation = "belly skin leggings", note = "" }
+WordHunterWoW_Dictionary_DE["bauchklatscher"] = { word = "Bauchklatscher", translation = "belly flops", note = "" }
+WordHunterWoW_Dictionary_DE["bauernschlägel"] = { word = "Bauernschlägel", translation = "farmer's mallet", note = "" }
+WordHunterWoW_Dictionary_DE["baumborkensegen"] = { word = "Baumborkensegen", translation = "tree bark blessing", note = "" }
+WordHunterWoW_Dictionary_DE["baumrinden-läuterungselixier"] = { word = "Baumrinden-Läuterungselixier", translation = "tree Bark Purification Elixir", note = "" }
+WordHunterWoW_Dictionary_DE["baumrindenfurbolgs"] = { word = "Baumrindenfurbolgs", translation = "Barkskin furbolgs", note = "" }
+WordHunterWoW_Dictionary_DE["baumrindenstamms"] = { word = "Baumrindenstamms", translation = "tree bark trunk", note = "" }
+WordHunterWoW_Dictionary_DE["baumzuchtset"] = { word = "Baumzuchtset", translation = "tree growing kit", note = "" }
+WordHunterWoW_Dictionary_DE["bauplätze"] = { word = "Bauplätze", translation = "building sites", note = "" }
+WordHunterWoW_Dictionary_DE["bauxit"] = { word = "Bauxit", translation = "bauxite", note = "" }
+WordHunterWoW_Dictionary_DE["baynes"] = { word = "Baynes", translation = "Bayne's", note = "genitive of Bayne" }
+WordHunterWoW_Dictionary_DE["beazels"] = { word = "Beazels", translation = "Beazel's", note = "genitive of Beazel" }
+WordHunterWoW_Dictionary_DE["bebensprung"] = { word = "Bebensprung", translation = "quake jump", note = "" }
+WordHunterWoW_Dictionary_DE["bedienstetenglöckchen"] = { word = "Bedienstetenglöckchen", translation = "servant's bell", note = "" }
+WordHunterWoW_Dictionary_DE["bedingungslose"] = { word = "Bedingungslose", translation = "unconditional", note = "" }
+WordHunterWoW_Dictionary_DE["bedrohungsneutralisierung"] = { word = "Bedrohungsneutralisierung", translation = "threat neutralization", note = "" }
+WordHunterWoW_Dictionary_DE["beeinflussbare"] = { word = "beeinflussbare", translation = "influenceable", note = "" }
+WordHunterWoW_Dictionary_DE["beerens"] = { word = "Beerens", translation = "Beeren's", note = "genitive of Beeren" }
+WordHunterWoW_Dictionary_DE["befehlsgebrüll"] = { word = "Befehlsgebrüll", translation = "yelling commands", note = "" }
+WordHunterWoW_Dictionary_DE["befehlsklette"] = { word = "Befehlsklette", translation = "command burdock", note = "" }
+WordHunterWoW_Dictionary_DE["beflügelung"] = { word = "Beflügelung", translation = "inspiration", note = "" }
+WordHunterWoW_Dictionary_DE["beg-ei-sterung"] = { word = "Beg-Ei-sterung", translation = "enthusiasm", note = "" }
+WordHunterWoW_Dictionary_DE["begehrliches"] = { word = "begehrliches", translation = "desirable", note = "" }
+WordHunterWoW_Dictionary_DE["beglaubigter"] = { word = "beglaubigter", translation = "certified", note = "" }
+WordHunterWoW_Dictionary_DE["begleiteten"] = { word = "begleiteten", translation = "accompanied", note = "" }
+WordHunterWoW_Dictionary_DE["begrenzendes"] = { word = "Begrenzendes", translation = "limiting", note = "" }
+WordHunterWoW_Dictionary_DE["begräbnisstätten"] = { word = "Begräbnisstätten", translation = "burial sites", note = "" }
+WordHunterWoW_Dictionary_DE["begründete"] = { word = "begründete", translation = "justified", note = "" }
+WordHunterWoW_Dictionary_DE["begrüssungsbellen"] = { word = "Begrüßungsbellen", translation = "greeting bark", note = "" }
+WordHunterWoW_Dictionary_DE["behauen"] = { word = "Behauen", translation = "hewn", note = "" }
+WordHunterWoW_Dictionary_DE["beheimatete"] = { word = "beheimatete", translation = "homed", note = "" }
+WordHunterWoW_Dictionary_DE["behüterkartensetschachtel"] = { word = "Behüterkartensetschachtel", translation = "warden card set box", note = "" }
+WordHunterWoW_Dictionary_DE["behütersiegel"] = { word = "Behütersiegel", translation = "guardian Seal", note = "" }
+WordHunterWoW_Dictionary_DE["beichtband"] = { word = "Beichtband", translation = "confession tape", note = "" }
+WordHunterWoW_Dictionary_DE["beichtbindungen"] = { word = "Beichtbindungen", translation = "confessional bindings", note = "" }
+WordHunterWoW_Dictionary_DE["beichtgugel"] = { word = "Beichtgugel", translation = "confession gugel", note = "" }
+WordHunterWoW_Dictionary_DE["beichtgötze"] = { word = "Beichtgötze", translation = "confessional idol", note = "" }
+WordHunterWoW_Dictionary_DE["beichthandschuhe"] = { word = "Beichthandschuhe", translation = "confessional gloves", note = "" }
+WordHunterWoW_Dictionary_DE["beichthose"] = { word = "Beichthose", translation = "confessional pants", note = "" }
+WordHunterWoW_Dictionary_DE["beichtmantel"] = { word = "Beichtmantel", translation = "confessional cloak", note = "" }
+WordHunterWoW_Dictionary_DE["beichtring"] = { word = "Beichtring", translation = "confession ring", note = "" }
+WordHunterWoW_Dictionary_DE["beichtrobe"] = { word = "Beichtrobe", translation = "confessional robe", note = "" }
+WordHunterWoW_Dictionary_DE["beichtschärpe"] = { word = "Beichtschärpe", translation = "confessional sash", note = "" }
+WordHunterWoW_Dictionary_DE["beichtstein"] = { word = "Beichtstein", translation = "confession stone", note = "" }
+WordHunterWoW_Dictionary_DE["beichtstiefel"] = { word = "Beichtstiefel", translation = "confession boots", note = "" }
+WordHunterWoW_Dictionary_DE["beichtumhang"] = { word = "Beichtumhang", translation = "confessional cloak", note = "" }
+WordHunterWoW_Dictionary_DE["beinkleidern"] = { word = "Beinkleidern", translation = "trousers", note = "" }
+WordHunterWoW_Dictionary_DE["beinsiegel"] = { word = "Beinsiegel", translation = "leg seal", note = "" }
+WordHunterWoW_Dictionary_DE["bekehrten"] = { word = "Bekehrten", translation = "converts", note = "" }
+WordHunterWoW_Dictionary_DE["bekomm's"] = { word = "bekomm's", translation = "get it", note = "" }
+WordHunterWoW_Dictionary_DE["belagerungsballiste"] = { word = "Belagerungsballiste", translation = "siege ballista", note = "" }
+WordHunterWoW_Dictionary_DE["belagerungsbombe"] = { word = "Belagerungsbombe", translation = "siege bomb", note = "" }
+WordHunterWoW_Dictionary_DE["belagerungsbrecherschlag"] = { word = "Belagerungsbrecherschlag", translation = "siege Breaker Strike", note = "" }
+WordHunterWoW_Dictionary_DE["belagerungsgeschoss"] = { word = "Belagerungsgeschoss", translation = "siege shell", note = "" }
+WordHunterWoW_Dictionary_DE["belagerungsingenieurs"] = { word = "Belagerungsingenieurs", translation = "siege engineer", note = "" }
+WordHunterWoW_Dictionary_DE["belagerungsnova"] = { word = "Belagerungsnova", translation = "siege Nova", note = "" }
+WordHunterWoW_Dictionary_DE["belamoores"] = { word = "Belamoores", translation = "Belamoore's", note = "genitive of Belamoore" }
+WordHunterWoW_Dictionary_DE["belesenen"] = { word = "Belesenen", translation = "well-read", note = "" }
+WordHunterWoW_Dictionary_DE["bellaras"] = { word = "Bellaras", translation = "Bellara's", note = "genitive of Bellara" }
+WordHunterWoW_Dictionary_DE["bellas"] = { word = "Bellas", translation = "Bella's", note = "" }
+WordHunterWoW_Dictionary_DE["belnistraszs"] = { word = "Belnistraszs", translation = "Belnistrasz's", note = "genitive of Belnistrasz" }
+WordHunterWoW_Dictionary_DE["bemächtigte"] = { word = "bemächtigte", translation = "empowered", note = "" }
+WordHunterWoW_Dictionary_DE["bequemeren"] = { word = "bequemeren", translation = "more comfortable", note = "" }
+WordHunterWoW_Dictionary_DE["berduns"] = { word = "Berduns", translation = "Berdun's", note = "genitive of Berdun" }
+WordHunterWoW_Dictionary_DE["bereichsauslöser"] = { word = "Bereichsauslöser", translation = "area trigger", note = "" }
+WordHunterWoW_Dictionary_DE["bergbauader"] = { word = "Bergbauader", translation = "mining vein", note = "" }
+WordHunterWoW_Dictionary_DE["bergbauhelm"] = { word = "Bergbauhelm", translation = "mining helmet", note = "" }
+WordHunterWoW_Dictionary_DE["bergbauknoten"] = { word = "Bergbauknoten", translation = "mining nodes", note = "" }
+WordHunterWoW_Dictionary_DE["bergbaumethoden"] = { word = "Bergbaumethoden", translation = "mining methods", note = "" }
+WordHunterWoW_Dictionary_DE["bergbauressourcen"] = { word = "Bergbauressourcen", translation = "mining resources", note = "" }
+WordHunterWoW_Dictionary_DE["bergbauzubehör"] = { word = "Bergbauzubehör", translation = "mining accessories", note = "" }
+WordHunterWoW_Dictionary_DE["berggebiet"] = { word = "Berggebiet", translation = "mountain area", note = "" }
+WordHunterWoW_Dictionary_DE["berggebieten"] = { word = "Berggebieten", translation = "mountain areas", note = "" }
+WordHunterWoW_Dictionary_DE["bergwort"] = { word = "Bergwort", translation = "mountain word; mining term", note = "" }
+WordHunterWoW_Dictionary_DE["berichtsbündel"] = { word = "Berichtsbündel", translation = "report bundle", note = "" }
+WordHunterWoW_Dictionary_DE["bernenergie"] = { word = "Bernenergie", translation = "bern energy", note = "" }
+WordHunterWoW_Dictionary_DE["berngefängnis"] = { word = "Berngefängnis", translation = "bern prison", note = "" }
+WordHunterWoW_Dictionary_DE["bernparasiten"] = { word = "Bernparasiten", translation = "bern parasites", note = "" }
+WordHunterWoW_Dictionary_DE["bernsteins"] = { word = "Bernsteins", translation = "amber's", note = "genitive of Bernstein (amber)" }
+WordHunterWoW_Dictionary_DE["berserkeransturm"] = { word = "Berserkeransturm", translation = "berserker Rush", note = "" }
+WordHunterWoW_Dictionary_DE["berserkerfesseln"] = { word = "Berserkerfesseln", translation = "berserker shackles", note = "" }
+WordHunterWoW_Dictionary_DE["berufes"] = { word = "Berufes", translation = "profession", note = "" }
+WordHunterWoW_Dictionary_DE["berufsausrüstung"] = { word = "Berufsausrüstung", translation = "profession equipment", note = "beruf (profession) + ausrüstung (equipment)" }
+WordHunterWoW_Dictionary_DE["berufsrezepte"] = { word = "Berufsrezepte", translation = "profession recipes", note = "beruf (profession) + rezepte (recipes)" }
+WordHunterWoW_Dictionary_DE["berufsschläger"] = { word = "Berufsschläger", translation = "profession thug", note = "" }
+WordHunterWoW_Dictionary_DE["berufssteinen"] = { word = "Berufssteinen", translation = "profession stones", note = "" }
+WordHunterWoW_Dictionary_DE["berufsstufe"] = { word = "Berufsstufe", translation = "profession level", note = "beruf (profession) + stufe (level)" }
+WordHunterWoW_Dictionary_DE["berufswerkzeuge"] = { word = "Berufswerkzeuge", translation = "profession tools", note = "" }
+WordHunterWoW_Dictionary_DE["berufswerkzeugverzauberungen"] = { word = "Berufswerkzeugverzauberungen", translation = "profession tool enchantments", note = "" }
+WordHunterWoW_Dictionary_DE["berufszubehör"] = { word = "Berufszubehör", translation = "profession accessories", note = "beruf (profession) + zubehör (accessories)" }
+WordHunterWoW_Dictionary_DE["beryllium"] = { word = "Beryllium", translation = "beryllium", note = "" }
+WordHunterWoW_Dictionary_DE["beschaffungsspezialisierung"] = { word = "Beschaffungsspezialisierung", translation = "procurement specialization", note = "" }
+WordHunterWoW_Dictionary_DE["beschleunigende"] = { word = "Beschleunigende", translation = "accelerating", note = "" }
+WordHunterWoW_Dictionary_DE["beschleunigender"] = { word = "beschleunigender", translation = "accelerating", note = "" }
+WordHunterWoW_Dictionary_DE["beschwörungsdesorientierung"] = { word = "Beschwörungsdesorientierung", translation = "summoning disorientation", note = "" }
+WordHunterWoW_Dictionary_DE["beschwörungsfetisch"] = { word = "Beschwörungsfetisch", translation = "summoning fetish", note = "" }
+WordHunterWoW_Dictionary_DE["besinnungsanhänger"] = { word = "Besinnungsanhänger", translation = "reflection pendant", note = "" }
+WordHunterWoW_Dictionary_DE["besinnungstuch"] = { word = "Besinnungstuch", translation = "reflection cloth", note = "" }
+WordHunterWoW_Dictionary_DE["bestialisches"] = { word = "Bestialisches", translation = "bestial", note = "" }
+WordHunterWoW_Dictionary_DE["bestienbalgarmschienen"] = { word = "Bestienbalgarmschienen", translation = "beasthide bracers", note = "" }
+WordHunterWoW_Dictionary_DE["bestienbalgarmsplinte"] = { word = "Bestienbalgarmsplinte", translation = "beast Hide Arm Splitters", note = "" }
+WordHunterWoW_Dictionary_DE["bestienbalgbeinschützer"] = { word = "Bestienbalgbeinschützer", translation = "beasthide Legguards", note = "" }
+WordHunterWoW_Dictionary_DE["bestienbalgbrustplatte"] = { word = "Bestienbalgbrustplatte", translation = "beasthide Breastplate", note = "" }
+WordHunterWoW_Dictionary_DE["bestienbalgfusslappen"] = { word = "Bestienbalgfußlappen", translation = "beasthide Footwraps", note = "" }
+WordHunterWoW_Dictionary_DE["bestienbalggamaschen"] = { word = "Bestienbalggamaschen", translation = "beasthide Leggings", note = "" }
+WordHunterWoW_Dictionary_DE["bestienbalggurt"] = { word = "Bestienbalggurt", translation = "beasthide Girdle", note = "" }
+WordHunterWoW_Dictionary_DE["bestienbalghandschuhe"] = { word = "Bestienbalghandschuhe", translation = "beasthide Gloves", note = "" }
+WordHunterWoW_Dictionary_DE["bestienbalghelm"] = { word = "Bestienbalghelm", translation = "beasthide Helmet", note = "" }
+WordHunterWoW_Dictionary_DE["bestienbalgschiftung"] = { word = "Bestienbalgschiftung", translation = "beasthide Spaulders", note = "" }
+WordHunterWoW_Dictionary_DE["bestienbalgschleier"] = { word = "Bestienbalgschleier", translation = "beasthide Veil", note = "" }
+WordHunterWoW_Dictionary_DE["bestienbalgschulterklappen"] = { word = "Bestienbalgschulterklappen", translation = "beasthide epaulettes", note = "" }
+WordHunterWoW_Dictionary_DE["bestienbalgstiefel"] = { word = "Bestienbalgstiefel", translation = "beasthide Boots", note = "" }
+WordHunterWoW_Dictionary_DE["bestienbalgstulpen"] = { word = "Bestienbalgstulpen", translation = "beasthide Gauntlets", note = "" }
+WordHunterWoW_Dictionary_DE["bestienbalgtaillenschutz"] = { word = "Bestienbalgtaillenschutz", translation = "beasthide Waist Guard", note = "" }
+WordHunterWoW_Dictionary_DE["bestienbalgtunika"] = { word = "Bestienbalgtunika", translation = "beasthide tunic", note = "" }
+WordHunterWoW_Dictionary_DE["bestienbollwerken"] = { word = "Bestienbollwerken", translation = "beast strongholds", note = "" }
+WordHunterWoW_Dictionary_DE["bestiengegenständen"] = { word = "Bestiengegenständen", translation = "beast items", note = "" }
+WordHunterWoW_Dictionary_DE["bestieninnereien"] = { word = "Bestieninnereien", translation = "beast innards", note = "" }
+WordHunterWoW_Dictionary_DE["bestientöters"] = { word = "Bestientöters", translation = "beast Slayer", note = "" }
+WordHunterWoW_Dictionary_DE["bestrafermine"] = { word = "Bestrafermine", translation = "punishment dates", note = "" }
+WordHunterWoW_Dictionary_DE["beständigkeitsauszeichnung"] = { word = "Beständigkeitsauszeichnung", translation = "consistency Award", note = "" }
+WordHunterWoW_Dictionary_DE["beständigkeitshalsreif"] = { word = "Beständigkeitshalsreif", translation = "durability choker", note = "" }
+WordHunterWoW_Dictionary_DE["beständigkeitssignet"] = { word = "Beständigkeitssignet", translation = "durability signet", note = "" }
+WordHunterWoW_Dictionary_DE["beständigkeitsumhang"] = { word = "Beständigkeitsumhang", translation = "endurance Cloak", note = "" }
+WordHunterWoW_Dictionary_DE["bestätigungsdialog"] = { word = "Bestätigungsdialog", translation = "confirmation dialog", note = "" }
+WordHunterWoW_Dictionary_DE["besudelnde"] = { word = "Besudelnde", translation = "defiling", note = "" }
+WordHunterWoW_Dictionary_DE["betreibers"] = { word = "Betreibers", translation = "operator", note = "" }
+WordHunterWoW_Dictionary_DE["betriebssicherheit"] = { word = "Betriebssicherheit", translation = "operational safety", note = "" }
+WordHunterWoW_Dictionary_DE["betrogenen"] = { word = "betrogenen", translation = "cheated", note = "" }
+WordHunterWoW_Dictionary_DE["betrugg"] = { word = "Betrugg", translation = "fraud", note = "" }
+WordHunterWoW_Dictionary_DE["bettelmönchs"] = { word = "Bettelmönchs", translation = "begging monks", note = "" }
+WordHunterWoW_Dictionary_DE["bettlergamaschen"] = { word = "Bettlergamaschen", translation = "beggar's leggings", note = "" }
+WordHunterWoW_Dictionary_DE["betäubter"] = { word = "Betäubter", translation = "stunned", note = "" }
+WordHunterWoW_Dictionary_DE["betörerklinge"] = { word = "Betörerklinge", translation = "beguiler Blade", note = "" }
+WordHunterWoW_Dictionary_DE["beutearena"] = { word = "Beutearena", translation = "loot Arena", note = "" }
+WordHunterWoW_Dictionary_DE["beutebombe"] = { word = "Beutebombe", translation = "loot bomb", note = "" }
+WordHunterWoW_Dictionary_DE["beutejagdanzeige"] = { word = "Beutejagdanzeige", translation = "prey hunting display", note = "" }
+WordHunterWoW_Dictionary_DE["bewegungseinschränkender"] = { word = "bewegungseinschränkender", translation = "more restrictive of movement", note = "" }
+WordHunterWoW_Dictionary_DE["bewegungsempo"] = { word = "Bewegungsempo", translation = "movement em", note = "" }
+WordHunterWoW_Dictionary_DE["bewegungsgeschwidigkeit"] = { word = "Bewegungsgeschwidigkeit", translation = "speed ​​of movement", note = "" }
+WordHunterWoW_Dictionary_DE["bewegungskraft"] = { word = "Bewegungskraft", translation = "motive power", note = "" }
+WordHunterWoW_Dictionary_DE["bewährter"] = { word = "Bewährter", translation = "more proven", note = "" }
+WordHunterWoW_Dictionary_DE["bezwingertrophäe"] = { word = "Bezwingertrophäe", translation = "conqueror Trophy", note = "" }
+WordHunterWoW_Dictionary_DE["bibliothekarsgamaschen"] = { word = "Bibliothekarsgamaschen", translation = "librarian leggings", note = "" }
+WordHunterWoW_Dictionary_DE["bibliotheksläufer"] = { word = "Bibliotheksläufer", translation = "library Runner", note = "" }
+WordHunterWoW_Dictionary_DE["bibliotheksregal"] = { word = "Bibliotheksregal", translation = "library shelf", note = "" }
+WordHunterWoW_Dictionary_DE["bilderbuch"] = { word = "Bilderbuch", translation = "picture book", note = "" }
+WordHunterWoW_Dictionary_DE["bildkanalisierung"] = { word = "Bildkanalisierung", translation = "image channeling", note = "" }
+WordHunterWoW_Dictionary_DE["bindegewebe"] = { word = "Bindegewebe", translation = "connective tissue", note = "" }
+WordHunterWoW_Dictionary_DE["bindendes"] = { word = "Bindendes", translation = "binding", note = "" }
+WordHunterWoW_Dictionary_DE["bindungsmagie"] = { word = "Bindungsmagie", translation = "binding magic", note = "" }
+WordHunterWoW_Dictionary_DE["biospore"] = { word = "Biospore", translation = "biospore", note = "" }
+WordHunterWoW_Dictionary_DE["bismutvorkommen"] = { word = "Bismutvorkommen", translation = "bismuth deposits", note = "" }
+WordHunterWoW_Dictionary_DE["bissigen"] = { word = "bissigen", translation = "snappy", note = "" }
+WordHunterWoW_Dictionary_DE["bitband"] = { word = "Bitband", translation = "bit band", note = "" }
+WordHunterWoW_Dictionary_DE["blackhearts"] = { word = "Blackhearts", translation = "Blackheart's", note = "genitive of Blackheart" }
+WordHunterWoW_Dictionary_DE["blackrockharnisch"] = { word = "Blackrockharnisch", translation = "Blackrock armor", note = "" }
+WordHunterWoW_Dictionary_DE["blackrockvorräte"] = { word = "Blackrockvorräte", translation = "Blackrock supplies", note = "" }
+WordHunterWoW_Dictionary_DE["blackthorne-pakt"] = { word = "Blackthorne-Pakt", translation = "blackthorne Pact", note = "" }
+WordHunterWoW_Dictionary_DE["blackthorne-pakts"] = { word = "Blackthorne-Pakts", translation = "blackthorne Pact", note = "" }
+WordHunterWoW_Dictionary_DE["blackthornedokumente"] = { word = "Blackthornedokumente", translation = "blackthorne documents", note = "" }
+WordHunterWoW_Dictionary_DE["blackthornekultisten"] = { word = "Blackthornekultisten", translation = "blackthorn cultists", note = "" }
+WordHunterWoW_Dictionary_DE["blackthornes"] = { word = "Blackthornes", translation = "Blackthorne's", note = "" }
+WordHunterWoW_Dictionary_DE["blackthorneschlägel"] = { word = "Blackthorneschlägel", translation = "blackthorne mallets", note = "" }
+WordHunterWoW_Dictionary_DE["blasenbeschuss"] = { word = "Blasenbeschuss", translation = "bubble bombardment", note = "" }
+WordHunterWoW_Dictionary_DE["blasenkraut"] = { word = "Blasenkraut", translation = "bladderwort", note = "" }
+WordHunterWoW_Dictionary_DE["blasenschlag"] = { word = "Blasenschlag", translation = "blistering stroke", note = "" }
+WordHunterWoW_Dictionary_DE["blasphemiten"] = { word = "Blasphemiten", translation = "blasphemites", note = "" }
+WordHunterWoW_Dictionary_DE["blassblauen"] = { word = "blassblauen", translation = "pale blue", note = "" }
+WordHunterWoW_Dictionary_DE["blattgürtel"] = { word = "Blattgürtel", translation = "leaf belt", note = "" }
+WordHunterWoW_Dictionary_DE["bleichhauer"] = { word = "Bleichhauer", translation = "bleachtusk", note = "" }
+WordHunterWoW_Dictionary_DE["bleichhufs"] = { word = "Bleichhufs", translation = "palehoof", note = "" }
+WordHunterWoW_Dictionary_DE["bleifuss"] = { word = "Bleifuß", translation = "leadfoot", note = "" }
+WordHunterWoW_Dictionary_DE["blinzelnova"] = { word = "Blinzelnova", translation = "blinknova", note = "" }
+WordHunterWoW_Dictionary_DE["blinzelschritt"] = { word = "Blinzelschritt", translation = "blink step", note = "" }
+WordHunterWoW_Dictionary_DE["blitzangebot"] = { word = "Blitzangebot", translation = "lightning offer", note = "" }
+WordHunterWoW_Dictionary_DE["blitzaura"] = { word = "Blitzaura", translation = "lightning aura", note = "" }
+WordHunterWoW_Dictionary_DE["blitzbeherrschung"] = { word = "Blitzbeherrschung", translation = "lightning Mastery", note = "" }
+WordHunterWoW_Dictionary_DE["blitzblanker"] = { word = "Blitzblanker", translation = "blazing brighter", note = "" }
+WordHunterWoW_Dictionary_DE["blitzbollwerk"] = { word = "Blitzbollwerk", translation = "lightning Bulwark", note = "" }
+WordHunterWoW_Dictionary_DE["blitzbö"] = { word = "Blitzbö", translation = "lightning squall", note = "" }
+WordHunterWoW_Dictionary_DE["blitzgeladen"] = { word = "Blitzgeladen", translation = "flash charged", note = "" }
+WordHunterWoW_Dictionary_DE["blitzkanalisierung"] = { word = "Blitzkanalisierung", translation = "lightning Channeling", note = "" }
+WordHunterWoW_Dictionary_DE["blitzkette"] = { word = "Blitzkette", translation = "lightning chain", note = "" }
+WordHunterWoW_Dictionary_DE["blitzschlachtfeldsanitäter"] = { word = "Blitzschlachtfeldsanitäter", translation = "blitz battlefield medic", note = "" }
+WordHunterWoW_Dictionary_DE["blitzschlag-überladung"] = { word = "Blitzschlag-Überladung", translation = "lightning Overload", note = "" }
+WordHunterWoW_Dictionary_DE["blitzschlagteich"] = { word = "Blitzschlagteich", translation = "lightning strike pond", note = "" }
+WordHunterWoW_Dictionary_DE["blitzschneller"] = { word = "blitzschneller", translation = "lightning faster", note = "" }
+WordHunterWoW_Dictionary_DE["blitzschock"] = { word = "Blitzschock", translation = "lightning shock", note = "" }
+WordHunterWoW_Dictionary_DE["blitzsprinter"] = { word = "Blitzsprinter", translation = "lightning sprinter", note = "" }
+WordHunterWoW_Dictionary_DE["blitzstoss"] = { word = "Blitzstoß", translation = "lightning burst", note = "" }
+WordHunterWoW_Dictionary_DE["blitzstrom"] = { word = "Blitzstrom", translation = "lightning current", note = "" }
+WordHunterWoW_Dictionary_DE["blizzard-bling"] = { word = "Blizzard-Bling", translation = "blizzard bling", note = "" }
+WordHunterWoW_Dictionary_DE["blockeraura"] = { word = "Blockeraura", translation = "blocker aura", note = "" }
+WordHunterWoW_Dictionary_DE["blosslegt"] = { word = "bloßlegt", translation = "exposed", note = "" }
+WordHunterWoW_Dictionary_DE["blunderflames"] = { word = "Blunderflames", translation = "Blunderflame's", note = "genitive of Blunderflame" }
+WordHunterWoW_Dictionary_DE["blut-totem"] = { word = "Blut-Totem", translation = "Blood Totem", note = "" }
+WordHunterWoW_Dictionary_DE["blutbeschuss"] = { word = "Blutbeschuss", translation = "Blood bombardment", note = "" }
+WordHunterWoW_Dictionary_DE["blutbespritztes"] = { word = "Blutbespritztes", translation = "Blood splattered", note = "" }
+WordHunterWoW_Dictionary_DE["blutbindung"] = { word = "Blutbindung", translation = "Blood bond", note = "" }
+WordHunterWoW_Dictionary_DE["blutblitz"] = { word = "Blutblitz", translation = "bloodbolt", note = "" }
+WordHunterWoW_Dictionary_DE["blutbrut"] = { word = "Blutbrut", translation = "bloodspawn", note = "" }
+WordHunterWoW_Dictionary_DE["blutdornwurzeln"] = { word = "Blutdornwurzeln", translation = "bloodthorn roots", note = "" }
+WordHunterWoW_Dictionary_DE["blutdrache"] = { word = "Blutdrache", translation = "Blood Dragon", note = "" }
+WordHunterWoW_Dictionary_DE["blutelfenwaisenkind"] = { word = "Blutelfenwaisenkind", translation = "Blood elf orphan", note = "" }
+WordHunterWoW_Dictionary_DE["blutentzug"] = { word = "Blutentzug", translation = "Blood withdrawal", note = "" }
+WordHunterWoW_Dictionary_DE["blutfellbollwerk"] = { word = "Blutfellbollwerk", translation = "bloodhide Bulwark", note = "" }
+WordHunterWoW_Dictionary_DE["blutfeuergrube"] = { word = "Blutfeuergrube", translation = "bloodfire Pit", note = "" }
+WordHunterWoW_Dictionary_DE["blutfliegenrüssel"] = { word = "Blutfliegenrüssel", translation = "Blood fly proboscis", note = "" }
+WordHunterWoW_Dictionary_DE["blutgardist"] = { word = "Blutgardist", translation = "bloodguard", note = "" }
+WordHunterWoW_Dictionary_DE["blutgeschoss"] = { word = "Blutgeschoss", translation = "Blood bullet", note = "" }
+WordHunterWoW_Dictionary_DE["blutgranaten"] = { word = "Blutgranaten", translation = "Blood grenades", note = "" }
+WordHunterWoW_Dictionary_DE["bluthauers"] = { word = "Bluthauers", translation = "bloodtusker's; bloodhewer's", note = "" }
+WordHunterWoW_Dictionary_DE["bluthiebaxt"] = { word = "Bluthiebaxt", translation = "Blood Slash Axe", note = "" }
+WordHunterWoW_Dictionary_DE["blutkette"] = { word = "Blutkette", translation = "Blood chain", note = "" }
+WordHunterWoW_Dictionary_DE["blutkrallenmatriarchin"] = { word = "Blutkrallenmatriarchin", translation = "bloodclaw Matriarch", note = "" }
+WordHunterWoW_Dictionary_DE["blutmagens"] = { word = "Blutmagens", translation = "blood stomach", note = "" }
+WordHunterWoW_Dictionary_DE["blutmauls"] = { word = "Blutmauls", translation = "bloodmouths", note = "" }
+WordHunterWoW_Dictionary_DE["blutmeisterring"] = { word = "Blutmeisterring", translation = "bloodmaster Ring", note = "" }
+WordHunterWoW_Dictionary_DE["blutmeisterrings"] = { word = "Blutmeisterrings", translation = "Blood Master Ring", note = "" }
+WordHunterWoW_Dictionary_DE["blutplatte"] = { word = "Blutplatte", translation = "Blood plate", note = "" }
+WordHunterWoW_Dictionary_DE["blutritualring"] = { word = "Blutritualring", translation = "Blood ritual ring", note = "" }
+WordHunterWoW_Dictionary_DE["blutritus"] = { word = "Blutritus", translation = "Blood Rite", note = "" }
+WordHunterWoW_Dictionary_DE["blutroben"] = { word = "Blutroben", translation = "Blood robes", note = "" }
+WordHunterWoW_Dictionary_DE["blutsandgürtel"] = { word = "Blutsandgürtel", translation = "bloodsand Belt", note = "" }
+WordHunterWoW_Dictionary_DE["blutsbande"] = { word = "Blutsbande", translation = "Blood ties", note = "" }
+WordHunterWoW_Dictionary_DE["blutschnauzenschläger"] = { word = "Blutschnauzenschläger", translation = "bloodsnout Thug", note = "" }
+WordHunterWoW_Dictionary_DE["blutsiegeln"] = { word = "Blutsiegeln", translation = "Blood sealing", note = "" }
+WordHunterWoW_Dictionary_DE["blutsog"] = { word = "Blutsog", translation = "Blood suction", note = "" }
+WordHunterWoW_Dictionary_DE["blutsport"] = { word = "Blutsport", translation = "Blood sport", note = "" }
+WordHunterWoW_Dictionary_DE["blutsportring"] = { word = "Blutsportring", translation = "Blood sports ring", note = "" }
+WordHunterWoW_Dictionary_DE["blutstachelstab"] = { word = "Blutstachelstab", translation = "Blood barbed rod", note = "" }
+WordHunterWoW_Dictionary_DE["blutverhexung"] = { word = "Blutverhexung", translation = "Blood hex", note = "" }
+WordHunterWoW_Dictionary_DE["blutwelle"] = { word = "Blutwelle", translation = "Blood wave", note = "" }
+WordHunterWoW_Dictionary_DE["blutzehnt"] = { word = "Blutzehnt", translation = "Blood tithe", note = "" }
+WordHunterWoW_Dictionary_DE["boahns"] = { word = "Boahns", translation = "Boahn's", note = "genitive of Boahn" }
+WordHunterWoW_Dictionary_DE["bock"] = { word = "Bock", translation = "desire", note = "" }
+WordHunterWoW_Dictionary_DE["bockschuss"] = { word = "Bockschuss", translation = "buckshot", note = "" }
+WordHunterWoW_Dictionary_DE["bodenhämmern"] = { word = "Bodenhämmern", translation = "ground pounding", note = "" }
+WordHunterWoW_Dictionary_DE["bodenkracher"] = { word = "Bodenkracher", translation = "groundcracker", note = "" }
+WordHunterWoW_Dictionary_DE["bodenplatten"] = { word = "Bodenplatten", translation = "floor plates", note = "" }
+WordHunterWoW_Dictionary_DE["bodenriss"] = { word = "Bodenriss", translation = "floor crack", note = "" }
+WordHunterWoW_Dictionary_DE["bodenrüttlers"] = { word = "Bodenrüttlers", translation = "ground vibrator", note = "" }
+WordHunterWoW_Dictionary_DE["bodenstachel"] = { word = "Bodenstachel", translation = "ground spike", note = "" }
+WordHunterWoW_Dictionary_DE["bodenstampfer"] = { word = "Bodenstampfer", translation = "ground stomper", note = "" }
+WordHunterWoW_Dictionary_DE["bodensturm"] = { word = "Bodensturm", translation = "ground storm", note = "" }
+WordHunterWoW_Dictionary_DE["bodycheck"] = { word = "Bodycheck", translation = "body check", note = "" }
+WordHunterWoW_Dictionary_DE["bogenentladung"] = { word = "Bogenentladung", translation = "arc discharge", note = "" }
+WordHunterWoW_Dictionary_DE["bogenhieb"] = { word = "Bogenhieb", translation = "bow slash", note = "" }
+WordHunterWoW_Dictionary_DE["bogenschweissung"] = { word = "Bogenschweißung", translation = "arc welding", note = "" }
+WordHunterWoW_Dictionary_DE["bogensprung"] = { word = "Bogensprung", translation = "bow jump", note = "" }
+WordHunterWoW_Dictionary_DE["boglings"] = { word = "Boglings", translation = "bogling's", note = "" }
+WordHunterWoW_Dictionary_DE["bohrender"] = { word = "Bohrender", translation = "boring", note = "" }
+WordHunterWoW_Dictionary_DE["bolgans"] = { word = "Bolgans", translation = "Bolgan's", note = "genitive of Bolgan" }
+WordHunterWoW_Dictionary_DE["bollwerksbolide"] = { word = "Bollwerksbolide", translation = "bulwark bolides", note = "" }
+WordHunterWoW_Dictionary_DE["bombay"] = { word = "Bombay", translation = "Bombay", note = "" }
+WordHunterWoW_Dictionary_DE["bombenspektakel"] = { word = "Bombenspektakel", translation = "bomb spectacle", note = "" }
+WordHunterWoW_Dictionary_DE["bombenspore"] = { word = "Bombenspore", translation = "bomb spore", note = "" }
+WordHunterWoW_Dictionary_DE["bomberprototypgeschütz"] = { word = "Bomberprototypgeschütz", translation = "bomber prototype gun", note = "" }
+WordHunterWoW_Dictionary_DE["bonusbuff"] = { word = "Bonusbuff", translation = "bonus buff", note = "" }
+WordHunterWoW_Dictionary_DE["bonusereignisses"] = { word = "Bonusereignisses", translation = "bonus event's", note = "genitive of Bonusereignis" }
+WordHunterWoW_Dictionary_DE["bonusstygia"] = { word = "Bonusstygia", translation = "bonus stygia", note = "" }
+WordHunterWoW_Dictionary_DE["boomfizz-goblin"] = { word = "Boomfizz-Goblin", translation = "boomfizz Goblin", note = "" }
+WordHunterWoW_Dictionary_DE["bootsfahrer"] = { word = "Bootsfahrer", translation = "boater", note = "" }
+WordHunterWoW_Dictionary_DE["borstenfellweste"] = { word = "Borstenfellweste", translation = "bristlefur vest", note = "" }
+WordHunterWoW_Dictionary_DE["borstenhügelrobe"] = { word = "Borstenhügelrobe", translation = "bristlehill Robe", note = "" }
+WordHunterWoW_Dictionary_DE["borstenlederbogen"] = { word = "Borstenlederbogen", translation = "bristle leather bow", note = "" }
+WordHunterWoW_Dictionary_DE["borstenzapfenumhang"] = { word = "Borstenzapfenumhang", translation = "bristlecone cape", note = "" }
+WordHunterWoW_Dictionary_DE["bossfähigkeiten"] = { word = "Bossfähigkeiten", translation = "boss skills", note = "" }
+WordHunterWoW_Dictionary_DE["bossmanns"] = { word = "Bossmanns", translation = "bossman's", note = "" }
+WordHunterWoW_Dictionary_DE["bosssegens"] = { word = "Bosssegens", translation = "boss blessing", note = "" }
+WordHunterWoW_Dictionary_DE["botaniktagebuch"] = { word = "Botaniktagebuch", translation = "botany diary", note = "" }
+WordHunterWoW_Dictionary_DE["bottichbrecher"] = { word = "Bottichbrecher", translation = "vat breaker", note = "" }
+WordHunterWoW_Dictionary_DE["boxenstopp"] = { word = "Boxenstopp", translation = "pit stop", note = "" }
+WordHunterWoW_Dictionary_DE["brackwasserblitz"] = { word = "Brackwasserblitz", translation = "brackish water lightning", note = "" }
+WordHunterWoW_Dictionary_DE["brackwasserschulterstücke"] = { word = "Brackwasserschulterstücke", translation = "brackish water pauldrons", note = "" }
+WordHunterWoW_Dictionary_DE["brackwassersee"] = { word = "Brackwassersee", translation = "brackish water lake", note = "" }
+WordHunterWoW_Dictionary_DE["bramblesnaps"] = { word = "Bramblesnaps", translation = "Bramblesnap's", note = "genitive of Bramblesnap" }
+WordHunterWoW_Dictionary_DE["brandbeschleuniger"] = { word = "Brandbeschleuniger", translation = "accelerators", note = "" }
+WordHunterWoW_Dictionary_DE["brandlederschulterpolster"] = { word = "Brandlederschulterpolster", translation = "branded leather shoulder pads", note = "" }
+WordHunterWoW_Dictionary_DE["brandmals"] = { word = "Brandmals", translation = "brand", note = "" }
+WordHunterWoW_Dictionary_DE["brandpfeile"] = { word = "Brandpfeile", translation = "incendiary arrows", note = "" }
+WordHunterWoW_Dictionary_DE["brandschutzmittel"] = { word = "Brandschutzmittel", translation = "fire retardants", note = "" }
+WordHunterWoW_Dictionary_DE["brandungswelle"] = { word = "Brandungswelle", translation = "surf wave", note = "" }
+WordHunterWoW_Dictionary_DE["brauers"] = { word = "Brauers", translation = "brewer's", note = "genitive of Brauer (brewer)" }
+WordHunterWoW_Dictionary_DE["braufestgetränk"] = { word = "Braufestgetränk", translation = "brewfest drink", note = "" }
+WordHunterWoW_Dictionary_DE["braumanten"] = { word = "Braumanten", translation = "brown Antennas", note = "" }
+WordHunterWoW_Dictionary_DE["braunbär"] = { word = "Braunbär", translation = "brown bear", note = "" }
+WordHunterWoW_Dictionary_DE["braunwolfbeschwörung"] = { word = "Braunwolfbeschwörung", translation = "brown Wolf Summoning", note = "" }
+WordHunterWoW_Dictionary_DE["brausende"] = { word = "Brausende", translation = "end of effervescence", note = "" }
+WordHunterWoW_Dictionary_DE["bravos"] = { word = "Bravos", translation = "Bravo's", note = "genitive of Bravo" }
+WordHunterWoW_Dictionary_DE["brecherstulpen"] = { word = "Brecherstulpen", translation = "crusher gauntlets", note = "" }
+WordHunterWoW_Dictionary_DE["breitkrempiger"] = { word = "Breitkrempiger", translation = "broad-brimmed", note = "" }
+WordHunterWoW_Dictionary_DE["brillantem"] = { word = "brillantem", translation = "brilliant", note = "" }
+WordHunterWoW_Dictionary_DE["brillantes"] = { word = "Brillantes", translation = "brilliant", note = "" }
+WordHunterWoW_Dictionary_DE["brockenfels"] = { word = "Brockenfels", translation = "Boulderrock", note = "brocken (boulder/chunk) + fels (rock)" }
+WordHunterWoW_Dictionary_DE["brockenschmettern"] = { word = "Brockenschmettern", translation = "chunk smashing", note = "" }
+WordHunterWoW_Dictionary_DE["brockenwurf"] = { word = "Brockenwurf", translation = "chunk throwing", note = "" }
+WordHunterWoW_Dictionary_DE["brogs"] = { word = "Brogs", translation = "Brog's", note = "genitive of Brog" }
+WordHunterWoW_Dictionary_DE["bronzeröhren"] = { word = "Bronzeröhren", translation = "bronze tubes", note = "" }
+WordHunterWoW_Dictionary_DE["bronzeschuppensiegels"] = { word = "Bronzeschuppensiegels", translation = "bronze scale seal", note = "" }
+WordHunterWoW_Dictionary_DE["bronzestiefel"] = { word = "Bronzestiefel", translation = "bronze boots", note = "" }
+WordHunterWoW_Dictionary_DE["brotkrumenquest"] = { word = "Brotkrumenquest", translation = "breadcrumb quest", note = "" }
+WordHunterWoW_Dictionary_DE["brotzeitschneider"] = { word = "Brotzeitschneider", translation = "lunch cutter", note = "" }
+WordHunterWoW_Dictionary_DE["bruchspeeringen"] = { word = "Bruchspeeringen", translation = "break spearings", note = "" }
+WordHunterWoW_Dictionary_DE["brunnenproben"] = { word = "Brunnenproben", translation = "well samples", note = "" }
+WordHunterWoW_Dictionary_DE["brunnenwasserproben"] = { word = "Brunnenwasserproben", translation = "well water samples", note = "" }
+WordHunterWoW_Dictionary_DE["brustharnische"] = { word = "Brustharnische", translation = "breastplate", note = "" }
+WordHunterWoW_Dictionary_DE["brustrüstungsverzauberungen"] = { word = "Brustrüstungsverzauberungen", translation = "chest armor enchantments", note = "" }
+WordHunterWoW_Dictionary_DE["brustsiegel"] = { word = "Brustsiegel", translation = "chest seal", note = "" }
+WordHunterWoW_Dictionary_DE["brut-beenden-ticket"] = { word = "Brut-Beenden-Ticket", translation = "brood End Ticket", note = "" }
+WordHunterWoW_Dictionary_DE["bröckelnder"] = { word = "Bröckelnder", translation = "crumbling", note = "" }
+WordHunterWoW_Dictionary_DE["brückenarbeiterjoch"] = { word = "Brückenarbeiterjoch", translation = "bridge worker's yoke", note = "" }
+WordHunterWoW_Dictionary_DE["brückenbrecherbindungen"] = { word = "Brückenbrecherbindungen", translation = "bridge Breaker Ties", note = "" }
+WordHunterWoW_Dictionary_DE["brühschlammbedeckten"] = { word = "brühschlammbedeckten", translation = "covered in scalding mud", note = "" }
+WordHunterWoW_Dictionary_DE["brühschlammbedeckter"] = { word = "Brühschlammbedeckter", translation = "mud-covered one", note = "" }
+WordHunterWoW_Dictionary_DE["brüllkanone"] = { word = "Brüllkanone", translation = "roar Cannon", note = "" }
+WordHunterWoW_Dictionary_DE["bucheintragung"] = { word = "Bucheintragung", translation = "book entry", note = "" }
+WordHunterWoW_Dictionary_DE["buchhaltungstisch"] = { word = "Buchhaltungstisch", translation = "accounting table", note = "" }
+WordHunterWoW_Dictionary_DE["buchklub"] = { word = "Buchklub", translation = "book club", note = "" }
+WordHunterWoW_Dictionary_DE["buchrückgabe"] = { word = "Buchrückgabe", translation = "book return", note = "" }
+WordHunterWoW_Dictionary_DE["bucklebree-hof"] = { word = "Bucklebree-Hof", translation = "bucklebree Yard", note = "" }
+WordHunterWoW_Dictionary_DE["bummboter"] = { word = "Bummboter", translation = "boombot", note = "" }
+WordHunterWoW_Dictionary_DE["buriza-do-spiess"] = { word = "Buriza-Do-Spieß", translation = "Buriza-Do skewer", note = "" }
+WordHunterWoW_Dictionary_DE["buschfeuer"] = { word = "Buschfeuer", translation = "bushfires", note = "" }
+WordHunterWoW_Dictionary_DE["butlers"] = { word = "Butlers", translation = "Butler's", note = "" }
+WordHunterWoW_Dictionary_DE["butterbrot"] = { word = "Butterbrot", translation = "bread and butter", note = "" }
+WordHunterWoW_Dictionary_DE["bärenbeeren"] = { word = "Bärenbeeren", translation = "bearberries", note = "" }
+WordHunterWoW_Dictionary_DE["bärenbraten"] = { word = "Bärenbraten", translation = "roast bear", note = "" }
+WordHunterWoW_Dictionary_DE["bärenfellgugel"] = { word = "Bärenfellgugel", translation = "bearskin gugel", note = "" }
+WordHunterWoW_Dictionary_DE["bärengeschnetzeltes"] = { word = "Bärengeschnetzeltes", translation = "sliced bear stew", note = "" }
+WordHunterWoW_Dictionary_DE["bärenhammer"] = { word = "Bärenhammer", translation = "bear hammer", note = "" }
+WordHunterWoW_Dictionary_DE["bärenhautbeinschützer"] = { word = "Bärenhautbeinschützer", translation = "bearskin Legguards", note = "" }
+WordHunterWoW_Dictionary_DE["bärenhautbeutel"] = { word = "Bärenhautbeutel", translation = "bear skin pouch", note = "" }
+WordHunterWoW_Dictionary_DE["bärenhautschulterstücke"] = { word = "Bärenhautschulterstücke", translation = "bearskin pauldrons", note = "" }
+WordHunterWoW_Dictionary_DE["bärenhautzwingengreifer"] = { word = "Bärenhautzwingengreifer", translation = "bearskin clamp gripper", note = "" }
+WordHunterWoW_Dictionary_DE["bärenklaue"] = { word = "Bärenklaue", translation = "bearclaw", note = "" }
+WordHunterWoW_Dictionary_DE["bärenorgane"] = { word = "Bärenorgane", translation = "bear organs", note = "" }
+WordHunterWoW_Dictionary_DE["bärentriezerstock"] = { word = "Bärentriezerstock", translation = "bear-teasing stick", note = "bär (bear) + triezen (tease/pester) + stock (stick)" }
+WordHunterWoW_Dictionary_DE["bärenzwillinge"] = { word = "Bärenzwillinge", translation = "bear twins", note = "" }
+WordHunterWoW_Dictionary_DE["böenbeerenbrot"] = { word = "Böenbeerenbrot", translation = "gustberry Bread", note = "" }
+WordHunterWoW_Dictionary_DE["böenbeerenkuchen"] = { word = "Böenbeerenkuchen", translation = "gustberry cake", note = "" }
+WordHunterWoW_Dictionary_DE["böenbeerensaft"] = { word = "Böenbeerensaft", translation = "gustberry juice", note = "" }
+WordHunterWoW_Dictionary_DE["böengewobene"] = { word = "böengewobene", translation = "gust-woven", note = "" }
+WordHunterWoW_Dictionary_DE["böengewobenen"] = { word = "böengewobenen", translation = "gust-woven", note = "" }
+WordHunterWoW_Dictionary_DE["böengewobener"] = { word = "böengewobener", translation = "gust-woven", note = "" }
+WordHunterWoW_Dictionary_DE["böenspringer"] = { word = "Böenspringer", translation = "squall jumper", note = "" }
+WordHunterWoW_Dictionary_DE["böiger"] = { word = "Böiger", translation = "gusty", note = "inflected form of böig (gusty)" }
+WordHunterWoW_Dictionary_DE["büchertasche"] = { word = "Büchertasche", translation = "bookbag", note = "" }
+WordHunterWoW_Dictionary_DE["bündelte"] = { word = "bündelte", translation = "bundled", note = "" }
+WordHunterWoW_Dictionary_DE["bürgerkostüm"] = { word = "Bürgerkostüm", translation = "citizen costume", note = "" }
+WordHunterWoW_Dictionary_DE["büssergurt"] = { word = "Büßergurt", translation = "penitential belt", note = "" }
+WordHunterWoW_Dictionary_DE["caliseas"] = { word = "Caliseas", translation = "Calisea's", note = "genitive of Calisea" }
+WordHunterWoW_Dictionary_DE["captain-schulterstücke"] = { word = "Captain-Schulterstücke", translation = "captain's pauldrons", note = "" }
+WordHunterWoW_Dictionary_DE["cataclysm-dungeons"] = { word = "Cataclysm-Dungeons", translation = "Cataclysm dungeons", note = "" }
+WordHunterWoW_Dictionary_DE["cataclysm-schlachtzüge"] = { word = "Cataclysm-Schlachtzüge", translation = "Cataclysm Raids", note = "" }
+WordHunterWoW_Dictionary_DE["celastus"] = { word = "Celastus", translation = "celestus", note = "" }
+WordHunterWoW_Dictionary_DE["chakramvortex"] = { word = "Chakramvortex", translation = "chakra vortex", note = "" }
+WordHunterWoW_Dictionary_DE["chakuyaks"] = { word = "Chakuyaks", translation = "Chakuyak's", note = "genitive of Chakuyak" }
+WordHunterWoW_Dictionary_DE["championtour"] = { word = "Championtour", translation = "champion tour", note = "" }
+WordHunterWoW_Dictionary_DE["chans"] = { word = "Chans", translation = "Chan's", note = "genitive of Chan" }
+WordHunterWoW_Dictionary_DE["chaosbrandmal"] = { word = "Chaosbrandmal", translation = "chaos brand", note = "" }
+WordHunterWoW_Dictionary_DE["chaosexplosion"] = { word = "Chaosexplosion", translation = "chaos explosion", note = "" }
+WordHunterWoW_Dictionary_DE["chaosimpuls"] = { word = "Chaosimpuls", translation = "chaos Impulse", note = "" }
+WordHunterWoW_Dictionary_DE["chaosregen"] = { word = "Chaosregen", translation = "rain of Chaos", note = "" }
+WordHunterWoW_Dictionary_DE["chaosriss"] = { word = "Chaosriss", translation = "chaos Rift", note = "" }
+WordHunterWoW_Dictionary_DE["chaosruf"] = { word = "Chaosruf", translation = "chaos Call", note = "" }
+WordHunterWoW_Dictionary_DE["chaosschlag"] = { word = "Chaosschlag", translation = "chaos Strike", note = "" }
+WordHunterWoW_Dictionary_DE["charaktererfolg"] = { word = "Charaktererfolg", translation = "character achievement", note = "erfolg = achievement in WoW" }
+WordHunterWoW_Dictionary_DE["charaktertitelfreischaltung"] = { word = "Charaktertitelfreischaltung", translation = "character title unlock", note = "" }
+WordHunterWoW_Dictionary_DE["chatten"] = { word = "chatten", translation = "chat", note = "" }
+WordHunterWoW_Dictionary_DE["chatter-rock"] = { word = "Chatter-Rock", translation = "chatter Rock", note = "" }
+WordHunterWoW_Dictionary_DE["chili-rezept"] = { word = "Chili-Rezept", translation = "chili recipe", note = "" }
+WordHunterWoW_Dictionary_DE["chimärenfellbeinschutz"] = { word = "Chimärenfellbeinschutz", translation = "chimera Fur Legguards", note = "" }
+WordHunterWoW_Dictionary_DE["chimärenflügelumhang"] = { word = "Chimärenflügelumhang", translation = "chimera Wing Cloak", note = "" }
+WordHunterWoW_Dictionary_DE["china"] = { word = "China", translation = "China", note = "" }
+WordHunterWoW_Dictionary_DE["chirurgische"] = { word = "chirurgische", translation = "surgical", note = "" }
+WordHunterWoW_Dictionary_DE["chitinrüstung"] = { word = "Chitinrüstung", translation = "chitin armor", note = "" }
+WordHunterWoW_Dictionary_DE["choggs"] = { word = "Choggs", translation = "Chogg's", note = "genitive of Chogg" }
+WordHunterWoW_Dictionary_DE["chors"] = { word = "Chors", translation = "choir", note = "" }
+WordHunterWoW_Dictionary_DE["chronostoff"] = { word = "Chronostoff", translation = "chrono cloth", note = "" }
+WordHunterWoW_Dictionary_DE["clawberts"] = { word = "Clawberts", translation = "Clawbert's", note = "genitive of Clawbert" }
+WordHunterWoW_Dictionary_DE["cliffrunners"] = { word = "Cliffrunners", translation = "Cliffrunner's", note = "genitive of Cliffrunner" }
+WordHunterWoW_Dictionary_DE["clobroks"] = { word = "Clobroks", translation = "Clobrok's", note = "genitive of Clobrok" }
+WordHunterWoW_Dictionary_DE["coccinea"] = { word = "Coccinea", translation = "Coccinea", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["combopunkterzeugenden"] = { word = "combopunkterzeugenden", translation = "combo point generating", note = "" }
+WordHunterWoW_Dictionary_DE["connerys"] = { word = "Connerys", translation = "Connery's", note = "" }
+WordHunterWoW_Dictionary_DE["corgi"] = { word = "Corgi", translation = "corgi", note = "" }
+WordHunterWoW_Dictionary_DE["cormas"] = { word = "Cormas", translation = "Corma's", note = "genitive of Corma" }
+WordHunterWoW_Dictionary_DE["cornish"] = { word = "Cornish", translation = "Cornish", note = "" }
+WordHunterWoW_Dictionary_DE["couponsammeln"] = { word = "Couponsammeln", translation = "coupon collecting", note = "" }
+WordHunterWoW_Dictionary_DE["crescendos"] = { word = "Crescendos", translation = "Crescendo's", note = "genitive of Crescendo" }
+WordHunterWoW_Dictionary_DE["curlys"] = { word = "Curlys", translation = "Curly's", note = "" }
+WordHunterWoW_Dictionary_DE["cyriks"] = { word = "Cyriks", translation = "Cyrik's", note = "genitive of Cyrik" }
+WordHunterWoW_Dictionary_DE["daewyns"] = { word = "Daewyns", translation = "Daewyn's", note = "" }
+WordHunterWoW_Dictionary_DE["dagryns"] = { word = "Dagryns", translation = "Dagryn's", note = "" }
+WordHunterWoW_Dictionary_DE["dalins"] = { word = "Dalins", translation = "Dalin's", note = "genitive of Dalin" }
+WordHunterWoW_Dictionary_DE["damentränenmoos"] = { word = "Damentränenmoos", translation = "lady's tear moss", note = "" }
+WordHunterWoW_Dictionary_DE["dampfschlag"] = { word = "Dampfschlag", translation = "steam hammer", note = "" }
+WordHunterWoW_Dictionary_DE["dampfschlot"] = { word = "Dampfschlot", translation = "steam vent", note = "" }
+WordHunterWoW_Dictionary_DE["dampfstoss"] = { word = "Dampfstoß", translation = "burst of steam", note = "" }
+WordHunterWoW_Dictionary_DE["dampfventil"] = { word = "Dampfventil", translation = "steam valve", note = "" }
+WordHunterWoW_Dictionary_DE["dandreds"] = { word = "Dandreds", translation = "Dandred's", note = "genitive of Dandred" }
+WordHunterWoW_Dictionary_DE["danithas"] = { word = "Danithas", translation = "Danitha's", note = "genitive of Danitha" }
+WordHunterWoW_Dictionary_DE["dankbares"] = { word = "dankbares", translation = "grateful", note = "" }
+WordHunterWoW_Dictionary_DE["darbender"] = { word = "Darbender", translation = "starving; needy", note = "present participle of darben (go hungry)" }
+WordHunterWoW_Dictionary_DE["darkhallows"] = { word = "Darkhallows", translation = "Darkhallow's", note = "genitive of Darkhallow" }
+WordHunterWoW_Dictionary_DE["darkhollow-mine"] = { word = "Darkhollow-Mine", translation = "darkhollow Mine", note = "" }
+WordHunterWoW_Dictionary_DE["darkspear-aufrührers"] = { word = "Darkspear-Aufrührers", translation = "Darkspear rebels", note = "" }
+WordHunterWoW_Dictionary_DE["darkspear-hai"] = { word = "Darkspear-Hai", translation = "Darkspear shark", note = "" }
+WordHunterWoW_Dictionary_DE["darkspear-haie"] = { word = "Darkspear-Haie", translation = "Darkspear sharks", note = "" }
+WordHunterWoW_Dictionary_DE["darkspear-prophezeiung"] = { word = "Darkspear-Prophezeiung", translation = "Darkspear Prophecy", note = "" }
+WordHunterWoW_Dictionary_DE["darkspear-räuber"] = { word = "Darkspear-Räuber", translation = "Darkspear Raider", note = "" }
+WordHunterWoW_Dictionary_DE["darkspear-räubern"] = { word = "Darkspear-Räubern", translation = "Darkspear raiders", note = "" }
+WordHunterWoW_Dictionary_DE["darkspear-räubers"] = { word = "Darkspear-Räubers", translation = "Darkspear Raider", note = "" }
+WordHunterWoW_Dictionary_DE["darkspear-scharmützlers"] = { word = "Darkspear-Scharmützlers", translation = "Darkspear Skirmishers", note = "" }
+WordHunterWoW_Dictionary_DE["darkspearflagge"] = { word = "Darkspearflagge", translation = "Darkspear flag", note = "" }
+WordHunterWoW_Dictionary_DE["darkthorns"] = { word = "Darkthorns", translation = "Darkthorn's", note = "genitive of Darkthorn" }
+WordHunterWoW_Dictionary_DE["darmquetschers"] = { word = "Darmquetschers", translation = "intestinal squeezer", note = "" }
+WordHunterWoW_Dictionary_DE["darnassisches"] = { word = "Darnassisches", translation = "darnassian", note = "" }
+WordHunterWoW_Dictionary_DE["dateien"] = { word = "Dateien", translation = "files", note = "" }
+WordHunterWoW_Dictionary_DE["datenhamsterer"] = { word = "Datenhamsterer", translation = "data hoarders", note = "" }
+WordHunterWoW_Dictionary_DE["dathrohans"] = { word = "Dathrohans", translation = "Dathrohan's", note = "genitive of Dathrohan" }
+WordHunterWoW_Dictionary_DE["daune"] = { word = "Daune", translation = "down", note = "" }
+WordHunterWoW_Dictionary_DE["deckmatrosen-handschuhe"] = { word = "Deckmatrosen-Handschuhe", translation = "deckhand's gloves", note = "" }
+WordHunterWoW_Dictionary_DE["deckschrubbers"] = { word = "Deckschrubbers", translation = "deck scrubber", note = "" }
+WordHunterWoW_Dictionary_DE["deckungszauber"] = { word = "Deckungszauber", translation = "cover spell", note = "" }
+WordHunterWoW_Dictionary_DE["defensivsystem"] = { word = "Defensivsystem", translation = "defensive system", note = "" }
+WordHunterWoW_Dictionary_DE["defizit"] = { word = "Defizit", translation = "deficit", note = "" }
+WordHunterWoW_Dictionary_DE["dekadenzstufe"] = { word = "Dekadenzstufe", translation = "decadence level", note = "" }
+WordHunterWoW_Dictionary_DE["dekodierte"] = { word = "Dekodierte", translation = "decoded", note = "" }
+WordHunterWoW_Dictionary_DE["dekontaminations-nebelmaschine"] = { word = "Dekontaminations-Nebelmaschine", translation = "decontamination fog machine", note = "" }
+WordHunterWoW_Dictionary_DE["dekret"] = { word = "Dekret", translation = "decree", note = "" }
+WordHunterWoW_Dictionary_DE["demolierungskuppel"] = { word = "Demolierungskuppel", translation = "demolition dome", note = "" }
+WordHunterWoW_Dictionary_DE["demonfall-grabhügel"] = { word = "Demonfall-Grabhügel", translation = "demonfall Barrow", note = "" }
+WordHunterWoW_Dictionary_DE["demonts"] = { word = "Demonts", translation = "demons", note = "" }
+WordHunterWoW_Dictionary_DE["denrics"] = { word = "Denrics", translation = "Denric's", note = "genitive of Denric" }
+WordHunterWoW_Dictionary_DE["desolacedrifts"] = { word = "Desolacedrifts", translation = "Desolacedrift's", note = "genitive of Desolacedrift" }
+WordHunterWoW_Dictionary_DE["desorientierendes"] = { word = "Desorientierendes", translation = "disorienting", note = "" }
+WordHunterWoW_Dictionary_DE["destabilisierend"] = { word = "destabilisierend", translation = "destabilizing", note = "" }
+WordHunterWoW_Dictionary_DE["destabilisierte"] = { word = "Destabilisierte", translation = "destabilized", note = "" }
+WordHunterWoW_Dictionary_DE["destruktolaser"] = { word = "Destruktolaser", translation = "destructolaser", note = "" }
+WordHunterWoW_Dictionary_DE["diablo"] = { word = "Diablo", translation = "Diablo", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["diabolos"] = { word = "Diabolos", translation = "Diabolo's", note = "genitive of Diabolo" }
+WordHunterWoW_Dictionary_DE["diamantgürtel"] = { word = "Diamantgürtel", translation = "diamond belt", note = "" }
+WordHunterWoW_Dictionary_DE["dickichtbindungen"] = { word = "Dickichtbindungen", translation = "thicket ties", note = "" }
+WordHunterWoW_Dictionary_DE["dickichtraptorbalg"] = { word = "Dickichtraptorbalg", translation = "thicket traptor hides", note = "" }
+WordHunterWoW_Dictionary_DE["dickichtraptorfleisch"] = { word = "Dickichtraptorfleisch", translation = "thicket raptor meat", note = "" }
+WordHunterWoW_Dictionary_DE["dickichtschnitters"] = { word = "Dickichtschnitters", translation = "thicket reaper", note = "" }
+WordHunterWoW_Dictionary_DE["diebesgürtel"] = { word = "Diebesgürtel", translation = "thief's belt", note = "" }
+WordHunterWoW_Dictionary_DE["diebeslager"] = { word = "Diebeslager", translation = "thieves' camp", note = "" }
+WordHunterWoW_Dictionary_DE["diebstahlserie"] = { word = "Diebstahlserie", translation = "series of thefts", note = "" }
+WordHunterWoW_Dictionary_DE["diele"] = { word = "Diele", translation = "hallway", note = "" }
+WordHunterWoW_Dictionary_DE["diffusoren"] = { word = "Diffusoren", translation = "diffusers", note = "" }
+WordHunterWoW_Dictionary_DE["dimensionenriss"] = { word = "Dimensionenriss", translation = "dimensional Rift", note = "" }
+WordHunterWoW_Dictionary_DE["dimensionstransporter"] = { word = "Dimensionstransporter", translation = "dimensional Transporter", note = "" }
+WordHunterWoW_Dictionary_DE["dimensionswände"] = { word = "Dimensionswände", translation = "dimensional walls", note = "" }
+WordHunterWoW_Dictionary_DE["dimetrodonfleisch"] = { word = "Dimetrodonfleisch", translation = "dimetrodon meat", note = "" }
+WordHunterWoW_Dictionary_DE["dimetrodonschuppenschiftung"] = { word = "Dimetrodonschuppenschiftung", translation = "dimetrodon scale spaulders", note = "" }
+WordHunterWoW_Dictionary_DE["dingelhopper"] = { word = "Dingelhopper", translation = "dinglehopper", note = "" }
+WordHunterWoW_Dictionary_DE["dinoheilers"] = { word = "Dinoheilers", translation = "dinosaur healer", note = "" }
+WordHunterWoW_Dictionary_DE["dinokragenhelm"] = { word = "Dinokragenhelm", translation = "dinosaur collar helmet", note = "" }
+WordHunterWoW_Dictionary_DE["dinosaurierhautgürtel"] = { word = "Dinosaurierhautgürtel", translation = "dinosaur skin belt", note = "" }
+WordHunterWoW_Dictionary_DE["dinozerstörers"] = { word = "Dinozerstörers", translation = "dinosaur destroyer", note = "" }
+WordHunterWoW_Dictionary_DE["diplomatenranzen"] = { word = "Diplomatenranzen", translation = "diplomatic satchel", note = "" }
+WordHunterWoW_Dictionary_DE["dirgehammers"] = { word = "Dirgehammers", translation = "Dirgehammer's", note = "genitive of Dirgehammer" }
+WordHunterWoW_Dictionary_DE["dirigieren"] = { word = "dirigieren", translation = "conduct", note = "" }
+WordHunterWoW_Dictionary_DE["dirks"] = { word = "Dirks", translation = "Dirk's", note = "genitive of Dirk" }
+WordHunterWoW_Dictionary_DE["diskografie"] = { word = "Diskografie", translation = "discography", note = "" }
+WordHunterWoW_Dictionary_DE["dislokation"] = { word = "Dislokation", translation = "dislocation", note = "" }
+WordHunterWoW_Dictionary_DE["disruptorsignal"] = { word = "Disruptorsignal", translation = "disruptor signal", note = "" }
+WordHunterWoW_Dictionary_DE["distanzkampfangriffen"] = { word = "Distanzkampfangriffen", translation = "ranged attacks", note = "" }
+WordHunterWoW_Dictionary_DE["diät"] = { word = "Diät", translation = "diet", note = "" }
+WordHunterWoW_Dictionary_DE["doans"] = { word = "Doans", translation = "Doan's", note = "genitive of Doan" }
+WordHunterWoW_Dictionary_DE["dogmatische"] = { word = "dogmatische", translation = "dogmatic", note = "" }
+WordHunterWoW_Dictionary_DE["dokumentarkamera"] = { word = "Dokumentarkamera", translation = "documentary camera", note = "" }
+WordHunterWoW_Dictionary_DE["dokumentenkasten"] = { word = "Dokumentenkasten", translation = "document box", note = "" }
+WordHunterWoW_Dictionary_DE["dokumententruhe"] = { word = "Dokumententruhe", translation = "document chest", note = "" }
+WordHunterWoW_Dictionary_DE["dolchsturz"] = { word = "Dolchsturz", translation = "daggerfall", note = "" }
+WordHunterWoW_Dictionary_DE["dolchzahns"] = { word = "Dolchzahns", translation = "daggertooth", note = "" }
+WordHunterWoW_Dictionary_DE["dominierender"] = { word = "Dominierender", translation = "more dominant", note = "" }
+WordHunterWoW_Dictionary_DE["dominus"] = { word = "Dominus", translation = "Dominu's", note = "genitive of Dominu" }
+WordHunterWoW_Dictionary_DE["donnerapfelschnaps"] = { word = "Donnerapfelschnaps", translation = "thunder apple schnapps", note = "" }
+WordHunterWoW_Dictionary_DE["donneratem"] = { word = "Donneratem", translation = "thunder Breath", note = "" }
+WordHunterWoW_Dictionary_DE["donnerdröhnen"] = { word = "Donnerdröhnen", translation = "thunder roar", note = "" }
+WordHunterWoW_Dictionary_DE["donnerechsengestalt"] = { word = "Donnerechsengestalt", translation = "thunder Lizard Form", note = "" }
+WordHunterWoW_Dictionary_DE["donnerechsenorgan"] = { word = "Donnerechsenorgan", translation = "thunder Lizard Organ", note = "" }
+WordHunterWoW_Dictionary_DE["donnerers"] = { word = "Donnerers", translation = "thunderer's", note = "genitive of Donnerer (thunderer)" }
+WordHunterWoW_Dictionary_DE["donnerstampfers"] = { word = "Donnerstampfers", translation = "thunderstomper", note = "" }
+WordHunterWoW_Dictionary_DE["donnertrommelsalve"] = { word = "Donnertrommelsalve", translation = "thunder drum volley", note = "" }
+WordHunterWoW_Dictionary_DE["doppelfeger"] = { word = "Doppelfeger", translation = "double sweeper", note = "" }
+WordHunterWoW_Dictionary_DE["doppelklinge"] = { word = "Doppelklinge", translation = "double blade", note = "" }
+WordHunterWoW_Dictionary_DE["doppelwums-schuss"] = { word = "Doppelwums-Schuss", translation = "double boom shot", note = "" }
+WordHunterWoW_Dictionary_DE["dorfrand"] = { word = "Dorfrand", translation = "edge of village", note = "" }
+WordHunterWoW_Dictionary_DE["dorfzentrum"] = { word = "Dorfzentrum", translation = "village center", note = "" }
+WordHunterWoW_Dictionary_DE["dornels"] = { word = "Dornels", translation = "Dornel's", note = "genitive of Dornel" }
+WordHunterWoW_Dictionary_DE["dornenausbruch"] = { word = "Dornenausbruch", translation = "eruption of thorns", note = "" }
+WordHunterWoW_Dictionary_DE["dornenbeschlagene"] = { word = "Dornenbeschlagene", translation = "thorned ones", note = "" }
+WordHunterWoW_Dictionary_DE["dornenborkenschild"] = { word = "Dornenborkenschild", translation = "thornbark shield", note = "" }
+WordHunterWoW_Dictionary_DE["dornenbuschsamen"] = { word = "Dornenbuschsamen", translation = "thorny bush seeds", note = "" }
+WordHunterWoW_Dictionary_DE["dornengewobener"] = { word = "Dornengewobener", translation = "thornwoven", note = "" }
+WordHunterWoW_Dictionary_DE["dornenkrone"] = { word = "Dornenkrone", translation = "crown of thorns", note = "" }
+WordHunterWoW_Dictionary_DE["dornensamen"] = { word = "Dornensamen", translation = "thorn seeds", note = "" }
+WordHunterWoW_Dictionary_DE["dornenschritt"] = { word = "Dornenschritt", translation = "thorn step", note = "" }
+WordHunterWoW_Dictionary_DE["dornenschutzgürtung"] = { word = "Dornenschutzgürtung", translation = "thorn protective girdle", note = "" }
+WordHunterWoW_Dictionary_DE["dornenschwarm"] = { word = "Dornenschwarm", translation = "swarm of thorns", note = "" }
+WordHunterWoW_Dictionary_DE["dornenwirkertuch"] = { word = "Dornenwirkertuch", translation = "thorn weaving cloth", note = "" }
+WordHunterWoW_Dictionary_DE["dornenzunge"] = { word = "Dornenzunge", translation = "thorntongue", note = "" }
+WordHunterWoW_Dictionary_DE["dorngestrüpp"] = { word = "Dorngestrüpp", translation = "briars", note = "" }
+WordHunterWoW_Dictionary_DE["dornrankenwurzel"] = { word = "Dornrankenwurzel", translation = "bramble root", note = "" }
+WordHunterWoW_Dictionary_DE["dornsteinbrocken"] = { word = "Dornsteinbrocken", translation = "thornstone chunks", note = "" }
+WordHunterWoW_Dictionary_DE["dornverfluchter"] = { word = "Dornverfluchter", translation = "thorn curser", note = "" }
+WordHunterWoW_Dictionary_DE["drachenaspekts"] = { word = "Drachenaspekts", translation = "dragon aspect", note = "" }
+WordHunterWoW_Dictionary_DE["drachenatemzaubern"] = { word = "Drachenatemzaubern", translation = "dragon Breath Spells", note = "" }
+WordHunterWoW_Dictionary_DE["drachenblutgrossschwert"] = { word = "Drachenblutgroßschwert", translation = "dragonborn greatsword", note = "" }
+WordHunterWoW_Dictionary_DE["drachenbootüberfall"] = { word = "Drachenbootüberfall", translation = "dragon boat raid", note = "" }
+WordHunterWoW_Dictionary_DE["drachenfeuerbombenspender"] = { word = "Drachenfeuerbombenspender", translation = "dragon Fire Bomb Dispenser", note = "" }
+WordHunterWoW_Dictionary_DE["drachenfeuertrank"] = { word = "Drachenfeuertrank", translation = "dragon Fire Potion", note = "" }
+WordHunterWoW_Dictionary_DE["drachengeneration"] = { word = "Drachengeneration", translation = "dragon Generation", note = "" }
+WordHunterWoW_Dictionary_DE["drachenglyphenresonanz"] = { word = "Drachenglyphenresonanz", translation = "dragon Glyph Resonance", note = "" }
+WordHunterWoW_Dictionary_DE["drachenkampf"] = { word = "Drachenkampf", translation = "dragon fight", note = "" }
+WordHunterWoW_Dictionary_DE["drachenledergürtelbund"] = { word = "Drachenledergürtelbund", translation = "dragon leather belt waistband", note = "" }
+WordHunterWoW_Dictionary_DE["drachenlederweste"] = { word = "Drachenlederweste", translation = "dragon leather vest", note = "" }
+WordHunterWoW_Dictionary_DE["drachenreiten-herausforderung"] = { word = "Drachenreiten-Herausforderung", translation = "dragon Riding Challenge", note = "" }
+WordHunterWoW_Dictionary_DE["drachenrennenkomplettist"] = { word = "Drachenrennenkomplettist", translation = "dragon Race Completist", note = "" }
+WordHunterWoW_Dictionary_DE["drachenrenngeschwindigkeit"] = { word = "Drachenrenngeschwindigkeit", translation = "dragon racing speed", note = "" }
+WordHunterWoW_Dictionary_DE["drachenschuppenhose"] = { word = "Drachenschuppenhose", translation = "dragonscale Pants", note = "" }
+WordHunterWoW_Dictionary_DE["drachenschuppenrundschild"] = { word = "Drachenschuppenrundschild", translation = "dragonscale shield", note = "" }
+WordHunterWoW_Dictionary_DE["drachenspiele"] = { word = "Drachenspiele", translation = "dragon games", note = "" }
+WordHunterWoW_Dictionary_DE["drachkinkämpfer"] = { word = "Drachkinkämpfer", translation = "dragonkin Fighter", note = "" }
+WordHunterWoW_Dictionary_DE["draeneipriestern"] = { word = "Draeneipriestern", translation = "Draenei priests", note = "" }
+WordHunterWoW_Dictionary_DE["draeneistahlgelenkbänder"] = { word = "Draeneistahlgelenkbänder", translation = "Draenei steel bracers", note = "" }
+WordHunterWoW_Dictionary_DE["draeneistahlgurt"] = { word = "Draeneistahlgurt", translation = "Draenei steel belt", note = "" }
+WordHunterWoW_Dictionary_DE["draeneistahlkriegsstiefel"] = { word = "Draeneistahlkriegsstiefel", translation = "Draenei steel war boots", note = "" }
+WordHunterWoW_Dictionary_DE["draenethyststab"] = { word = "Draenethyststab", translation = "draenethyst staff", note = "" }
+WordHunterWoW_Dictionary_DE["draenorschlachtzügler"] = { word = "Draenorschlachtzügler", translation = "draenor Raider", note = "" }
+WordHunterWoW_Dictionary_DE["draenorschlachtzüglers"] = { word = "Draenorschlachtzüglers", translation = "draenor Raider", note = "" }
+WordHunterWoW_Dictionary_DE["dragonmaw-bericht"] = { word = "Dragonmaw-Bericht", translation = "dragonmaw Report", note = "" }
+WordHunterWoW_Dictionary_DE["drakonia"] = { word = "Drakonia", translation = "draconia", note = "" }
+WordHunterWoW_Dictionary_DE["dreckflapps"] = { word = "Dreckflapps", translation = "dirty flaps", note = "" }
+WordHunterWoW_Dictionary_DE["dreierbande"] = { word = "Dreierbande", translation = "gang of three", note = "" }
+WordHunterWoW_Dictionary_DE["dreiertechnik"] = { word = "Dreiertechnik", translation = "triple technique", note = "" }
+WordHunterWoW_Dictionary_DE["dreifachschlag"] = { word = "Dreifachschlag", translation = "triple hit", note = "" }
+WordHunterWoW_Dictionary_DE["dreifadennetz"] = { word = "Dreifadennetz", translation = "three-thread net", note = "" }
+WordHunterWoW_Dictionary_DE["dreihornansturm"] = { word = "Dreihornansturm", translation = "threehorn Rush", note = "" }
+WordHunterWoW_Dictionary_DE["dreiklingenstoss"] = { word = "Dreiklingenstoß", translation = "three-blade thrust", note = "" }
+WordHunterWoW_Dictionary_DE["dreiviertelmonds"] = { word = "Dreiviertelmonds", translation = "three-quarter moon", note = "" }
+WordHunterWoW_Dictionary_DE["druckaufbau"] = { word = "Druckaufbau", translation = "pressure buildup", note = "" }
+WordHunterWoW_Dictionary_DE["druckaugenglas"] = { word = "Druckaugenglas", translation = "pressure eye glass", note = "" }
+WordHunterWoW_Dictionary_DE["drucknova"] = { word = "Drucknova", translation = "pressure Nova", note = "" }
+WordHunterWoW_Dictionary_DE["druff"] = { word = "druff", translation = "on it; onto it", note = "colloquial German for drauf" }
+WordHunterWoW_Dictionary_DE["druidenamulett"] = { word = "Druidenamulett", translation = "druid amulet", note = "" }
+WordHunterWoW_Dictionary_DE["druidengestalten"] = { word = "Druidengestalten", translation = "druid forms", note = "" }
+WordHunterWoW_Dictionary_DE["druidenkonklave"] = { word = "Druidenkonklave", translation = "druid conclave", note = "" }
+WordHunterWoW_Dictionary_DE["druidenprüfung"] = { word = "Druidenprüfung", translation = "druid test", note = "" }
+WordHunterWoW_Dictionary_DE["druidenreitelch"] = { word = "Druidenreitelch", translation = "druid riding elk", note = "" }
+WordHunterWoW_Dictionary_DE["druidenritualen"] = { word = "Druidenritualen", translation = "druid rituals", note = "" }
+WordHunterWoW_Dictionary_DE["drustig"] = { word = "drustig", translation = "dirty", note = "" }
+WordHunterWoW_Dictionary_DE["dröhnender"] = { word = "dröhnender", translation = "more booming", note = "" }
+WordHunterWoW_Dictionary_DE["dröhnpistole"] = { word = "Dröhnpistole", translation = "drone gun", note = "" }
+WordHunterWoW_Dictionary_DE["drückeberger"] = { word = "Drückeberger", translation = "quitters", note = "" }
+WordHunterWoW_Dictionary_DE["dschungelboa"] = { word = "Dschungelboa", translation = "jungle boa", note = "" }
+WordHunterWoW_Dictionary_DE["dschungelinseln"] = { word = "Dschungelinseln", translation = "jungle islands", note = "" }
+WordHunterWoW_Dictionary_DE["dschungelpirscherpelz"] = { word = "Dschungelpirscherpelz", translation = "jungle stalker pelt", note = "" }
+WordHunterWoW_Dictionary_DE["dschungelpirscherschwanz"] = { word = "Dschungelpirscherschwanz", translation = "jungle stalker tail", note = "" }
+WordHunterWoW_Dictionary_DE["dschungelreisepack"] = { word = "Dschungelreisepack", translation = "jungle travel pack", note = "" }
+WordHunterWoW_Dictionary_DE["dudds"] = { word = "Dudds", translation = "Dudd's", note = "genitive of Dudd" }
+WordHunterWoW_Dictionary_DE["duellflagge"] = { word = "Duellflagge", translation = "duel flag", note = "" }
+WordHunterWoW_Dictionary_DE["duett"] = { word = "Duett", translation = "duet", note = "" }
+WordHunterWoW_Dictionary_DE["dughans"] = { word = "Dughans", translation = "Dughan's", note = "genitive of Dughan" }
+WordHunterWoW_Dictionary_DE["dungeonboss"] = { word = "Dungeonboss", translation = "dungeon boss", note = "" }
+WordHunterWoW_Dictionary_DE["dungeondiplomat"] = { word = "Dungeondiplomat", translation = "dungeon diplomat", note = "" }
+WordHunterWoW_Dictionary_DE["dungeonerforscher"] = { word = "Dungeonerforscher", translation = "dungeon explorer", note = "" }
+WordHunterWoW_Dictionary_DE["dungeonheld"] = { word = "Dungeonheld", translation = "dungeon hero", note = "" }
+WordHunterWoW_Dictionary_DE["dungeonier"] = { word = "Dungeonier", translation = "dungeoneer", note = "" }
+WordHunterWoW_Dictionary_DE["dungeonmeister"] = { word = "Dungeonmeister", translation = "dungeon master", note = "" }
+WordHunterWoW_Dictionary_DE["dungeonquest"] = { word = "Dungeonquest", translation = "dungeon quest", note = "" }
+WordHunterWoW_Dictionary_DE["dungeonquests"] = { word = "Dungeonquests", translation = "dungeon quests", note = "" }
+WordHunterWoW_Dictionary_DE["dunkelbö"] = { word = "Dunkelbö", translation = "Dark squall", note = "" }
+WordHunterWoW_Dictionary_DE["dunkeleisenader"] = { word = "Dunkeleisenader", translation = "Dark Iron Vein", note = "" }
+WordHunterWoW_Dictionary_DE["dunkeleisenbock"] = { word = "Dunkeleisenbock", translation = "Dark Iron Buck", note = "" }
+WordHunterWoW_Dictionary_DE["dunkeleisenbomben"] = { word = "Dunkeleisenbomben", translation = "Dark Iron Bombs", note = "" }
+WordHunterWoW_Dictionary_DE["dunkeleisenkarte"] = { word = "Dunkeleisenkarte", translation = "Dark Iron Map", note = "" }
+WordHunterWoW_Dictionary_DE["dunkeleisenmanschetten"] = { word = "Dunkeleisenmanschetten", translation = "Dark Iron Cuffs", note = "" }
+WordHunterWoW_Dictionary_DE["dunkeleisenrunenschrift"] = { word = "Dunkeleisenrunenschrift", translation = "Dark Iron rune script", note = "" }
+WordHunterWoW_Dictionary_DE["dunkeleisenschulterstücke"] = { word = "Dunkeleisenschulterstücke", translation = "Dark Iron Pauldrons", note = "" }
+WordHunterWoW_Dictionary_DE["dunkelgolembrustplatte"] = { word = "Dunkelgolembrustplatte", translation = "Dark Golem Breastplate", note = "" }
+WordHunterWoW_Dictionary_DE["dunkelhainschulterschutz"] = { word = "Dunkelhainschulterschutz", translation = "darkshire Shoulderguards", note = "" }
+WordHunterWoW_Dictionary_DE["dunkelmond-destillat"] = { word = "Dunkelmond-Destillat", translation = "Darkmoon distillate", note = "" }
+WordHunterWoW_Dictionary_DE["dunkelmond-meister"] = { word = "Dunkelmond-Meister", translation = "Darkmoon Master", note = "" }
+WordHunterWoW_Dictionary_DE["dunkelmond-tinktur"] = { word = "Dunkelmond-Tinktur", translation = "Darkmoon tincture", note = "" }
+WordHunterWoW_Dictionary_DE["dunkelmondherrschaft"] = { word = "Dunkelmondherrschaft", translation = "Darkmoon Reign", note = "" }
+WordHunterWoW_Dictionary_DE["dunkelmondkartensets"] = { word = "Dunkelmondkartensets", translation = "Darkmoon card sets", note = "" }
+WordHunterWoW_Dictionary_DE["dunkelmondkartensetschachteln"] = { word = "Dunkelmondkartensetschachteln", translation = "Darkmoon card set boxes", note = "" }
+WordHunterWoW_Dictionary_DE["dunkelmondsiegeln"] = { word = "Dunkelmondsiegeln", translation = "Darkmoon seals", note = "" }
+WordHunterWoW_Dictionary_DE["dunkelpartikel"] = { word = "Dunkelpartikel", translation = "Dark particles", note = "" }
+WordHunterWoW_Dictionary_DE["dunkelrausch"] = { word = "Dunkelrausch", translation = "Dark intoxication", note = "" }
+WordHunterWoW_Dictionary_DE["dunkelschlundwüter"] = { word = "Dunkelschlundwüter", translation = "darkmaw Rager", note = "" }
+WordHunterWoW_Dictionary_DE["dunkelschwingenangreifer"] = { word = "Dunkelschwingenangreifer", translation = "darkwing Attacker", note = "" }
+WordHunterWoW_Dictionary_DE["dämonenerschaffer"] = { word = "Dämonenerschaffer", translation = "Demon Creator", note = "" }
+WordHunterWoW_Dictionary_DE["dämonengeister"] = { word = "Dämonengeister", translation = "Demon spirits", note = "" }
+WordHunterWoW_Dictionary_DE["dämonenhautarmschienen"] = { word = "Dämonenhautarmschienen", translation = "demonskin Bracers", note = "" }
+WordHunterWoW_Dictionary_DE["dämonenherz"] = { word = "Dämonenherz", translation = "Demon Heart", note = "" }
+WordHunterWoW_Dictionary_DE["dämonenherzgamaschen"] = { word = "Dämonenherzgamaschen", translation = "Demon Heart leggings", note = "" }
+WordHunterWoW_Dictionary_DE["dämonenherzhandschuhe"] = { word = "Dämonenherzhandschuhe", translation = "Demon Heart gloves", note = "" }
+WordHunterWoW_Dictionary_DE["dämonenherzstiefel"] = { word = "Dämonenherzstiefel", translation = "Demon Heart Boots", note = "" }
+WordHunterWoW_Dictionary_DE["dämonennarbenpelz"] = { word = "Dämonennarbenpelz", translation = "demonscar Fur", note = "" }
+WordHunterWoW_Dictionary_DE["dämonensalbei"] = { word = "Dämonensalbei", translation = "Demon Sage", note = "" }
+WordHunterWoW_Dictionary_DE["dämonenschlag"] = { word = "Dämonenschlag", translation = "Demon Strike", note = "" }
+WordHunterWoW_Dictionary_DE["dämonenschreckenklinge"] = { word = "Dämonenschreckenklinge", translation = "Demon Dreadblade", note = "" }
+WordHunterWoW_Dictionary_DE["dämonensprintschiftung"] = { word = "Dämonensprintschiftung", translation = "Demon Sprint Spaulders", note = "" }
+WordHunterWoW_Dictionary_DE["dämonenstaub"] = { word = "Dämonenstaub", translation = "Demon dust", note = "" }
+WordHunterWoW_Dictionary_DE["dämonenstreich-emblem"] = { word = "Dämonenstreich-Emblem", translation = "Demon prank emblem", note = "" }
+WordHunterWoW_Dictionary_DE["dämonenverbindung"] = { word = "Dämonenverbindung", translation = "Demon connection", note = "" }
+WordHunterWoW_Dictionary_DE["dämonenverhör"] = { word = "Dämonenverhör", translation = "Demon interrogation", note = "" }
+WordHunterWoW_Dictionary_DE["dämonenverwandlung"] = { word = "Dämonenverwandlung", translation = "Demon transformation", note = "" }
+WordHunterWoW_Dictionary_DE["dünenhacker"] = { word = "Dünenhacker", translation = "dune chipper", note = "" }
+WordHunterWoW_Dictionary_DE["düsenantrieb"] = { word = "Düsenantrieb", translation = "jet propulsion", note = "" }
+WordHunterWoW_Dictionary_DE["düsenstrahl"] = { word = "Düsenstrahl", translation = "jet jet", note = "" }
+WordHunterWoW_Dictionary_DE["düsterhammergamaschen"] = { word = "Düsterhammergamaschen", translation = "direhammer Leggings", note = "" }
+WordHunterWoW_Dictionary_DE["düsterniseruption"] = { word = "Düsterniseruption", translation = "gloom Eruption", note = "" }
+WordHunterWoW_Dictionary_DE["düsternishülle"] = { word = "Düsternishülle", translation = "cover of gloom", note = "" }
+WordHunterWoW_Dictionary_DE["düsterschwimmerfleisch"] = { word = "Düsterschwimmerfleisch", translation = "gloomswimmer flesh", note = "" }
+WordHunterWoW_Dictionary_DE["düsterzauberers"] = { word = "Düsterzauberers", translation = "Dark Wizard", note = "" }
+WordHunterWoW_Dictionary_DE["eastmoon-ruinen"] = { word = "Eastmoon-Ruinen", translation = "eastmoon Ruins", note = "" }
+WordHunterWoW_Dictionary_DE["ebenenbussardfeder"] = { word = "Ebenenbussardfeder", translation = "plains buzzard feather", note = "" }
+WordHunterWoW_Dictionary_DE["ebenholzkrone"] = { word = "Ebenholzkrone", translation = "ebony crown", note = "" }
+WordHunterWoW_Dictionary_DE["ebenholzschwarze"] = { word = "ebenholzschwarze", translation = "ebony black ones", note = "" }
+WordHunterWoW_Dictionary_DE["eberansturm"] = { word = "Eberansturm", translation = "boar Rush", note = "" }
+WordHunterWoW_Dictionary_DE["dunkelschwingenassassine"] = { word = "Dunkelschwingenassassine", translation = "darkwing Assassin", note = "" }
+WordHunterWoW_Dictionary_DE["dunkelschwur"] = { word = "Dunkelschwur", translation = "darksworn", note = "" }
+WordHunterWoW_Dictionary_DE["dunkelsprechers"] = { word = "Dunkelsprechers", translation = "darkspeaker", note = "" }
+WordHunterWoW_Dictionary_DE["dunkelviolette"] = { word = "Dunkelviolette", translation = "Dark purple", note = "" }
+WordHunterWoW_Dictionary_DE["dunstons"] = { word = "Dunstons", translation = "Dunston's", note = "" }
+WordHunterWoW_Dictionary_DE["durchbruchchance"] = { word = "Durchbruchchance", translation = "breakthrough opportunity", note = "" }
+WordHunterWoW_Dictionary_DE["durchdringung"] = { word = "Durchdringung", translation = "penetration", note = "" }
+WordHunterWoW_Dictionary_DE["durchgemischt"] = { word = "durchgemischt", translation = "mixed through", note = "" }
+WordHunterWoW_Dictionary_DE["durchlöcherte"] = { word = "Durchlöcherte", translation = "holed", note = "" }
+WordHunterWoW_Dictionary_DE["durchstechender"] = { word = "durchstechender", translation = "more piercing", note = "" }
+WordHunterWoW_Dictionary_DE["durchstürmen"] = { word = "Durchstürmen", translation = "rush through", note = "" }
+WordHunterWoW_Dictionary_DE["durchtrieblinge"] = { word = "Durchtrieblinge", translation = "shifters", note = "" }
+WordHunterWoW_Dictionary_DE["durchtränktes"] = { word = "durchtränktes", translation = "soaked", note = "" }
+WordHunterWoW_Dictionary_DE["durchwanderte"] = { word = "durchwanderte", translation = "wandered through", note = "" }
+WordHunterWoW_Dictionary_DE["durchweicht"] = { word = "durchweicht", translation = "soaked", note = "" }
+WordHunterWoW_Dictionary_DE["durchwälzen"] = { word = "durchwälzen", translation = "roll through", note = "" }
+WordHunterWoW_Dictionary_DE["durgens"] = { word = "Durgens", translation = "Durgen's", note = "genitive of Durgen" }
+WordHunterWoW_Dictionary_DE["durstiger"] = { word = "Durstiger", translation = "thirstier", note = "" }
+WordHunterWoW_Dictionary_DE["dämmerbringers"] = { word = "Dämmerbringers", translation = "twilightbringer", note = "" }
+WordHunterWoW_Dictionary_DE["dämmergespinstballen"] = { word = "Dämmergespinstballen", translation = "balls of twilight web", note = "" }
+WordHunterWoW_Dictionary_DE["dämmerkraut"] = { word = "Dämmerkraut", translation = "duskweed", note = "" }
+WordHunterWoW_Dictionary_DE["dämmerkrautblüte"] = { word = "Dämmerkrautblüte", translation = "duskweed Blossom", note = "" }
+WordHunterWoW_Dictionary_DE["dämmerkrautblüten"] = { word = "Dämmerkrautblüten", translation = "duskweed flowers", note = "" }
+WordHunterWoW_Dictionary_DE["dämmerkristall"] = { word = "Dämmerkristall", translation = "Twilight Crystal", note = "" }
+WordHunterWoW_Dictionary_DE["dämmerrüstung"] = { word = "Dämmerrüstung", translation = "dusk armor; twilight armor", note = "" }
+WordHunterWoW_Dictionary_DE["dämmersäblers"] = { word = "Dämmersäblers", translation = "dusksabers", note = "" }
+WordHunterWoW_Dictionary_DE["dämonenanbeters"] = { word = "Dämonenanbeters", translation = "demon worshiper", note = "" }
+WordHunterWoW_Dictionary_DE["dämonenbann"] = { word = "Dämonenbann", translation = "Demon Bane", note = "" }
+WordHunterWoW_Dictionary_DE["dämonenbannmesser"] = { word = "Dämonenbannmesser", translation = "Demon Bane Knife", note = "" }
+WordHunterWoW_Dictionary_DE["dämonenbesessenheit"] = { word = "Dämonenbesessenheit", translation = "Demon possession", note = "" }
+WordHunterWoW_Dictionary_DE["eberbalg"] = { word = "Eberbalg", translation = "boarhide", note = "" }
+WordHunterWoW_Dictionary_DE["ebersiegel"] = { word = "Ebersiegel", translation = "boar seal", note = "" }
+WordHunterWoW_Dictionary_DE["ebersteaks"] = { word = "Ebersteaks", translation = "boar steaks", note = "" }
+WordHunterWoW_Dictionary_DE["ebonriesen"] = { word = "Ebonriesen", translation = "Ebon giants", note = "" }
+WordHunterWoW_Dictionary_DE["echtheitssiegel"] = { word = "Echtheitssiegel", translation = "seal of authenticity", note = "" }
+WordHunterWoW_Dictionary_DE["echtsilberader"] = { word = "Echtsilberader", translation = "real silver vein", note = "" }
+WordHunterWoW_Dictionary_DE["echtsilbermedium"] = { word = "Echtsilbermedium", translation = "real silver medium", note = "" }
+WordHunterWoW_Dictionary_DE["echtsilberumwandlers"] = { word = "Echtsilberumwandlers", translation = "real silver converter", note = "" }
+WordHunterWoW_Dictionary_DE["edwards"] = { word = "Edwards", translation = "Edward's", note = "genitive of Edward" }
+WordHunterWoW_Dictionary_DE["egelschwarm"] = { word = "Egelschwarm", translation = "swarm of leeches", note = "" }
+WordHunterWoW_Dictionary_DE["ehevertrag"] = { word = "Ehevertrag", translation = "marriage contract", note = "" }
+WordHunterWoW_Dictionary_DE["ehrengasts"] = { word = "Ehrengasts", translation = "guest of honor", note = "" }
+WordHunterWoW_Dictionary_DE["ehrengewinn"] = { word = "Ehrengewinn", translation = "honorary win", note = "" }
+WordHunterWoW_Dictionary_DE["ehresystem"] = { word = "Ehresystem", translation = "honor system", note = "" }
+WordHunterWoW_Dictionary_DE["ehrezuwachs"] = { word = "Ehrezuwachs", translation = "increase in honor", note = "" }
+WordHunterWoW_Dictionary_DE["ehrfurchtgebietender"] = { word = "Ehrfurchtgebietender", translation = "awe-inspiring", note = "ehrfurcht (awe) + gebietend (commanding)" }
+WordHunterWoW_Dictionary_DE["ehrfürchtige"] = { word = "Ehrfürchtige", translation = "revered", note = "WoW reputation standing; also reverent" }
+WordHunterWoW_Dictionary_DE["ehrgeizigsten"] = { word = "ehrgeizigsten", translation = "most ambitious", note = "" }
+WordHunterWoW_Dictionary_DE["ei-nsame"] = { word = "Ei-nsame", translation = "ein-nsame", note = "" }
+WordHunterWoW_Dictionary_DE["eidgebundener"] = { word = "Eidgebundener", translation = "oathbound", note = "" }
+WordHunterWoW_Dictionary_DE["eidolonschutz"] = { word = "Eidolonschutz", translation = "eidolon protection", note = "" }
+WordHunterWoW_Dictionary_DE["eidschwörerbeinplatten"] = { word = "Eidschwörerbeinplatten", translation = "oathsworn Legplates", note = "" }
+WordHunterWoW_Dictionary_DE["eidschwörerbrustplatte"] = { word = "Eidschwörerbrustplatte", translation = "oathsworn Breastplate", note = "" }
+WordHunterWoW_Dictionary_DE["eidschwörergurt"] = { word = "Eidschwörergurt", translation = "oathsworn Belt", note = "" }
+WordHunterWoW_Dictionary_DE["eidschwörerhelm"] = { word = "Eidschwörerhelm", translation = "oathsworn helmet", note = "" }
+WordHunterWoW_Dictionary_DE["eidschwörersabatons"] = { word = "Eidschwörersabatons", translation = "oathsworn Sabatons", note = "" }
+WordHunterWoW_Dictionary_DE["eidschwörerschulterstücke"] = { word = "Eidschwörerschulterstücke", translation = "oathsworn Pauldrons", note = "" }
+WordHunterWoW_Dictionary_DE["eidschwörerstulpen"] = { word = "Eidschwörerstulpen", translation = "oathswearer's Gauntlets", note = "" }
+WordHunterWoW_Dictionary_DE["eidschwörerunterarmschienen"] = { word = "Eidschwörerunterarmschienen", translation = "oathsworn Vambraces", note = "" }
+WordHunterWoW_Dictionary_DE["eigenschaftenkonfiguration"] = { word = "Eigenschaftenkonfiguration", translation = "property configuration", note = "" }
+WordHunterWoW_Dictionary_DE["einfallsreiche"] = { word = "einfallsreiche", translation = "imaginative", note = "" }
+WordHunterWoW_Dictionary_DE["eingaben"] = { word = "Eingaben", translation = "inputs", note = "" }
+WordHunterWoW_Dictionary_DE["eingangshalle"] = { word = "Eingangshalle", translation = "entrance hall", note = "" }
+WordHunterWoW_Dictionary_DE["eingedämmte"] = { word = "Eingedämmte", translation = "contained", note = "" }
+WordHunterWoW_Dictionary_DE["eingeheizt"] = { word = "eingeheizt", translation = "heated up", note = "" }
+WordHunterWoW_Dictionary_DE["eingereicht"] = { word = "eingereicht", translation = "submitted", note = "" }
+WordHunterWoW_Dictionary_DE["eingeritzter"] = { word = "Eingeritzter", translation = "incised", note = "" }
+WordHunterWoW_Dictionary_DE["eingeweidebeil"] = { word = "Eingeweidebeil", translation = "visceral axe", note = "" }
+WordHunterWoW_Dictionary_DE["eingeweideschiftung"] = { word = "Eingeweideschiftung", translation = "gut spaulders", note = "" }
+WordHunterWoW_Dictionary_DE["eingeweideschlitzer"] = { word = "Eingeweideschlitzer", translation = "visceral slasher", note = "" }
+WordHunterWoW_Dictionary_DE["einging"] = { word = "einging", translation = "came in", note = "" }
+WordHunterWoW_Dictionary_DE["einheitenfenster"] = { word = "Einheitenfenster", translation = "unit window", note = "" }
+WordHunterWoW_Dictionary_DE["einhornfestmahl"] = { word = "Einhornfestmahl", translation = "unicorn feast", note = "" }
+WordHunterWoW_Dictionary_DE["einhorniger"] = { word = "einhorniger", translation = "unicorn", note = "" }
+WordHunterWoW_Dictionary_DE["einhändiger"] = { word = "Einhändiger", translation = "one-handed", note = "" }
+WordHunterWoW_Dictionary_DE["einkaufszettel"] = { word = "Einkaufszettel", translation = "shopping list", note = "" }
+WordHunterWoW_Dictionary_DE["einladendes"] = { word = "Einladendes", translation = "inviting", note = "" }
+WordHunterWoW_Dictionary_DE["einsalzen"] = { word = "Einsalzen", translation = "salting", note = "" }
+WordHunterWoW_Dictionary_DE["einsatzstützpunkt"] = { word = "Einsatzstützpunkt", translation = "operations base", note = "" }
+WordHunterWoW_Dictionary_DE["einsatzzeichen"] = { word = "Einsatzzeichen", translation = "deployment symbols", note = "" }
+WordHunterWoW_Dictionary_DE["einschlag-geschoss"] = { word = "Einschlag-Geschoss", translation = "impact bullet", note = "" }
+WordHunterWoW_Dictionary_DE["einschlagsumwandlungsmatrix"] = { word = "Einschlagsumwandlungsmatrix", translation = "impact conversion matrix", note = "" }
+WordHunterWoW_Dictionary_DE["einschreibungsunterlagen"] = { word = "Einschreibungsunterlagen", translation = "enrollment documents", note = "" }
+WordHunterWoW_Dictionary_DE["einsiedlerischen"] = { word = "einsiedlerischen", translation = "hermitish", note = "" }
+WordHunterWoW_Dictionary_DE["einstich"] = { word = "Einstich", translation = "puncture", note = "" }
+WordHunterWoW_Dictionary_DE["einstig"] = { word = "einstig", translation = "formerly", note = "" }
+WordHunterWoW_Dictionary_DE["einstürzender"] = { word = "Einstürzender", translation = "collapser", note = "" }
+WordHunterWoW_Dictionary_DE["eint"] = { word = "eint", translation = "unite", note = "" }
+WordHunterWoW_Dictionary_DE["einvernehmens"] = { word = "Einvernehmens", translation = "consent", note = "" }
+WordHunterWoW_Dictionary_DE["einwilligte"] = { word = "einwilligte", translation = "agreed", note = "" }
+WordHunterWoW_Dictionary_DE["eispickel"] = { word = "Eispickel", translation = "ice axe", note = "" }
+WordHunterWoW_Dictionary_DE["eissicheln"] = { word = "Eissicheln", translation = "ice sickles", note = "" }
+WordHunterWoW_Dictionary_DE["eiswindschimärenfell"] = { word = "Eiswindschimärenfell", translation = "icewind Chimera Fur", note = "" }
+WordHunterWoW_Dictionary_DE["eiterblut"] = { word = "Eiterblut", translation = "pus blood", note = "" }
+WordHunterWoW_Dictionary_DE["eitergrotte"] = { word = "Eitergrotte", translation = "pus grotto", note = "" }
+WordHunterWoW_Dictionary_DE["eiterpfotenknochen"] = { word = "Eiterpfotenknochen", translation = "puspawbone", note = "" }
+WordHunterWoW_Dictionary_DE["eitle"] = { word = "eitle", translation = "vain", note = "" }
+WordHunterWoW_Dictionary_DE["ekelblutkrummsäbel"] = { word = "Ekelblutkrummsäbel", translation = "vileblood scimitar", note = "" }
+WordHunterWoW_Dictionary_DE["ektoplasmabrille"] = { word = "Ektoplasmabrille", translation = "ectoplasm glasses", note = "" }
+WordHunterWoW_Dictionary_DE["ektoplasmabrillen"] = { word = "Ektoplasmabrillen", translation = "ectoplasm glasses", note = "" }
+WordHunterWoW_Dictionary_DE["elektrisieren"] = { word = "elektrisieren", translation = "electrify", note = "" }
+WordHunterWoW_Dictionary_DE["elektrisierter"] = { word = "Elektrisierter", translation = "electrified", note = "" }
+WordHunterWoW_Dictionary_DE["elemenarkräfte"] = { word = "Elemenarkräfte", translation = "elemental powers", note = "" }
+WordHunterWoW_Dictionary_DE["elementaranlocker"] = { word = "Elementaranlocker", translation = "elemental attractor", note = "" }
+WordHunterWoW_Dictionary_DE["elementarbannung"] = { word = "Elementarbannung", translation = "elemental Banishing", note = "" }
+WordHunterWoW_Dictionary_DE["elementarbeschützers"] = { word = "Elementarbeschützers", translation = "elemental Protector", note = "" }
+WordHunterWoW_Dictionary_DE["elementardreiklangs"] = { word = "Elementardreiklangs", translation = "elementary triad", note = "" }
+WordHunterWoW_Dictionary_DE["elementareinblick"] = { word = "Elementareinblick", translation = "elementary insight", note = "" }
+WordHunterWoW_Dictionary_DE["elementarenergiefragment"] = { word = "Elementarenergiefragment", translation = "elemental Energy Fragment", note = "" }
+WordHunterWoW_Dictionary_DE["elementarfokuslinse"] = { word = "Elementarfokuslinse", translation = "elementary focus lens", note = "" }
+WordHunterWoW_Dictionary_DE["elementarherrschers"] = { word = "Elementarherrschers", translation = "elemental ruler", note = "" }
+WordHunterWoW_Dictionary_DE["elementarkampfstein"] = { word = "Elementarkampfstein", translation = "elemental Battlestone", note = "" }
+WordHunterWoW_Dictionary_DE["elementarkonvergenz"] = { word = "Elementarkonvergenz", translation = "elementary convergence", note = "" }
+WordHunterWoW_Dictionary_DE["elementarkämpfer"] = { word = "Elementarkämpfer", translation = "elemental Fighter", note = "" }
+WordHunterWoW_Dictionary_DE["elementarmächte"] = { word = "Elementarmächte", translation = "elemental powers", note = "" }
+WordHunterWoW_Dictionary_DE["elementarschadenszaubers"] = { word = "Elementarschadenszaubers", translation = "elemental damage spell", note = "" }
+WordHunterWoW_Dictionary_DE["elementarschadenzaubers"] = { word = "Elementarschadenzaubers", translation = "elemental damage spell", note = "" }
+WordHunterWoW_Dictionary_DE["elementarvorkommen"] = { word = "Elementarvorkommen", translation = "elemental deposits", note = "" }
+WordHunterWoW_Dictionary_DE["elementarwiderstandstrank"] = { word = "Elementarwiderstandstrank", translation = "elemental Resistance Potion", note = "" }
+WordHunterWoW_Dictionary_DE["elementarzusammenfluss"] = { word = "Elementarzusammenfluss", translation = "elementary confluence", note = "" }
+WordHunterWoW_Dictionary_DE["elementerfüllter"] = { word = "Elementerfüllter", translation = "element-filled", note = "" }
+WordHunterWoW_Dictionary_DE["elementiumbollwerk"] = { word = "Elementiumbollwerk", translation = "elementium Bulwark", note = "" }
+WordHunterWoW_Dictionary_DE["elementiumhammers"] = { word = "Elementiumhammers", translation = "elementium Hammers", note = "" }
+WordHunterWoW_Dictionary_DE["elementiumpanzerung"] = { word = "Elementiumpanzerung", translation = "elementium armor", note = "" }
+WordHunterWoW_Dictionary_DE["elementiumtaschenamboss"] = { word = "Elementiumtaschenamboss", translation = "elementium pocket anvil", note = "" }
+WordHunterWoW_Dictionary_DE["elfenamulett"] = { word = "Elfenamulett", translation = "elf amulet", note = "" }
+WordHunterWoW_Dictionary_DE["elfenbeschützer"] = { word = "Elfenbeschützer", translation = "Elven protector", note = "" }
+WordHunterWoW_Dictionary_DE["elite-gamaschen"] = { word = "Elite-Gamaschen", translation = "elite leggings", note = "" }
+WordHunterWoW_Dictionary_DE["elitedrachenlederrüstung"] = { word = "Elitedrachenlederrüstung", translation = "elite dragon leather armor", note = "" }
+WordHunterWoW_Dictionary_DE["eliteeisenhautrüstung"] = { word = "Eliteeisenhautrüstung", translation = "elite ironskin armor", note = "" }
+WordHunterWoW_Dictionary_DE["elitehand"] = { word = "Elitehand", translation = "elite hand", note = "" }
+WordHunterWoW_Dictionary_DE["elitekettenrüstung"] = { word = "Elitekettenrüstung", translation = "elite chain armor", note = "" }
+WordHunterWoW_Dictionary_DE["elitekiste"] = { word = "Elitekiste", translation = "elite box", note = "" }
+WordHunterWoW_Dictionary_DE["elitelederrüstung"] = { word = "Elitelederrüstung", translation = "elite leather armor", note = "" }
+WordHunterWoW_Dictionary_DE["elitepatrouillen"] = { word = "Elitepatrouillen", translation = "elite patrols", note = "" }
+WordHunterWoW_Dictionary_DE["eliteplattenrüstung"] = { word = "Eliteplattenrüstung", translation = "elite plate armor", note = "" }
+WordHunterWoW_Dictionary_DE["elitequests"] = { word = "Elitequests", translation = "elite Quests", note = "" }
+WordHunterWoW_Dictionary_DE["eliteringpanzerrüstung"] = { word = "Eliteringpanzerrüstung", translation = "elite ringmail armor", note = "" }
+WordHunterWoW_Dictionary_DE["eliterüstung"] = { word = "Eliterüstung", translation = "elite armor", note = "" }
+WordHunterWoW_Dictionary_DE["elitesatinrüstung"] = { word = "Elitesatinrüstung", translation = "elite satin armor", note = "" }
+WordHunterWoW_Dictionary_DE["eliteschreckensplattenrüstung"] = { word = "Eliteschreckensplattenrüstung", translation = "elite Dreadplate Armor", note = "" }
+WordHunterWoW_Dictionary_DE["eliteschuppenpanzerrüstung"] = { word = "Eliteschuppenpanzerrüstung", translation = "elite Scale Mail Armor", note = "" }
+WordHunterWoW_Dictionary_DE["eliteseidenrüstung"] = { word = "Eliteseidenrüstung", translation = "elite silk armor", note = "" }
+WordHunterWoW_Dictionary_DE["eliteteam"] = { word = "Eliteteam", translation = "elite team", note = "" }
+WordHunterWoW_Dictionary_DE["eliteteufelshautrüstung"] = { word = "Eliteteufelshautrüstung", translation = "elite fel skin armor", note = "" }
+WordHunterWoW_Dictionary_DE["elitärer"] = { word = "elitärer", translation = "more elitist", note = "" }
+WordHunterWoW_Dictionary_DE["elunitkordel"] = { word = "Elunitkordel", translation = "elunite cord", note = "" }
+WordHunterWoW_Dictionary_DE["elwynn-forelle"] = { word = "Elwynn-Forelle", translation = "Elwynn Trout", note = "" }
+WordHunterWoW_Dictionary_DE["emersons"] = { word = "Emersons", translation = "Emerson's", note = "" }
+WordHunterWoW_Dictionary_DE["emoggs"] = { word = "Emoggs", translation = "Emogg's", note = "genitive of Emogg" }
+WordHunterWoW_Dictionary_DE["einzukerkern"] = { word = "einzukerkern", translation = "to imprison", note = "" }
+WordHunterWoW_Dictionary_DE["einzuzeichnen"] = { word = "einzuzeichnen", translation = "to draw in", note = "" }
+WordHunterWoW_Dictionary_DE["einäschernder"] = { word = "Einäschernder", translation = "cremator", note = "" }
+WordHunterWoW_Dictionary_DE["einäscherungslangbogen"] = { word = "Einäscherungslangbogen", translation = "cremation longbow", note = "" }
+WordHunterWoW_Dictionary_DE["eiplosion"] = { word = "Eiplosion", translation = "eggplosion", note = "" }
+WordHunterWoW_Dictionary_DE["eisbeschuss"] = { word = "Eisbeschuss", translation = "ice bombardment", note = "" }
+WordHunterWoW_Dictionary_DE["eisbindung"] = { word = "Eisbindung", translation = "ice binding", note = "" }
+WordHunterWoW_Dictionary_DE["eisenader"] = { word = "Eisenader", translation = "iron vein", note = "" }
+WordHunterWoW_Dictionary_DE["eisenfedergamaschen"] = { word = "Eisenfedergamaschen", translation = "iron Feather Leggings", note = "" }
+WordHunterWoW_Dictionary_DE["eisengeflecht"] = { word = "Eisengeflecht", translation = "iron mesh", note = "" }
+WordHunterWoW_Dictionary_DE["eisengeschmiedete"] = { word = "Eisengeschmiedete", translation = "iron forged", note = "" }
+WordHunterWoW_Dictionary_DE["eisengötze"] = { word = "Eisengötze", translation = "iron idol", note = "" }
+WordHunterWoW_Dictionary_DE["eisenholtz"] = { word = "Eisenholtz", translation = "Eisenholtz", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["eisenholzklinge"] = { word = "Eisenholzklinge", translation = "ironwood blade", note = "" }
+WordHunterWoW_Dictionary_DE["eisenholzzerstörer"] = { word = "Eisenholzzerstörer", translation = "ironwood Destroyer", note = "" }
+WordHunterWoW_Dictionary_DE["eisenklauenvorkommen"] = { word = "Eisenklauenvorkommen", translation = "iron Claw Deposits", note = "" }
+WordHunterWoW_Dictionary_DE["eisenofen"] = { word = "Eisenofen", translation = "iron stove", note = "" }
+WordHunterWoW_Dictionary_DE["eisenpummel"] = { word = "Eisenpummel", translation = "iron pummel", note = "" }
+WordHunterWoW_Dictionary_DE["eisenrückenprotokoll"] = { word = "Eisenrückenprotokoll", translation = "ironback Protocol", note = "" }
+WordHunterWoW_Dictionary_DE["eisensalve"] = { word = "Eisensalve", translation = "iron volley", note = "" }
+WordHunterWoW_Dictionary_DE["eisenstacheln"] = { word = "Eisenstacheln", translation = "iron spikes", note = "" }
+WordHunterWoW_Dictionary_DE["eisenstreben"] = { word = "Eisenstreben", translation = "iron struts", note = "" }
+WordHunterWoW_Dictionary_DE["eisgebundene"] = { word = "Eisgebundene", translation = "icebound", note = "" }
+WordHunterWoW_Dictionary_DE["eisgeschworener"] = { word = "Eisgeschworener", translation = "ice Sworn", note = "" }
+WordHunterWoW_Dictionary_DE["eiskomet"] = { word = "Eiskomet", translation = "ice comet", note = "" }
+WordHunterWoW_Dictionary_DE["eiskrallenbärenanhänger"] = { word = "Eiskrallenbärenanhänger", translation = "iceclaw Bear Pendant", note = "" }
+WordHunterWoW_Dictionary_DE["eiskälte-talisman"] = { word = "Eiskälte-Talisman", translation = "ice cold talisman", note = "" }
+WordHunterWoW_Dictionary_DE["eiskälteeffekte"] = { word = "Eiskälteeffekte", translation = "ice cold effects", note = "" }
+WordHunterWoW_Dictionary_DE["eiskältepfeilfallen"] = { word = "Eiskältepfeilfallen", translation = "ice cold dart traps", note = "" }
+WordHunterWoW_Dictionary_DE["eismesser"] = { word = "Eismesser", translation = "ice knife", note = "" }
+WordHunterWoW_Dictionary_DE["empfanden"] = { word = "empfanden", translation = "felt", note = "" }
+WordHunterWoW_Dictionary_DE["empfindungsfähigkeit"] = { word = "Empfindungsfähigkeit", translation = "sensitivity", note = "" }
+WordHunterWoW_Dictionary_DE["emporragenden"] = { word = "emporragenden", translation = "towering", note = "" }
+WordHunterWoW_Dictionary_DE["endend"] = { word = "endend", translation = "ending", note = "" }
+WordHunterWoW_Dictionary_DE["endlosdiamanten"] = { word = "Endlosdiamanten", translation = "endless diamonds", note = "" }
+WordHunterWoW_Dictionary_DE["endlosem"] = { word = "endlosem", translation = "endless", note = "" }
+WordHunterWoW_Dictionary_DE["energetisierende"] = { word = "Energetisierende", translation = "energizing", note = "" }
+WordHunterWoW_Dictionary_DE["energetisierendes"] = { word = "energetisierendes", translation = "energizing", note = "" }
+WordHunterWoW_Dictionary_DE["energieaufnahme"] = { word = "Energieaufnahme", translation = "energy intake", note = "" }
+WordHunterWoW_Dictionary_DE["energieausstoss"] = { word = "Energieausstoß", translation = "energy output", note = "" }
+WordHunterWoW_Dictionary_DE["energiebündel"] = { word = "Energiebündel", translation = "bundle of energy", note = "" }
+WordHunterWoW_Dictionary_DE["energieentladung"] = { word = "Energieentladung", translation = "energy discharge", note = "" }
+WordHunterWoW_Dictionary_DE["energiekaskade"] = { word = "Energiekaskade", translation = "energy cascade", note = "" }
+WordHunterWoW_Dictionary_DE["energiekostenreduktion"] = { word = "Energiekostenreduktion", translation = "energy cost reduction", note = "" }
+WordHunterWoW_Dictionary_DE["energiekristallsplitter"] = { word = "Energiekristallsplitter", translation = "energy Crystal Shards", note = "" }
+WordHunterWoW_Dictionary_DE["energielevel"] = { word = "Energielevel", translation = "energy level", note = "" }
+WordHunterWoW_Dictionary_DE["energierecycler"] = { word = "Energierecycler", translation = "energy recycler", note = "" }
+WordHunterWoW_Dictionary_DE["energieschock"] = { word = "Energieschock", translation = "energy shock", note = "" }
+WordHunterWoW_Dictionary_DE["energiesteuerung"] = { word = "Energiesteuerung", translation = "energy control", note = "" }
+WordHunterWoW_Dictionary_DE["energietransfer"] = { word = "Energietransfer", translation = "energy transfer", note = "" }
+WordHunterWoW_Dictionary_DE["energieverfolger"] = { word = "Energieverfolger", translation = "energy tracker", note = "" }
+WordHunterWoW_Dictionary_DE["energieüberladung"] = { word = "Energieüberladung", translation = "energy overload", note = "" }
+WordHunterWoW_Dictionary_DE["engagiertes"] = { word = "Engagiertes", translation = "committed", note = "" }
+WordHunterWoW_Dictionary_DE["entdeckens"] = { word = "Entdeckens", translation = "discover", note = "" }
+WordHunterWoW_Dictionary_DE["entfachung"] = { word = "Entfachung", translation = "ignition", note = "" }
+WordHunterWoW_Dictionary_DE["entflammbaren"] = { word = "entflammbaren", translation = "flammable", note = "" }
+WordHunterWoW_Dictionary_DE["entflammende"] = { word = "Entflammende", translation = "flaming", note = "" }
+WordHunterWoW_Dictionary_DE["entflammender"] = { word = "Entflammender", translation = "more inflaming", note = "" }
+WordHunterWoW_Dictionary_DE["entgegenstreckt"] = { word = "entgegenstreckt", translation = "stretches towards you", note = "" }
+WordHunterWoW_Dictionary_DE["entknöchert"] = { word = "Entknöchert", translation = "bony", note = "" }
+WordHunterWoW_Dictionary_DE["entkorken"] = { word = "entkorken", translation = "uncork", note = "" }
+WordHunterWoW_Dictionary_DE["entkrallt"] = { word = "Entkrallt", translation = "declawed", note = "" }
+WordHunterWoW_Dictionary_DE["entlobungsring"] = { word = "Entlobungsring", translation = "disengagement ring", note = "" }
+WordHunterWoW_Dictionary_DE["entlüftungsschlitze"] = { word = "Entlüftungsschlitze", translation = "ventilation slots", note = "" }
+WordHunterWoW_Dictionary_DE["entmachten"] = { word = "entmachten", translation = "disempower", note = "" }
+WordHunterWoW_Dictionary_DE["entomophobie"] = { word = "Entomophobie", translation = "entomophobia", note = "" }
+WordHunterWoW_Dictionary_DE["entrissenen"] = { word = "entrissenen", translation = "snatched", note = "" }
+WordHunterWoW_Dictionary_DE["entschlingen"] = { word = "Entschlingen", translation = "devour", note = "" }
+WordHunterWoW_Dictionary_DE["entsättigen"] = { word = "Entsättigen", translation = "desaturate", note = "" }
+WordHunterWoW_Dictionary_DE["enttäuschende"] = { word = "enttäuschende", translation = "disappointing", note = "" }
+WordHunterWoW_Dictionary_DE["entwaffnen-effekt"] = { word = "Entwaffnen-Effekt", translation = "disarm effect", note = "" }
+WordHunterWoW_Dictionary_DE["entwaffnen-effekte"] = { word = "Entwaffnen-Effekte", translation = "disarm effects", note = "" }
+WordHunterWoW_Dictionary_DE["entwaffnungseffekt"] = { word = "Entwaffnungseffekt", translation = "disarming effect", note = "" }
+WordHunterWoW_Dictionary_DE["entweichende"] = { word = "Entweichende", translation = "escaping", note = "" }
+WordHunterWoW_Dictionary_DE["entweihender"] = { word = "Entweihender", translation = "defiler", note = "" }
+WordHunterWoW_Dictionary_DE["entweihendes"] = { word = "Entweihendes", translation = "desecrating", note = "" }
+WordHunterWoW_Dictionary_DE["entwicklungskarten"] = { word = "Entwicklungskarten", translation = "development cards", note = "" }
+WordHunterWoW_Dictionary_DE["entzauberer"] = { word = "Entzauberer", translation = "disenchanter", note = "" }
+WordHunterWoW_Dictionary_DE["entzauberungsformel"] = { word = "Entzauberungsformel", translation = "disenchantment formula", note = "" }
+WordHunterWoW_Dictionary_DE["entzauberungsformeln"] = { word = "Entzauberungsformeln", translation = "disenchantment formulas", note = "" }
+WordHunterWoW_Dictionary_DE["entzauberungsfähigkeiten"] = { word = "Entzauberungsfähigkeiten", translation = "disenchantment skills", note = "" }
+WordHunterWoW_Dictionary_DE["entzauberungsrituale"] = { word = "Entzauberungsrituale", translation = "disenchantment rituals", note = "" }
+WordHunterWoW_Dictionary_DE["entziehende"] = { word = "Entziehende", translation = "detoxifying", note = "" }
+WordHunterWoW_Dictionary_DE["entzugserscheinungen"] = { word = "Entzugserscheinungen", translation = "withdrawal symptoms", note = "" }
+WordHunterWoW_Dictionary_DE["entzugsritual"] = { word = "Entzugsritual", translation = "withdrawal ritual", note = "" }
+WordHunterWoW_Dictionary_DE["entzündendes"] = { word = "Entzündendes", translation = "inflammatory", note = "" }
+WordHunterWoW_Dictionary_DE["ephemeres"] = { word = "Ephemeres", translation = "ephemeral", note = "" }
+WordHunterWoW_Dictionary_DE["epocherische"] = { word = "Epocherische", translation = "epochal", note = "" }
+WordHunterWoW_Dictionary_DE["erbrechendes"] = { word = "Erbrechendes", translation = "vomiting", note = "" }
+WordHunterWoW_Dictionary_DE["erdblitz"] = { word = "Erdblitz", translation = "earth lightning", note = "" }
+WordHunterWoW_Dictionary_DE["erdbrechergeschosse"] = { word = "Erdbrechergeschosse", translation = "earthbreaker rounds", note = "" }
+WordHunterWoW_Dictionary_DE["erdbrechers"] = { word = "Erdbrechers", translation = "earthbreaker", note = "" }
+WordHunterWoW_Dictionary_DE["erdedelsteinen"] = { word = "Erdedelsteinen", translation = "earth gemstones", note = "" }
+WordHunterWoW_Dictionary_DE["erderfüllte"] = { word = "Erderfüllte", translation = "earth-filled", note = "" }
+WordHunterWoW_Dictionary_DE["erdgebunden"] = { word = "Erdgebunden", translation = "earthbound", note = "" }
+WordHunterWoW_Dictionary_DE["erdhörnchen"] = { word = "Erdhörnchen", translation = "ground squirrel", note = "" }
+WordHunterWoW_Dictionary_DE["erdläufer-anhänger"] = { word = "Erdläufer-Anhänger", translation = "earthwalker pendant", note = "" }
+WordHunterWoW_Dictionary_DE["erdrückendes"] = { word = "erdrückendes", translation = "oppressive", note = "" }
+WordHunterWoW_Dictionary_DE["erdspaltung"] = { word = "Erdspaltung", translation = "earth splitting", note = "" }
+WordHunterWoW_Dictionary_DE["erdsteindiamanten"] = { word = "Erdsteindiamanten", translation = "earthstone Diamonds", note = "" }
+WordHunterWoW_Dictionary_DE["erdsteindiamantring"] = { word = "Erdsteindiamantring", translation = "earthstone diamond ring", note = "" }
+WordHunterWoW_Dictionary_DE["erdwebers"] = { word = "Erdwebers", translation = "earth weaver", note = "" }
+WordHunterWoW_Dictionary_DE["erdwoge"] = { word = "Erdwoge", translation = "earth Wave", note = "" }
+WordHunterWoW_Dictionary_DE["eredarrune"] = { word = "Eredarrune", translation = "eredar rune", note = "" }
+WordHunterWoW_Dictionary_DE["ereignisverfolger"] = { word = "Ereignisverfolger", translation = "event tracker", note = "" }
+WordHunterWoW_Dictionary_DE["eremitengamaschen"] = { word = "Eremitengamaschen", translation = "hermit leggings", note = "" }
+WordHunterWoW_Dictionary_DE["eremitengelenkbänder"] = { word = "Eremitengelenkbänder", translation = "hermit bracers", note = "" }
+WordHunterWoW_Dictionary_DE["eremitenhandlappen"] = { word = "Eremitenhandlappen", translation = "hermit handwraps", note = "" }
+WordHunterWoW_Dictionary_DE["eremitenkopfputz"] = { word = "Eremitenkopfputz", translation = "hermit headdress", note = "" }
+WordHunterWoW_Dictionary_DE["eremitenkordel"] = { word = "Eremitenkordel", translation = "hermit cord", note = "" }
+WordHunterWoW_Dictionary_DE["eremitenrobe"] = { word = "Eremitenrobe", translation = "hermit robe", note = "" }
+WordHunterWoW_Dictionary_DE["eremitensandalen"] = { word = "Eremitensandalen", translation = "hermit sandals", note = "" }
+WordHunterWoW_Dictionary_DE["eremitenschulterpolster"] = { word = "Eremitenschulterpolster", translation = "hermit shoulder pads", note = "" }
+WordHunterWoW_Dictionary_DE["erfahrungszuwachs"] = { word = "Erfahrungszuwachs", translation = "increase in experience", note = "" }
+WordHunterWoW_Dictionary_DE["erfolgsüberprüfung"] = { word = "Erfolgsüberprüfung", translation = "success verification", note = "" }
+WordHunterWoW_Dictionary_DE["erguss"] = { word = "Erguss", translation = "effusion", note = "" }
+WordHunterWoW_Dictionary_DE["erholungszeit"] = { word = "Erholungszeit", translation = "recovery time", note = "" }
+WordHunterWoW_Dictionary_DE["erinnerungskristall"] = { word = "Erinnerungskristall", translation = "memory Crystal", note = "" }
+WordHunterWoW_Dictionary_DE["erinnerungsrüstung"] = { word = "Erinnerungsrüstung", translation = "memory Armor", note = "" }
+WordHunterWoW_Dictionary_DE["erkennungsreichweite"] = { word = "Erkennungsreichweite", translation = "detection range", note = "" }
+WordHunterWoW_Dictionary_DE["erkunders"] = { word = "Erkunders", translation = "explorer", note = "" }
+WordHunterWoW_Dictionary_DE["erläuterung"] = { word = "Erläuterung", translation = "explanation", note = "" }
+WordHunterWoW_Dictionary_DE["erlösungen"] = { word = "Erlösungen", translation = "redemptions", note = "" }
+WordHunterWoW_Dictionary_DE["ermüdendes"] = { word = "Ermüdendes", translation = "tiresome", note = "" }
+WordHunterWoW_Dictionary_DE["erntearbeiter"] = { word = "Erntearbeiter", translation = "harvester", note = "" }
+WordHunterWoW_Dictionary_DE["erntefluch"] = { word = "Erntefluch", translation = "harvest Curse", note = "" }
+WordHunterWoW_Dictionary_DE["erntefrüchte"] = { word = "Erntefrüchte", translation = "harvest fruits", note = "" }
+WordHunterWoW_Dictionary_DE["erntefähigkeiten"] = { word = "Erntefähigkeiten", translation = "harvesting skills", note = "" }
+WordHunterWoW_Dictionary_DE["erntehaken"] = { word = "Erntehaken", translation = "harvest hook", note = "" }
+WordHunterWoW_Dictionary_DE["erntemaschinenmodell"] = { word = "Erntemaschinenmodell", translation = "harvester model", note = "" }
+WordHunterWoW_Dictionary_DE["erntestachel"] = { word = "Erntestachel", translation = "harvest spines", note = "" }
+WordHunterWoW_Dictionary_DE["eroberungszug"] = { word = "Eroberungszug", translation = "conquest", note = "" }
+WordHunterWoW_Dictionary_DE["erosionsspuren"] = { word = "Erosionsspuren", translation = "traces of erosion", note = "" }
+WordHunterWoW_Dictionary_DE["erregbaren"] = { word = "Erregbaren", translation = "excitable", note = "" }
+WordHunterWoW_Dictionary_DE["erregbarer"] = { word = "Erregbarer", translation = "more excitable", note = "" }
+WordHunterWoW_Dictionary_DE["erretteranhänger"] = { word = "Erretteranhänger", translation = "savior pendant", note = "" }
+WordHunterWoW_Dictionary_DE["erretterarmschienen"] = { word = "Erretterarmschienen", translation = "savior Bracers", note = "" }
+WordHunterWoW_Dictionary_DE["erretterbrustplatte"] = { word = "Erretterbrustplatte", translation = "savior Breastplate", note = "" }
+WordHunterWoW_Dictionary_DE["errettergurt"] = { word = "Errettergurt", translation = "savior belt", note = "" }
+WordHunterWoW_Dictionary_DE["erretterschienbeinschützer"] = { word = "Erretterschienbeinschützer", translation = "savior Greaves", note = "" }
+WordHunterWoW_Dictionary_DE["errettertaillenschutz"] = { word = "Errettertaillenschutz", translation = "savior waist protection", note = "" }
+WordHunterWoW_Dictionary_DE["ersatzarm"] = { word = "Ersatzarm", translation = "replacement arm", note = "" }
+WordHunterWoW_Dictionary_DE["ersatzarmschienen"] = { word = "Ersatzarmschienen", translation = "replacement bracers", note = "" }
+WordHunterWoW_Dictionary_DE["ersatzaxt"] = { word = "Ersatzaxt", translation = "replacement axe", note = "" }
+WordHunterWoW_Dictionary_DE["ersatzmesser"] = { word = "Ersatzmesser", translation = "replacement knife", note = "" }
+WordHunterWoW_Dictionary_DE["ersatzteilbindungen"] = { word = "Ersatzteilbindungen", translation = "spare parts bindings", note = "" }
+WordHunterWoW_Dictionary_DE["erschaffungsaura"] = { word = "Erschaffungsaura", translation = "creation aura", note = "" }
+WordHunterWoW_Dictionary_DE["erschütterungsgranate"] = { word = "Erschütterungsgranate", translation = "concussion grenade", note = "" }
+WordHunterWoW_Dictionary_DE["erschütterungsrakete"] = { word = "Erschütterungsrakete", translation = "concussion Rocket", note = "" }
+WordHunterWoW_Dictionary_DE["ersetzte"] = { word = "ersetzte", translation = "replaced", note = "" }
+WordHunterWoW_Dictionary_DE["erstattete"] = { word = "erstattete", translation = "refunded", note = "" }
+WordHunterWoW_Dictionary_DE["erste-hilfe-kastens"] = { word = "Erste-Hilfe-Kastens", translation = "first aid kit", note = "" }
+WordHunterWoW_Dictionary_DE["erste-hilfe-rezepten"] = { word = "Erste-Hilfe-Rezepten", translation = "first aid recipes", note = "" }
+WordHunterWoW_Dictionary_DE["erstellte"] = { word = "Erstellte", translation = "created", note = "" }
+WordHunterWoW_Dictionary_DE["erstmaliger"] = { word = "Erstmaliger", translation = "first timer", note = "" }
+WordHunterWoW_Dictionary_DE["erteilter"] = { word = "Erteilter", translation = "granted", note = "" }
+WordHunterWoW_Dictionary_DE["ertragreiche"] = { word = "ertragreiche", translation = "profitable", note = "" }
+WordHunterWoW_Dictionary_DE["ertränkende"] = { word = "ertränkende", translation = "drowning", note = "" }
+WordHunterWoW_Dictionary_DE["ertränkender"] = { word = "Ertränkender", translation = "drowning", note = "" }
+WordHunterWoW_Dictionary_DE["erwachet"] = { word = "erwachet", translation = "awakens", note = "" }
+WordHunterWoW_Dictionary_DE["erwecktem"] = { word = "erwecktem", translation = "awakened", note = "" }
+WordHunterWoW_Dictionary_DE["erweiterungschip"] = { word = "Erweiterungschip", translation = "expansion chip", note = "" }
+WordHunterWoW_Dictionary_DE["erwiderung"] = { word = "Erwiderung", translation = "reply", note = "" }
+WordHunterWoW_Dictionary_DE["erwähle"] = { word = "erwähle", translation = "choose", note = "" }
+WordHunterWoW_Dictionary_DE["erwählte"] = { word = "Erwählte", translation = "chosen", note = "" }
+WordHunterWoW_Dictionary_DE["erzielter"] = { word = "erzielter", translation = "achieved", note = "" }
+WordHunterWoW_Dictionary_DE["erzkollision"] = { word = "Erzkollision", translation = "ore collision", note = "" }
+WordHunterWoW_Dictionary_DE["erzmagisters"] = { word = "Erzmagisters", translation = "archmagisters", note = "" }
+WordHunterWoW_Dictionary_DE["erzrivalen"] = { word = "Erzrivalen", translation = "arch rivals", note = "" }
+WordHunterWoW_Dictionary_DE["erzürnendes"] = { word = "erzürnendes", translation = "infuriating", note = "" }
+WordHunterWoW_Dictionary_DE["erzürntes"] = { word = "Erzürntes", translation = "angry", note = "" }
+WordHunterWoW_Dictionary_DE["eskortierter"] = { word = "Eskortierter", translation = "escorted", note = "" }
+WordHunterWoW_Dictionary_DE["essenes"] = { word = "Essenes", translation = "Essene's", note = "genitive of Essene" }
+WordHunterWoW_Dictionary_DE["essenszeit"] = { word = "Essenszeit", translation = "dinner time", note = "" }
+WordHunterWoW_Dictionary_DE["essenzflasche"] = { word = "Essenzflasche", translation = "essence bottle", note = "" }
+WordHunterWoW_Dictionary_DE["essenzgefäss"] = { word = "Essenzgefäß", translation = "essence vessel", note = "" }
+WordHunterWoW_Dictionary_DE["eulenei"] = { word = "Eulenei", translation = "owl egg", note = "" }
+WordHunterWoW_Dictionary_DE["eulenfeder"] = { word = "Eulenfeder", translation = "owl feather", note = "" }
+WordHunterWoW_Dictionary_DE["eulenkörper"] = { word = "Eulenkörper", translation = "owl body", note = "" }
+WordHunterWoW_Dictionary_DE["eulenstatuette"] = { word = "Eulenstatuette", translation = "owl statuette", note = "" }
+WordHunterWoW_Dictionary_DE["evengales"] = { word = "Evengales", translation = "Evengale's", note = "genitive of Evengale" }
+WordHunterWoW_Dictionary_DE["evenshades"] = { word = "Evenshades", translation = "Evenshade's", note = "genitive of Evenshade" }
+WordHunterWoW_Dictionary_DE["evonices"] = { word = "Evonices", translation = "Evonice's", note = "genitive of Evonice" }
+WordHunterWoW_Dictionary_DE["ewigkeitsantrieb"] = { word = "Ewigkeitsantrieb", translation = "eternity drive", note = "" }
+WordHunterWoW_Dictionary_DE["ewigkeitsschulterstücke"] = { word = "Ewigkeitsschulterstücke", translation = "eternity pauldrons", note = "" }
+WordHunterWoW_Dictionary_DE["ewigkeitsstoff"] = { word = "Ewigkeitsstoff", translation = "eternity cloth", note = "" }
+WordHunterWoW_Dictionary_DE["ewigwährende"] = { word = "Ewigwährende", translation = "everlasting", note = "" }
+WordHunterWoW_Dictionary_DE["ewigwährender"] = { word = "Ewigwährender", translation = "everlasting", note = "" }
+WordHunterWoW_Dictionary_DE["ex-kommandanten"] = { word = "Ex-Kommandanten", translation = "ex-commanders", note = "" }
+WordHunterWoW_Dictionary_DE["expansionspläne"] = { word = "Expansionspläne", translation = "expansion plans", note = "" }
+WordHunterWoW_Dictionary_DE["expeditionsbeinplatten"] = { word = "Expeditionsbeinplatten", translation = "expedition Legplates", note = "" }
+WordHunterWoW_Dictionary_DE["experimentierens"] = { word = "Experimentierens", translation = "experimentation", note = "" }
+WordHunterWoW_Dictionary_DE["expertenbergbau"] = { word = "Expertenbergbau", translation = "expert mining", note = "" }
+WordHunterWoW_Dictionary_DE["expertenherausforderung"] = { word = "Expertenherausforderung", translation = "expert Challenge", note = "" }
+WordHunterWoW_Dictionary_DE["expertenkräuterkunde"] = { word = "Expertenkräuterkunde", translation = "expert herbalism", note = "" }
+WordHunterWoW_Dictionary_DE["expertenlagerfeuer"] = { word = "Expertenlagerfeuer", translation = "expert campfire", note = "" }
+WordHunterWoW_Dictionary_DE["expertenlagerfeuerset"] = { word = "Expertenlagerfeuerset", translation = "expert campfire set", note = "" }
+WordHunterWoW_Dictionary_DE["expertenschneiderei"] = { word = "Expertenschneiderei", translation = "expert tailoring", note = "" }
+WordHunterWoW_Dictionary_DE["expressversand"] = { word = "Expressversand", translation = "express shipping", note = "" }
+WordHunterWoW_Dictionary_DE["extra-angriff"] = { word = "Extra-Angriff", translation = "extra attack", note = "" }
+WordHunterWoW_Dictionary_DE["extradimensionale"] = { word = "extradimensionale", translation = "extradimensional", note = "" }
+WordHunterWoW_Dictionary_DE["extremes"] = { word = "Extremes", translation = "EXTREME's", note = "genitive of EXTREME" }
+WordHunterWoW_Dictionary_DE["ezras"] = { word = "Ezras", translation = "ezra", note = "" }
+WordHunterWoW_Dictionary_DE["facettierter"] = { word = "Facettierter", translation = "more faceted", note = "" }
+WordHunterWoW_Dictionary_DE["facettiertes"] = { word = "Facettiertes", translation = "faceted", note = "" }
+WordHunterWoW_Dictionary_DE["fachmännischer"] = { word = "Fachmännischer", translation = "more professional", note = "" }
+WordHunterWoW_Dictionary_DE["faerleias"] = { word = "Faerleias", translation = "Faerleia's", note = "genitive of Faerleia" }
+WordHunterWoW_Dictionary_DE["fahrzeugaura"] = { word = "Fahrzeugaura", translation = "vehicle aura", note = "" }
+WordHunterWoW_Dictionary_DE["faladiels"] = { word = "Faladiels", translation = "Faladiel's", note = "genitive of Faladiel" }
+WordHunterWoW_Dictionary_DE["fallend"] = { word = "fallend", translation = "falling", note = "" }
+WordHunterWoW_Dictionary_DE["fallenfähigkeiten"] = { word = "Fallenfähigkeiten", translation = "trap skills", note = "" }
+WordHunterWoW_Dictionary_DE["fallengelassener"] = { word = "Fallengelassener", translation = "dropped one", note = "" }
+WordHunterWoW_Dictionary_DE["fallenklaues"] = { word = "Fallenklaues", translation = "trapclaws", note = "" }
+WordHunterWoW_Dictionary_DE["fallias"] = { word = "Fallias", translation = "Fallia's", note = "genitive of Fallia" }
+WordHunterWoW_Dictionary_DE["fallrookrebenwein"] = { word = "Fallrookrebenwein", translation = "fall rook wine", note = "" }
+WordHunterWoW_Dictionary_DE["fallschirmabwurf"] = { word = "Fallschirmabwurf", translation = "parachute drop", note = "" }
+WordHunterWoW_Dictionary_DE["fallschirmpriester"] = { word = "Fallschirmpriester", translation = "parachute Priest", note = "" }
+WordHunterWoW_Dictionary_DE["fallschirmpriesters"] = { word = "Fallschirmpriesters", translation = "parachute priest", note = "" }
+WordHunterWoW_Dictionary_DE["falornes"] = { word = "Falornes", translation = "Falorne's", note = "genitive of Falorne" }
+WordHunterWoW_Dictionary_DE["familienarchivs"] = { word = "Familienarchivs", translation = "family archives", note = "" }
+WordHunterWoW_Dictionary_DE["familienkämpfer"] = { word = "Familienkämpfer", translation = "family fighters", note = "" }
+WordHunterWoW_Dictionary_DE["fangors"] = { word = "Fangors", translation = "Fangor's", note = "genitive of Fangor" }
+WordHunterWoW_Dictionary_DE["farbkräftig"] = { word = "farbkräftig", translation = "colorful", note = "" }
+WordHunterWoW_Dictionary_DE["fardels"] = { word = "Fardels", translation = "Fardel's", note = "genitive of Fardel" }
+WordHunterWoW_Dictionary_DE["farholde-späherbericht"] = { word = "Farholde-Späherbericht", translation = "farholde scout report", note = "" }
+WordHunterWoW_Dictionary_DE["farholdehörner"] = { word = "Farholdehörner", translation = "farhold horns", note = "" }
+WordHunterWoW_Dictionary_DE["farrakivollstreckung"] = { word = "Farrakivollstreckung", translation = "farraki enforcement", note = "" }
+WordHunterWoW_Dictionary_DE["farsens"] = { word = "Farsens", translation = "Farsen's", note = "genitive of Farsen" }
+WordHunterWoW_Dictionary_DE["faulfellhandschuhe"] = { word = "Faulfellhandschuhe", translation = "lazyskin gloves", note = "" }
+WordHunterWoW_Dictionary_DE["faulfleischpilz"] = { word = "Faulfleischpilz", translation = "rotten meat mushroom", note = "" }
+WordHunterWoW_Dictionary_DE["faustdick"] = { word = "Faustdick", translation = "thick as a fist", note = "" }
+WordHunterWoW_Dictionary_DE["federbesetzte"] = { word = "Federbesetzte", translation = "feathered ones", note = "" }
+WordHunterWoW_Dictionary_DE["federgewand"] = { word = "Federgewand", translation = "feather robe", note = "" }
+WordHunterWoW_Dictionary_DE["federsturm"] = { word = "Federsturm", translation = "feather Storm", note = "" }
+WordHunterWoW_Dictionary_DE["federwirbel"] = { word = "Federwirbel", translation = "feather swirl", note = "" }
+WordHunterWoW_Dictionary_DE["feenflügel"] = { word = "Feenflügel", translation = "fairy wings", note = "" }
+WordHunterWoW_Dictionary_DE["feengeschichten"] = { word = "Feengeschichten", translation = "fairy tales", note = "" }
+WordHunterWoW_Dictionary_DE["feenkönigin"] = { word = "Feenkönigin", translation = "fairy Queen", note = "" }
+WordHunterWoW_Dictionary_DE["feenrat"] = { word = "Feenrat", translation = "fairy Council", note = "" }
+WordHunterWoW_Dictionary_DE["fegende"] = { word = "Fegende", translation = "sweeping", note = "" }
+WordHunterWoW_Dictionary_DE["ferras"] = { word = "Ferras", translation = "Ferra's", note = "genitive of Ferra" }
+WordHunterWoW_Dictionary_DE["fertigkeitserhöhung"] = { word = "Fertigkeitserhöhung", translation = "skill increase", note = "" }
+WordHunterWoW_Dictionary_DE["fertigkeitswert"] = { word = "Fertigkeitswert", translation = "skill value", note = "" }
+WordHunterWoW_Dictionary_DE["fertigungen"] = { word = "Fertigungen", translation = "manufacturing", note = "" }
+WordHunterWoW_Dictionary_DE["fertigungsreagenzplatz"] = { word = "Fertigungsreagenzplatz", translation = "crafting reagent slot", note = "fertigung (crafting) + reagenz (reagent) + platz (slot)" }
+WordHunterWoW_Dictionary_DE["fesche"] = { word = "fesche", translation = "dashing", note = "" }
+WordHunterWoW_Dictionary_DE["fesselnder"] = { word = "fesselnder", translation = "more captivating", note = "" }
+WordHunterWoW_Dictionary_DE["fesselspeer"] = { word = "Fesselspeer", translation = "shackle spear", note = "" }
+WordHunterWoW_Dictionary_DE["festttage"] = { word = "Festttage", translation = "festival days", note = "" }
+WordHunterWoW_Dictionary_DE["festungsanlagen"] = { word = "Festungsanlagen", translation = "fortifications", note = "" }
+WordHunterWoW_Dictionary_DE["fetzige"] = { word = "Fetzige", translation = "groovy", note = "" }
+WordHunterWoW_Dictionary_DE["feuchtem"] = { word = "feuchtem", translation = "damp", note = "" }
+WordHunterWoW_Dictionary_DE["feueransturm"] = { word = "Feueransturm", translation = "fire rush", note = "" }
+WordHunterWoW_Dictionary_DE["feueratems"] = { word = "Feueratems", translation = "fire breath", note = "" }
+WordHunterWoW_Dictionary_DE["feueraugenschädel"] = { word = "Feueraugenschädel", translation = "fireeye skull", note = "" }
+WordHunterWoW_Dictionary_DE["feuerbeschuss"] = { word = "Feuerbeschuss", translation = "fire bombardment", note = "" }
+WordHunterWoW_Dictionary_DE["feueredelsteinen"] = { word = "Feueredelsteinen", translation = "fire gemstones", note = "" }
+WordHunterWoW_Dictionary_DE["feueressenz"] = { word = "Feueressenz", translation = "fire Essence", note = "" }
+WordHunterWoW_Dictionary_DE["feuerfackelhandwickel"] = { word = "Feuerfackelhandwickel", translation = "fire torch hand wraps", note = "" }
+WordHunterWoW_Dictionary_DE["feuerflackern"] = { word = "Feuerflackern", translation = "fire flickering", note = "" }
+WordHunterWoW_Dictionary_DE["feuergefährten"] = { word = "Feuergefährten", translation = "firemates", note = "" }
+WordHunterWoW_Dictionary_DE["feuerlauf-auslöser"] = { word = "Feuerlauf-Auslöser", translation = "firewalking trigger", note = "" }
+WordHunterWoW_Dictionary_DE["feuerprimalist"] = { word = "Feuerprimalist", translation = "fire Primalist", note = "" }
+WordHunterWoW_Dictionary_DE["feuerrufers"] = { word = "Feuerrufers", translation = "firecaller", note = "" }
+WordHunterWoW_Dictionary_DE["feuerrülps"] = { word = "Feuerrülps", translation = "fire burp", note = "" }
+WordHunterWoW_Dictionary_DE["feuersbrunstbatterie"] = { word = "Feuersbrunstbatterie", translation = "conflagration battery", note = "" }
+WordHunterWoW_Dictionary_DE["feuerschadenszaubern"] = { word = "Feuerschadenszaubern", translation = "fire damage spells", note = "" }
+WordHunterWoW_Dictionary_DE["feuerschadenszaubers"] = { word = "Feuerschadenszaubers", translation = "fire damage spell", note = "" }
+WordHunterWoW_Dictionary_DE["feuerschutzes"] = { word = "Feuerschutzes", translation = "fire protection", note = "" }
+WordHunterWoW_Dictionary_DE["feuersog"] = { word = "Feuersog", translation = "fire suction", note = "" }
+WordHunterWoW_Dictionary_DE["fehlflamme"] = { word = "Fehlflamme", translation = "backfire", note = "" }
+WordHunterWoW_Dictionary_DE["feiertagspaket"] = { word = "Feiertagspaket", translation = "holiday package", note = "" }
+WordHunterWoW_Dictionary_DE["feindschnitters"] = { word = "Feindschnitters", translation = "enemy reaper", note = "" }
+WordHunterWoW_Dictionary_DE["feinmaschige"] = { word = "feinmaschige", translation = "fine mesh", note = "" }
+WordHunterWoW_Dictionary_DE["felculars"] = { word = "Felculars", translation = "Felcular's", note = "genitive of Felcular" }
+WordHunterWoW_Dictionary_DE["feldforschers"] = { word = "Feldforschers", translation = "field researcher", note = "" }
+WordHunterWoW_Dictionary_DE["feldgleichungen"] = { word = "Feldgleichungen", translation = "field equations", note = "" }
+WordHunterWoW_Dictionary_DE["feldmedizin"] = { word = "Feldmedizin", translation = "field medicine", note = "" }
+WordHunterWoW_Dictionary_DE["feldmesserhandschuhe"] = { word = "Feldmesserhandschuhe", translation = "field knife gloves", note = "" }
+WordHunterWoW_Dictionary_DE["feldstiefel"] = { word = "Feldstiefel", translation = "field boots", note = "" }
+WordHunterWoW_Dictionary_DE["felflicks"] = { word = "Felflicks", translation = "Felflick's", note = "genitive of Felflick" }
+WordHunterWoW_Dictionary_DE["fellbesetzter"] = { word = "Fellbesetzter", translation = "furry one", note = "" }
+WordHunterWoW_Dictionary_DE["fellicents"] = { word = "Fellicents", translation = "Fellicent's", note = "genitive of Fellicent" }
+WordHunterWoW_Dictionary_DE["felsboden"] = { word = "Felsboden", translation = "rocky bottom", note = "" }
+WordHunterWoW_Dictionary_DE["felsenherzband"] = { word = "Felsenherzband", translation = "rock heart ribbon", note = "" }
+WordHunterWoW_Dictionary_DE["felsgarten"] = { word = "Felsgarten", translation = "rock garden", note = "" }
+WordHunterWoW_Dictionary_DE["felshauerhof"] = { word = "Felshauerhof", translation = "Rockhewn Farm", note = "fels (rock) + hauer (hewer) + hof (farm)" }
+WordHunterWoW_Dictionary_DE["felsschildwachenschnitzler"] = { word = "Felsschildwachenschnitzler", translation = "rock Sentinel Carver", note = "" }
+WordHunterWoW_Dictionary_DE["felswurf"] = { word = "Felswurf", translation = "rock Throw", note = "" }
+WordHunterWoW_Dictionary_DE["felswächter"] = { word = "Felswächter", translation = "rock Guardian", note = "" }
+WordHunterWoW_Dictionary_DE["fen-aufsehers"] = { word = "Fen-Aufsehers", translation = "fen Overseer", note = "" }
+WordHunterWoW_Dictionary_DE["fenngeists"] = { word = "Fenngeists", translation = "Fenngeist's", note = "genitive of Fenngeist" }
+WordHunterWoW_Dictionary_DE["fermentierter"] = { word = "Fermentierter", translation = "fermented", note = "" }
+WordHunterWoW_Dictionary_DE["fernblicks"] = { word = "Fernblicks", translation = "distant view", note = "" }
+WordHunterWoW_Dictionary_DE["fernkampfangriffstempo"] = { word = "Fernkampfangriffstempo", translation = "ranged attack speed", note = "" }
+WordHunterWoW_Dictionary_DE["fernkampfschaden"] = { word = "Fernkampfschaden", translation = "ranged damage", note = "" }
+WordHunterWoW_Dictionary_DE["fernkampfwaffen"] = { word = "Fernkampfwaffen", translation = "ranged weapons", note = "" }
+WordHunterWoW_Dictionary_DE["fernkommunikationsgerät"] = { word = "Fernkommunikationsgerät", translation = "long distance communication device", note = "" }
+WordHunterWoW_Dictionary_DE["fernwaffe"] = { word = "Fernwaffe", translation = "ranged weapon", note = "" }
+WordHunterWoW_Dictionary_DE["fernzünderset"] = { word = "Fernzünderset", translation = "remote detonator set", note = "" }
+WordHunterWoW_Dictionary_DE["feuerspeienden"] = { word = "feuerspeienden", translation = "fire breathing", note = "" }
+WordHunterWoW_Dictionary_DE["feuerspucken"] = { word = "Feuerspucken", translation = "fire breathing", note = "" }
+WordHunterWoW_Dictionary_DE["feuersteintrollaxt"] = { word = "Feuersteintrollaxt", translation = "flint troll axe", note = "" }
+WordHunterWoW_Dictionary_DE["feuersturmtotem"] = { word = "Feuersturmtotem", translation = "firestorm Totem", note = "" }
+WordHunterWoW_Dictionary_DE["feuerteich"] = { word = "Feuerteich", translation = "fire pond", note = "" }
+WordHunterWoW_Dictionary_DE["feuerwalze"] = { word = "Feuerwalze", translation = "fire roller", note = "" }
+WordHunterWoW_Dictionary_DE["feuerwehrmanns"] = { word = "Feuerwehrmanns", translation = "fireman", note = "" }
+WordHunterWoW_Dictionary_DE["feugentesla"] = { word = "Feugentesla", translation = "Feugentesla", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["fillions"] = { word = "Fillions", translation = "Fillion's", note = "genitive of Fillion" }
+WordHunterWoW_Dictionary_DE["finanzmittel"] = { word = "Finanzmittel", translation = "financial resources", note = "" }
+WordHunterWoW_Dictionary_DE["fingerbrecherhandstempel"] = { word = "Fingerbrecherhandstempel", translation = "finger breaker hand stamp", note = "" }
+WordHunterWoW_Dictionary_DE["fingerlaser"] = { word = "Fingerlaser", translation = "finger laser", note = "" }
+WordHunterWoW_Dictionary_DE["finkelbats"] = { word = "Finkelbats", translation = "Finkelbat's", note = "genitive of Finkelbat" }
+WordHunterWoW_Dictionary_DE["finnenelritzenköder"] = { word = "Finnenelritzenköder", translation = "fin minnow bait", note = "" }
+WordHunterWoW_Dictionary_DE["finsteramethysten"] = { word = "Finsteramethysten", translation = "Dark amethysts", note = "" }
+WordHunterWoW_Dictionary_DE["finsterbrutgurt"] = { word = "Finsterbrutgurt", translation = "darkspawn Girdle", note = "" }
+WordHunterWoW_Dictionary_DE["finsterflamme"] = { word = "Finsterflamme", translation = "darkflame", note = "" }
+WordHunterWoW_Dictionary_DE["finsterlauerer"] = { word = "Finsterlauerer", translation = "Dark Lurker", note = "" }
+WordHunterWoW_Dictionary_DE["finsterlauerers"] = { word = "Finsterlauerers", translation = "Finsterlauerer's", note = "genitive of Finsterlauerer" }
+WordHunterWoW_Dictionary_DE["finsternislandung"] = { word = "Finsternislandung", translation = "eclipse landing", note = "" }
+WordHunterWoW_Dictionary_DE["fire-scar-schrein"] = { word = "Fire-Scar-Schrein", translation = "fire Scar Shrine", note = "" }
+WordHunterWoW_Dictionary_DE["fischbombe"] = { word = "Fischbombe", translation = "fish bomb", note = "" }
+WordHunterWoW_Dictionary_DE["fischbrul"] = { word = "Fischbrul", translation = "fish brule", note = "" }
+WordHunterWoW_Dictionary_DE["fischeimer"] = { word = "Fischeimer", translation = "fish bucket", note = "" }
+WordHunterWoW_Dictionary_DE["fischermantel"] = { word = "Fischermantel", translation = "fisherman's coat", note = "" }
+WordHunterWoW_Dictionary_DE["fischfallen"] = { word = "Fischfallen", translation = "fish traps", note = "" }
+WordHunterWoW_Dictionary_DE["fischfilet"] = { word = "Fischfilet", translation = "fish fillet", note = "" }
+WordHunterWoW_Dictionary_DE["fischglases"] = { word = "Fischglases", translation = "fishbowl", note = "" }
+WordHunterWoW_Dictionary_DE["fischkugel"] = { word = "Fischkugel", translation = "fish ball", note = "" }
+WordHunterWoW_Dictionary_DE["fischschuppenhalsberge"] = { word = "Fischschuppenhalsberge", translation = "fishscale hauberk", note = "" }
+WordHunterWoW_Dictionary_DE["fischsuche"] = { word = "Fischsuche", translation = "fish search", note = "" }
+WordHunterWoW_Dictionary_DE["fixtands"] = { word = "Fixtands", translation = "Fixtand's", note = "genitive of Fixtand" }
+WordHunterWoW_Dictionary_DE["fizsprockets"] = { word = "Fizsprockets", translation = "Fizsprocket's", note = "genitive of Fizsprocket" }
+WordHunterWoW_Dictionary_DE["fizzgrimbles"] = { word = "Fizzgrimbles", translation = "Fizzgrimble's", note = "genitive of Fizzgrimble" }
+WordHunterWoW_Dictionary_DE["fizzules"] = { word = "Fizzules", translation = "Fizzule's", note = "genitive of Fizzule" }
+WordHunterWoW_Dictionary_DE["flachringarmschienen"] = { word = "Flachringarmschienen", translation = "flat ring bracers", note = "" }
+WordHunterWoW_Dictionary_DE["flachringgamaschen"] = { word = "Flachringgamaschen", translation = "flat ring leggings", note = "" }
+WordHunterWoW_Dictionary_DE["flachringgurt"] = { word = "Flachringgurt", translation = "flat ring belt", note = "" }
+WordHunterWoW_Dictionary_DE["flachringgürtelbund"] = { word = "Flachringgürtelbund", translation = "flat ring belt waistband", note = "" }
+WordHunterWoW_Dictionary_DE["flachringhalsberge"] = { word = "Flachringhalsberge", translation = "flat ring hauberk", note = "" }
+WordHunterWoW_Dictionary_DE["flachringhandgelenksschutz"] = { word = "Flachringhandgelenksschutz", translation = "flat ring wrist protection", note = "" }
+WordHunterWoW_Dictionary_DE["flachringhandschutz"] = { word = "Flachringhandschutz", translation = "flat ring hand guard", note = "" }
+WordHunterWoW_Dictionary_DE["flachringhelm"] = { word = "Flachringhelm", translation = "flat ring helmet", note = "" }
+WordHunterWoW_Dictionary_DE["flachringkopfschutz"] = { word = "Flachringkopfschutz", translation = "flat ring head protection", note = "" }
+WordHunterWoW_Dictionary_DE["flachringrüstung"] = { word = "Flachringrüstung", translation = "flat ring armor", note = "" }
+WordHunterWoW_Dictionary_DE["flachringschienbeinschützer"] = { word = "Flachringschienbeinschützer", translation = "flat ring shin guards", note = "" }
+WordHunterWoW_Dictionary_DE["flachringschiftung"] = { word = "Flachringschiftung", translation = "flat ring spaulders", note = "" }
+WordHunterWoW_Dictionary_DE["flachringschultern"] = { word = "Flachringschultern", translation = "flat ring shoulders", note = "" }
+WordHunterWoW_Dictionary_DE["flachringstiefel"] = { word = "Flachringstiefel", translation = "flat ring boots", note = "" }
+WordHunterWoW_Dictionary_DE["flachringstulpen"] = { word = "Flachringstulpen", translation = "flat ring gauntlets", note = "" }
+WordHunterWoW_Dictionary_DE["flachsmantel"] = { word = "Flachsmantel", translation = "flax coat", note = "" }
+WordHunterWoW_Dictionary_DE["flaggeneroberungsschlachtfeld"] = { word = "Flaggeneroberungsschlachtfeld", translation = "capture the flag battlefield", note = "" }
+WordHunterWoW_Dictionary_DE["flammenansturm"] = { word = "Flammenansturm", translation = "flame rush", note = "" }
+WordHunterWoW_Dictionary_DE["flammenbefehl"] = { word = "Flammenbefehl", translation = "flame Command", note = "" }
+WordHunterWoW_Dictionary_DE["flammenbrechertalisman"] = { word = "Flammenbrechertalisman", translation = "flamebreaker Talisman", note = "" }
+WordHunterWoW_Dictionary_DE["flammendekoration"] = { word = "Flammendekoration", translation = "flame decoration", note = "" }
+WordHunterWoW_Dictionary_DE["flammendüse"] = { word = "Flammendüse", translation = "flame nozzle", note = "" }
+WordHunterWoW_Dictionary_DE["flammenfaust"] = { word = "Flammenfaust", translation = "flame Fist", note = "" }
+WordHunterWoW_Dictionary_DE["flammenfedern"] = { word = "Flammenfedern", translation = "flame feathers", note = "" }
+WordHunterWoW_Dictionary_DE["flammenfuror"] = { word = "Flammenfuror", translation = "flame Fury", note = "" }
+WordHunterWoW_Dictionary_DE["flammengamaschen"] = { word = "Flammengamaschen", translation = "flame Leggings", note = "" }
+WordHunterWoW_Dictionary_DE["flammengebrüll"] = { word = "Flammengebrüll", translation = "roar of flames", note = "" }
+WordHunterWoW_Dictionary_DE["flammengeladen"] = { word = "Flammengeladen", translation = "flame-charged", note = "" }
+WordHunterWoW_Dictionary_DE["flammenhammer"] = { word = "Flammenhammer", translation = "flame Hammer", note = "" }
+WordHunterWoW_Dictionary_DE["flammenhemmende"] = { word = "flammenhemmende", translation = "flame retardant", note = "" }
+WordHunterWoW_Dictionary_DE["flammenhuf"] = { word = "Flammenhuf", translation = "flamehoof", note = "" }
+WordHunterWoW_Dictionary_DE["flammeninfusion"] = { word = "Flammeninfusion", translation = "flame Infusion", note = "" }
+WordHunterWoW_Dictionary_DE["flammenreif"] = { word = "Flammenreif", translation = "flame rime", note = "" }
+WordHunterWoW_Dictionary_DE["flammenring"] = { word = "Flammenring", translation = "flame ring", note = "" }
+WordHunterWoW_Dictionary_DE["flammenrobe"] = { word = "Flammenrobe", translation = "flame Robe", note = "" }
+WordHunterWoW_Dictionary_DE["flammenschlitzersichel"] = { word = "Flammenschlitzersichel", translation = "flame Slasher Sickle", note = "" }
+WordHunterWoW_Dictionary_DE["flammenschutzrune"] = { word = "Flammenschutzrune", translation = "flame protection rune", note = "" }
+WordHunterWoW_Dictionary_DE["flammenschärpe"] = { word = "Flammenschärpe", translation = "flame Sash", note = "" }
+WordHunterWoW_Dictionary_DE["flammenstiefel"] = { word = "Flammenstiefel", translation = "flame Boots", note = "" }
+WordHunterWoW_Dictionary_DE["flammensäckchen"] = { word = "Flammensäckchen", translation = "flame bags", note = "" }
+WordHunterWoW_Dictionary_DE["flammentanz"] = { word = "Flammentanz", translation = "flame dance", note = "" }
+WordHunterWoW_Dictionary_DE["flammenturm"] = { word = "Flammenturm", translation = "flame Tower", note = "" }
+WordHunterWoW_Dictionary_DE["flammenvernarbtes"] = { word = "Flammenvernarbtes", translation = "flame-scarred", note = "" }
+WordHunterWoW_Dictionary_DE["flammenversengtes"] = { word = "Flammenversengtes", translation = "flame-seared", note = "" }
+WordHunterWoW_Dictionary_DE["flammenwandler"] = { word = "Flammenwandler", translation = "flamewalker", note = "" }
+WordHunterWoW_Dictionary_DE["flammenwurf"] = { word = "Flammenwurf", translation = "flamethrower", note = "" }
+WordHunterWoW_Dictionary_DE["flaschenschiff"] = { word = "Flaschenschiff", translation = "ship in a bottle", note = "" }
+WordHunterWoW_Dictionary_DE["flatterfliege"] = { word = "Flatterfliege", translation = "flutter fly", note = "" }
+WordHunterWoW_Dictionary_DE["flatterfliegen"] = { word = "Flatterfliegen", translation = "flutter flies", note = "" }
+WordHunterWoW_Dictionary_DE["flatterfliegenklatsche"] = { word = "Flatterfliegenklatsche", translation = "flutter fly swatter", note = "" }
+WordHunterWoW_Dictionary_DE["flatterfliegenstaub"] = { word = "Flatterfliegenstaub", translation = "flutter fly dust", note = "" }
+WordHunterWoW_Dictionary_DE["flechte"] = { word = "Flechte", translation = "lichen", note = "" }
+WordHunterWoW_Dictionary_DE["fleckliger"] = { word = "Fleckliger", translation = "spotty", note = "" }
+WordHunterWoW_Dictionary_DE["fledermausflügelbindungen"] = { word = "Fledermausflügelbindungen", translation = "bat wing ties", note = "" }
+WordHunterWoW_Dictionary_DE["fledermausragout"] = { word = "Fledermausragout", translation = "bat ragout", note = "" }
+WordHunterWoW_Dictionary_DE["flegelsturm"] = { word = "Flegelsturm", translation = "flailstorm", note = "" }
+WordHunterWoW_Dictionary_DE["fleischbohrers"] = { word = "Fleischbohrers", translation = "meat driller", note = "" }
+WordHunterWoW_Dictionary_DE["fleischbänder"] = { word = "Fleischbänder", translation = "meat ribbons", note = "" }
+WordHunterWoW_Dictionary_DE["fleischexplosion"] = { word = "Fleischexplosion", translation = "flesh explosion", note = "" }
+WordHunterWoW_Dictionary_DE["fleischfressers"] = { word = "Fleischfressers", translation = "carnivore", note = "" }
+WordHunterWoW_Dictionary_DE["fleischgürtel"] = { word = "Fleischgürtel", translation = "meat belt", note = "" }
+WordHunterWoW_Dictionary_DE["fleischhakenschlitzer"] = { word = "Fleischhakenschlitzer", translation = "meat hook slasher", note = "" }
+WordHunterWoW_Dictionary_DE["fleischlicher"] = { word = "fleischlicher", translation = "more carnal", note = "" }
+WordHunterWoW_Dictionary_DE["fleischmade"] = { word = "Fleischmade", translation = "meat maggot", note = "" }
+WordHunterWoW_Dictionary_DE["fleischnekrose"] = { word = "Fleischnekrose", translation = "flesh necrosis", note = "" }
+WordHunterWoW_Dictionary_DE["fleischopfer"] = { word = "Fleischopfer", translation = "meat offering", note = "" }
+WordHunterWoW_Dictionary_DE["fleischschild"] = { word = "Fleischschild", translation = "meat shield", note = "" }
+WordHunterWoW_Dictionary_DE["fletschender"] = { word = "Fletschender", translation = "snarling; baring teeth", note = "from Zähne fletschen (bare teeth)" }
+WordHunterWoW_Dictionary_DE["flickenflügelhose"] = { word = "Flickenflügelhose", translation = "patch wing pants", note = "" }
+WordHunterWoW_Dictionary_DE["flickenhose"] = { word = "Flickenhose", translation = "patched pants", note = "" }
+WordHunterWoW_Dictionary_DE["flickmeister"] = { word = "Flickmeister", translation = "patchmaster", note = "" }
+WordHunterWoW_Dictionary_DE["flickwerk-stoffschulterpolster"] = { word = "Flickwerk-Stoffschulterpolster", translation = "patchwork cloth shoulder pads", note = "" }
+WordHunterWoW_Dictionary_DE["flickwerkgamaschen"] = { word = "Flickwerkgamaschen", translation = "patchwork leggings", note = "" }
+WordHunterWoW_Dictionary_DE["fliederfarbener"] = { word = "Fliederfarbener", translation = "lilac", note = "" }
+WordHunterWoW_Dictionary_DE["fliessbänder"] = { word = "Fließbänder", translation = "assembly lines", note = "" }
+WordHunterWoW_Dictionary_DE["flimmernden"] = { word = "flimmernden", translation = "flickering", note = "" }
+WordHunterWoW_Dictionary_DE["flinkem"] = { word = "flinkem", translation = "nimble", note = "" }
+WordHunterWoW_Dictionary_DE["flinkfederpfeil"] = { word = "Flinkfederpfeil", translation = "nimble feather arrow", note = "" }
+WordHunterWoW_Dictionary_DE["flinkfederpfeile"] = { word = "Flinkfederpfeile", translation = "nimble feather arrows", note = "" }
+WordHunterWoW_Dictionary_DE["flinkschlagschuss"] = { word = "Flinkschlagschuss", translation = "quick shot", note = "" }
+WordHunterWoW_Dictionary_DE["flinkschlagsteak"] = { word = "Flinkschlagsteak", translation = "quick Strike Steak", note = "" }
+WordHunterWoW_Dictionary_DE["flinkschuss"] = { word = "Flinkschuss", translation = "quick shot", note = "" }
+WordHunterWoW_Dictionary_DE["flintfires"] = { word = "Flintfires", translation = "Flintfire's", note = "genitive of Flintfire" }
+WordHunterWoW_Dictionary_DE["flossenschuppensohlen"] = { word = "Flossenschuppensohlen", translation = "fin scale soles", note = "" }
+WordHunterWoW_Dictionary_DE["flug-stufe"] = { word = "Flug-Stufe", translation = "flight level; flying rank", note = "" }
+WordHunterWoW_Dictionary_DE["flugkämpfer"] = { word = "Flugkämpfer", translation = "aviation fighter", note = "" }
+WordHunterWoW_Dictionary_DE["fluglogbuch"] = { word = "Fluglogbuch", translation = "flight logbook", note = "" }
+WordHunterWoW_Dictionary_DE["flugroutenreittier"] = { word = "Flugroutenreittier", translation = "flight route mount", note = "" }
+WordHunterWoW_Dictionary_DE["flugwetter"] = { word = "Flugwetter", translation = "aviation weather", note = "" }
+WordHunterWoW_Dictionary_DE["fluss-totems"] = { word = "Fluss-Totems", translation = "river Totems", note = "" }
+WordHunterWoW_Dictionary_DE["flusskahn"] = { word = "Flusskahn", translation = "river barge", note = "" }
+WordHunterWoW_Dictionary_DE["flusskraut"] = { word = "Flusskraut", translation = "riverweed", note = "" }
+WordHunterWoW_Dictionary_DE["flusskrebspanzer"] = { word = "Flusskrebspanzer", translation = "crayfish shell", note = "" }
+WordHunterWoW_Dictionary_DE["flusslanden"] = { word = "Flusslanden", translation = "riverlands", note = "" }
+WordHunterWoW_Dictionary_DE["flutdurchtränkte"] = { word = "Flutdurchtränkte", translation = "flood-soaked", note = "" }
+WordHunterWoW_Dictionary_DE["fluxkollaps"] = { word = "Fluxkollaps", translation = "flux collapse", note = "" }
+WordHunterWoW_Dictionary_DE["fläschchenrezepten"] = { word = "Fläschchenrezepten", translation = "bottle recipes", note = "" }
+WordHunterWoW_Dictionary_DE["flüsterndem"] = { word = "flüsterndem", translation = "whispering", note = "" }
+WordHunterWoW_Dictionary_DE["flütist"] = { word = "Flütist", translation = "flutist", note = "" }
+WordHunterWoW_Dictionary_DE["fokuskugel"] = { word = "Fokuskugel", translation = "focus sphere", note = "" }
+WordHunterWoW_Dictionary_DE["fokussierung"] = { word = "Fokussierung", translation = "focusing", note = "" }
+WordHunterWoW_Dictionary_DE["foltermethoden"] = { word = "Foltermethoden", translation = "torture methods", note = "" }
+WordHunterWoW_Dictionary_DE["forderndes"] = { word = "forderndes", translation = "demanding", note = "" }
+WordHunterWoW_Dictionary_DE["forgewrights"] = { word = "Forgewrights", translation = "Forgewright's", note = "genitive of Forgewright" }
+WordHunterWoW_Dictionary_DE["formidables"] = { word = "Formidables", translation = "Formidable's", note = "genitive of Formidable" }
+WordHunterWoW_Dictionary_DE["formular"] = { word = "Formular", translation = "form", note = "" }
+WordHunterWoW_Dictionary_DE["forschungsgemeinde"] = { word = "Forschungsgemeinde", translation = "research community", note = "" }
+WordHunterWoW_Dictionary_DE["forstwolfes"] = { word = "Forstwolfes", translation = "forest wolf", note = "" }
+WordHunterWoW_Dictionary_DE["fortschrittlichen"] = { word = "fortschrittlichen", translation = "progressive", note = "" }
+WordHunterWoW_Dictionary_DE["fortschrittlicher"] = { word = "Fortschrittlicher", translation = "more progressive", note = "" }
+WordHunterWoW_Dictionary_DE["fossilisiertes"] = { word = "Fossilisiertes", translation = "fossilized", note = "" }
+WordHunterWoW_Dictionary_DE["foulbornes"] = { word = "Foulbornes", translation = "Foulborne's", note = "genitive of Foulborne" }
+WordHunterWoW_Dictionary_DE["fragmentarische"] = { word = "Fragmentarische", translation = "fragmentary", note = "" }
+WordHunterWoW_Dictionary_DE["fragmentieren"] = { word = "fragmentieren", translation = "fragment", note = "" }
+WordHunterWoW_Dictionary_DE["fragmentierende"] = { word = "Fragmentierende", translation = "fragmenting", note = "" }
+WordHunterWoW_Dictionary_DE["fraktionsbanners"] = { word = "Fraktionsbanners", translation = "faction banners", note = "" }
+WordHunterWoW_Dictionary_DE["frazzlesparks"] = { word = "Frazzlesparks", translation = "FRAZZLESPARK's", note = "genitive of FRAZZLESPARK" }
+WordHunterWoW_Dictionary_DE["fredds"] = { word = "Fredds", translation = "Fredd's", note = "genitive of Fredd" }
+WordHunterWoW_Dictionary_DE["freibeuterarmbinde"] = { word = "Freibeuterarmbinde", translation = "privateer armband", note = "" }
+WordHunterWoW_Dictionary_DE["freigiebige"] = { word = "Freigiebige", translation = "generous", note = "" }
+WordHunterWoW_Dictionary_DE["freihafener"] = { word = "Freihafener", translation = "freeporters", note = "" }
+WordHunterWoW_Dictionary_DE["freiheitsläufer"] = { word = "Freiheitsläufer", translation = "freedom Runner", note = "" }
+WordHunterWoW_Dictionary_DE["freischaltungskriterien"] = { word = "Freischaltungskriterien", translation = "activation criteria", note = "" }
+WordHunterWoW_Dictionary_DE["freischneider"] = { word = "Freischneider", translation = "brush cutter", note = "" }
+WordHunterWoW_Dictionary_DE["freizeitkleidung"] = { word = "Freizeitkleidung", translation = "casual clothing", note = "" }
+WordHunterWoW_Dictionary_DE["frenzyfisch"] = { word = "Frenzyfisch", translation = "frenzyfish", note = "" }
+WordHunterWoW_Dictionary_DE["fresslie"] = { word = "Fresslie", translation = "Fresslie", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["fressnapf"] = { word = "Fressnapf", translation = "food bowl", note = "" }
+WordHunterWoW_Dictionary_DE["freudlosen"] = { word = "freudlosen", translation = "joyless", note = "" }
+WordHunterWoW_Dictionary_DE["freundschaftliches"] = { word = "freundschaftliches", translation = "friendly", note = "" }
+WordHunterWoW_Dictionary_DE["friedenshüters"] = { word = "Friedenshüters", translation = "peacekeeper", note = "" }
+WordHunterWoW_Dictionary_DE["friz-special"] = { word = "Friz-Special", translation = "friz special", note = "" }
+WordHunterWoW_Dictionary_DE["frontschlächter"] = { word = "Frontschlächter", translation = "frontline Butcher", note = "" }
+WordHunterWoW_Dictionary_DE["frontveteran"] = { word = "Frontveteran", translation = "frontline veteran", note = "" }
+WordHunterWoW_Dictionary_DE["froschfamiliar"] = { word = "Froschfamiliar", translation = "frog family", note = "" }
+WordHunterWoW_Dictionary_DE["froschfamiliars"] = { word = "Froschfamiliars", translation = "frog families", note = "" }
+WordHunterWoW_Dictionary_DE["froschfreund"] = { word = "Froschfreund", translation = "frog friend", note = "" }
+WordHunterWoW_Dictionary_DE["frostbasis"] = { word = "Frostbasis", translation = "frost base", note = "" }
+WordHunterWoW_Dictionary_DE["frostblütige"] = { word = "Frostblütige", translation = "frostbloods", note = "" }
+WordHunterWoW_Dictionary_DE["frostboden"] = { word = "Frostboden", translation = "frost ground", note = "" }
+WordHunterWoW_Dictionary_DE["frostdagger-pass"] = { word = "Frostdagger-Pass", translation = "frostdagger Pass", note = "" }
+WordHunterWoW_Dictionary_DE["frostedelsteinen"] = { word = "Frostedelsteinen", translation = "frost Gems", note = "" }
+WordHunterWoW_Dictionary_DE["frostfangzahnkettenweste"] = { word = "Frostfangzahnkettenweste", translation = "frostfang Chain Vest", note = "" }
+WordHunterWoW_Dictionary_DE["frostfeuersalve"] = { word = "Frostfeuersalve", translation = "frostfire Volley", note = "" }
+WordHunterWoW_Dictionary_DE["frostflüsterns"] = { word = "Frostflüsterns", translation = "frost Whispers", note = "" }
+WordHunterWoW_Dictionary_DE["frostgeschädigter"] = { word = "Frostgeschädigter", translation = "frost-damaged person", note = "" }
+WordHunterWoW_Dictionary_DE["frostherz"] = { word = "Frostherz", translation = "frostheart", note = "" }
+WordHunterWoW_Dictionary_DE["frostheulersplitter"] = { word = "Frostheulersplitter", translation = "frosthowler Shard", note = "" }
+WordHunterWoW_Dictionary_DE["frostinfusion"] = { word = "Frostinfusion", translation = "frost infusion", note = "" }
+WordHunterWoW_Dictionary_DE["frostkanalisierung"] = { word = "Frostkanalisierung", translation = "frost Channeling", note = "" }
+WordHunterWoW_Dictionary_DE["frostkartensetschachtel"] = { word = "Frostkartensetschachtel", translation = "frost card set box", note = "" }
+WordHunterWoW_Dictionary_DE["frostling"] = { word = "Frostling", translation = "frostling", note = "" }
+WordHunterWoW_Dictionary_DE["frostmesser"] = { word = "Frostmesser", translation = "frost knife", note = "" }
+WordHunterWoW_Dictionary_DE["frostmoos"] = { word = "Frostmoos", translation = "frost moss", note = "" }
+WordHunterWoW_Dictionary_DE["frostriss"] = { word = "Frostriss", translation = "frost crack", note = "" }
+WordHunterWoW_Dictionary_DE["frostschreiter"] = { word = "Frostschreiter", translation = "froststrider", note = "" }
+WordHunterWoW_Dictionary_DE["frostspitzenstab"] = { word = "Frostspitzenstab", translation = "frosttip Staff", note = "" }
+WordHunterWoW_Dictionary_DE["froststeingipfel"] = { word = "Froststeingipfel", translation = "froststone Peaks", note = "" }
+WordHunterWoW_Dictionary_DE["frostwolfemblem"] = { word = "Frostwolfemblem", translation = "Frostwolf emblem", note = "" }
+WordHunterWoW_Dictionary_DE["frostwolfpass"] = { word = "Frostwolfpass", translation = "Frostwolf Pass", note = "" }
+WordHunterWoW_Dictionary_DE["frostwolfspähers"] = { word = "Frostwolfspähers", translation = "Frostwolf Scout", note = "" }
+WordHunterWoW_Dictionary_DE["frostwolfverteidigers"] = { word = "Frostwolfverteidigers", translation = "Frostwolf Defenders", note = "" }
+WordHunterWoW_Dictionary_DE["frühlingsgefühle"] = { word = "Frühlingsgefühle", translation = "spring fever", note = "" }
+WordHunterWoW_Dictionary_DE["frühlingsregenarmschienen"] = { word = "Frühlingsregenarmschienen", translation = "spring Rain Bracers", note = "" }
+WordHunterWoW_Dictionary_DE["frühlingsregenband"] = { word = "Frühlingsregenband", translation = "spring rain band", note = "" }
+WordHunterWoW_Dictionary_DE["frühlingsregengamaschen"] = { word = "Frühlingsregengamaschen", translation = "spring rain leggings", note = "" }
+WordHunterWoW_Dictionary_DE["frühlingsregengötze"] = { word = "Frühlingsregengötze", translation = "spring rain idol", note = "" }
+WordHunterWoW_Dictionary_DE["frühlingsregengürtel"] = { word = "Frühlingsregengürtel", translation = "spring rain belt", note = "" }
+WordHunterWoW_Dictionary_DE["frühlingsregenhalsreif"] = { word = "Frühlingsregenhalsreif", translation = "spring rain choker", note = "" }
+WordHunterWoW_Dictionary_DE["frühlingsregenhandschutz"] = { word = "Frühlingsregenhandschutz", translation = "spring rain hand protection", note = "" }
+WordHunterWoW_Dictionary_DE["frühlingsregenkopfstück"] = { word = "Frühlingsregenkopfstück", translation = "spring Rain Headpiece", note = "" }
+WordHunterWoW_Dictionary_DE["frühlingsregenring"] = { word = "Frühlingsregenring", translation = "spring rain ring", note = "" }
+WordHunterWoW_Dictionary_DE["frühlingsregenschiftung"] = { word = "Frühlingsregenschiftung", translation = "spring rain spatulas", note = "" }
+WordHunterWoW_Dictionary_DE["frühlingsregenstein"] = { word = "Frühlingsregenstein", translation = "spring Rainstone", note = "" }
+WordHunterWoW_Dictionary_DE["frühlingsregentreter"] = { word = "Frühlingsregentreter", translation = "spring rain kicker", note = "" }
+WordHunterWoW_Dictionary_DE["frühlingsregentunika"] = { word = "Frühlingsregentunika", translation = "spring rain tunic", note = "" }
+WordHunterWoW_Dictionary_DE["frühlingsregenumhang"] = { word = "Frühlingsregenumhang", translation = "spring rain cape", note = "" }
+WordHunterWoW_Dictionary_DE["frühlingsreif"] = { word = "Frühlingsreif", translation = "spring ready", note = "" }
+WordHunterWoW_Dictionary_DE["frühstücksomelett"] = { word = "Frühstücksomelett", translation = "breakfast omelette", note = "" }
+WordHunterWoW_Dictionary_DE["fuchsfangnetz"] = { word = "Fuchsfangnetz", translation = "fox trapping net", note = "" }
+WordHunterWoW_Dictionary_DE["fuchsfellbüschel"] = { word = "Fuchsfellbüschel", translation = "fox fur tufts", note = "" }
+WordHunterWoW_Dictionary_DE["fuchsschwanzschutz"] = { word = "Fuchsschwanzschutz", translation = "foxtail protection", note = "" }
+WordHunterWoW_Dictionary_DE["fundorten"] = { word = "Fundorten", translation = "locations", note = "" }
+WordHunterWoW_Dictionary_DE["fungisturm"] = { word = "Fungisturm", translation = "fungi tower", note = "" }
+WordHunterWoW_Dictionary_DE["fungusblüte"] = { word = "Fungusblüte", translation = "fungus bloom", note = "" }
+WordHunterWoW_Dictionary_DE["fungusfreund"] = { word = "Fungusfreund", translation = "fungus friend", note = "" }
+WordHunterWoW_Dictionary_DE["funkenlanzenzauberstab"] = { word = "Funkenlanzenzauberstab", translation = "sparklance wand", note = "" }
+WordHunterWoW_Dictionary_DE["funktionsfehler"] = { word = "Funktionsfehler", translation = "functional error", note = "" }
+WordHunterWoW_Dictionary_DE["furbolgberserkers"] = { word = "Furbolgberserkers", translation = "Furbolgberserker's", note = "genitive of Furbolgberserker" }
+WordHunterWoW_Dictionary_DE["furbolglendenschurz"] = { word = "Furbolglendenschurz", translation = "furbolt loincloth", note = "" }
+WordHunterWoW_Dictionary_DE["furbolgrippenschutz"] = { word = "Furbolgrippenschutz", translation = "furbol flu protection", note = "" }
+WordHunterWoW_Dictionary_DE["furbolgschamanen"] = { word = "Furbolgschamanen", translation = "furbolg shamans", note = "" }
+WordHunterWoW_Dictionary_DE["furbolgzahn"] = { word = "Furbolgzahn", translation = "furbolg Tooth", note = "" }
+WordHunterWoW_Dictionary_DE["fusionieren"] = { word = "fusionieren", translation = "merge", note = "" }
+WordHunterWoW_Dictionary_DE["fussbombenspender"] = { word = "Fußbombenspender", translation = "foot bomb dispenser", note = "" }
+WordHunterWoW_Dictionary_DE["fussbälle"] = { word = "Fußbälle", translation = "soccer balls", note = "" }
+WordHunterWoW_Dictionary_DE["fussknecht"] = { word = "Fußknecht", translation = "footman", note = "" }
+WordHunterWoW_Dictionary_DE["fussrüstung"] = { word = "Fußrüstung", translation = "foot armor", note = "" }
+WordHunterWoW_Dictionary_DE["fusssiegel"] = { word = "Fußsiegel", translation = "foot seal", note = "" }
+WordHunterWoW_Dictionary_DE["fussteile"] = { word = "Fußteile", translation = "foot parts", note = "" }
+WordHunterWoW_Dictionary_DE["fusswärmer"] = { word = "Fußwärmer", translation = "foot warmers", note = "" }
+WordHunterWoW_Dictionary_DE["fusszünder"] = { word = "Fußzünder", translation = "foot detonator", note = "" }
+WordHunterWoW_Dictionary_DE["futterbeutel"] = { word = "Futterbeutel", translation = "feed bag", note = "" }
+WordHunterWoW_Dictionary_DE["futters"] = { word = "Futters", translation = "feed", note = "" }
+WordHunterWoW_Dictionary_DE["fähigkeitsstufe"] = { word = "Fähigkeitsstufe", translation = "skill level", note = "" }
+WordHunterWoW_Dictionary_DE["fährtenleserhose"] = { word = "Fährtenleserhose", translation = "tracker pants", note = "" }
+WordHunterWoW_Dictionary_DE["fährtenlesersiegel"] = { word = "Fährtenlesersiegel", translation = "tracker Seal", note = "" }
+WordHunterWoW_Dictionary_DE["fällaxt"] = { word = "Fällaxt", translation = "felling axe", note = "" }
+WordHunterWoW_Dictionary_DE["fälschungsfederkiele"] = { word = "Fälschungsfederkiele", translation = "fake quills", note = "" }
+WordHunterWoW_Dictionary_DE["fäulnisbedeckte"] = { word = "Fäulnisbedeckte", translation = "rot-covered ones", note = "" }
+WordHunterWoW_Dictionary_DE["fäulnisbrut"] = { word = "Fäulnisbrut", translation = "rotspawn", note = "" }
+WordHunterWoW_Dictionary_DE["fäulnishaufeninnereien"] = { word = "Fäulnishaufeninnereien", translation = "rotting pile of innards", note = "" }
+WordHunterWoW_Dictionary_DE["fäulnisheilers"] = { word = "Fäulnisheilers", translation = "rot healer", note = "" }
+WordHunterWoW_Dictionary_DE["fäulnisheilung"] = { word = "Fäulnisheilung", translation = "rot Cure", note = "" }
+WordHunterWoW_Dictionary_DE["fäulnissiegeln"] = { word = "Fäulnissiegeln", translation = "rot seals", note = "" }
+WordHunterWoW_Dictionary_DE["fäulnisspalter"] = { word = "Fäulnisspalter", translation = "rotsplitter", note = "" }
+WordHunterWoW_Dictionary_DE["fäulnisverschmolzene"] = { word = "Fäulnisverschmolzene", translation = "Rot-Fused", note = "" }
+WordHunterWoW_Dictionary_DE["führungsebene"] = { word = "Führungsebene", translation = "management level", note = "" }
+WordHunterWoW_Dictionary_DE["fümf"] = { word = "Fümf", translation = "five", note = "" }
+WordHunterWoW_Dictionary_DE["fünffachen"] = { word = "Fünffachen", translation = "fivefold", note = "" }
+WordHunterWoW_Dictionary_DE["fürbitte"] = { word = "Fürbitte", translation = "intercession", note = "" }
+WordHunterWoW_Dictionary_DE["fürstenkartenset"] = { word = "Fürstenkartenset", translation = "prince card set", note = "" }
+WordHunterWoW_Dictionary_DE["gabbar"] = { word = "Gabbar", translation = "Gabbar", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["galakhöhle"] = { word = "Galakhöhle", translation = "galak Cave", note = "" }
+WordHunterWoW_Dictionary_DE["galaktisch"] = { word = "Galaktisch", translation = "galactic", note = "" }
+WordHunterWoW_Dictionary_DE["galaktisches"] = { word = "Galaktisches", translation = "galactic", note = "" }
+WordHunterWoW_Dictionary_DE["galganns"] = { word = "Galganns", translation = "Galgann's", note = "genitive of Galgann" }
+WordHunterWoW_Dictionary_DE["gallblasengurt"] = { word = "Gallblasengurt", translation = "gallbladder belt", note = "" }
+WordHunterWoW_Dictionary_DE["gallblasenklauen"] = { word = "Gallblasenklauen", translation = "gallbladder claws", note = "" }
+WordHunterWoW_Dictionary_DE["gallblasenstiefel"] = { word = "Gallblasenstiefel", translation = "gall bladder boots", note = "" }
+WordHunterWoW_Dictionary_DE["gallertartig"] = { word = "gallertartig", translation = "gelatinous", note = "" }
+WordHunterWoW_Dictionary_DE["gallespeier"] = { word = "Gallespeier", translation = "bile spewer", note = "" }
+WordHunterWoW_Dictionary_DE["galoppierens"] = { word = "Galoppierens", translation = "galloping", note = "" }
+WordHunterWoW_Dictionary_DE["galvanischen"] = { word = "galvanischen", translation = "galvanic", note = "" }
+WordHunterWoW_Dictionary_DE["galvinquams"] = { word = "Galvinquams", translation = "Galvinquam's", note = "genitive of Galvinquam" }
+WordHunterWoW_Dictionary_DE["gammling"] = { word = "Gammling", translation = "rotling; moldy creature", note = "from gammeln (rot/decay) + -ling" }
+WordHunterWoW_Dictionary_DE["gandlings"] = { word = "Gandlings", translation = "Gandling's", note = "genitive of Gandling" }
+WordHunterWoW_Dictionary_DE["garnegs"] = { word = "Garnegs", translation = "Garneg's", note = "genitive of Garneg" }
+WordHunterWoW_Dictionary_DE["garnierter"] = { word = "Garnierter", translation = "garnished", note = "" }
+WordHunterWoW_Dictionary_DE["garnisons-manschetten"] = { word = "Garnisons-Manschetten", translation = "garrison Cuffs", note = "" }
+WordHunterWoW_Dictionary_DE["garnisonskumpel"] = { word = "Garnisonskumpel", translation = "garrison buddy", note = "" }
+WordHunterWoW_Dictionary_DE["garteneinheit"] = { word = "Garteneinheit", translation = "garden unit", note = "" }
+WordHunterWoW_Dictionary_DE["gartenhose"] = { word = "Gartenhose", translation = "garden pants", note = "" }
+WordHunterWoW_Dictionary_DE["gaube"] = { word = "Gaube", translation = "dormer", note = "" }
+WordHunterWoW_Dictionary_DE["gauche"] = { word = "Gauche", translation = "gauche", note = "" }
+WordHunterWoW_Dictionary_DE["geangelte"] = { word = "geangelte", translation = "fished", note = "" }
+WordHunterWoW_Dictionary_DE["gebietsauslöser-flag"] = { word = "Gebietsauslöser-Flag", translation = "area trigger flag", note = "" }
+WordHunterWoW_Dictionary_DE["gebildes"] = { word = "Gebildes", translation = "structure", note = "" }
+WordHunterWoW_Dictionary_DE["gebirgsjägergrossaxt"] = { word = "Gebirgsjägergroßaxt", translation = "mountaineer's great axe", note = "" }
+WordHunterWoW_Dictionary_DE["gebrannter"] = { word = "Gebrannter", translation = "burnt", note = "" }
+WordHunterWoW_Dictionary_DE["gebräureinigung"] = { word = "Gebräureinigung", translation = "brew cleaning", note = "" }
+WordHunterWoW_Dictionary_DE["gedankenfalle"] = { word = "Gedankenfalle", translation = "thought trap", note = "" }
+WordHunterWoW_Dictionary_DE["gedankengang"] = { word = "Gedankengang", translation = "train of thought", note = "" }
+WordHunterWoW_Dictionary_DE["gedankengriff"] = { word = "Gedankengriff", translation = "thought grab", note = "" }
+WordHunterWoW_Dictionary_DE["gedankennebel"] = { word = "Gedankennebel", translation = "mind fog", note = "" }
+WordHunterWoW_Dictionary_DE["gedankenschneider"] = { word = "Gedankenschneider", translation = "mind cutter", note = "" }
+WordHunterWoW_Dictionary_DE["gedankensucher"] = { word = "Gedankensucher", translation = "mind Seeker", note = "" }
+WordHunterWoW_Dictionary_DE["gedankenwunde"] = { word = "Gedankenwunde", translation = "thought Wound", note = "" }
+WordHunterWoW_Dictionary_DE["gedankenzapfen"] = { word = "Gedankenzapfen", translation = "thought cones", note = "" }
+WordHunterWoW_Dictionary_DE["geduldiges"] = { word = "Geduldiges", translation = "patient", note = "" }
+WordHunterWoW_Dictionary_DE["geerbtes"] = { word = "Geerbtes", translation = "inherited", note = "" }
+WordHunterWoW_Dictionary_DE["gefahrengut"] = { word = "Gefahrengut", translation = "dangerous goods", note = "" }
+WordHunterWoW_Dictionary_DE["gefieders"] = { word = "Gefieders", translation = "plumage", note = "" }
+WordHunterWoW_Dictionary_DE["geflochtenes"] = { word = "Geflochtenes", translation = "braided", note = "" }
+WordHunterWoW_Dictionary_DE["geflügelisiert"] = { word = "Geflügelisiert", translation = "winged", note = "" }
+WordHunterWoW_Dictionary_DE["gefährtenstufen"] = { word = "Gefährtenstufen", translation = "companion levels", note = "" }
+WordHunterWoW_Dictionary_DE["gefälschter"] = { word = "Gefälschter", translation = "fake", note = "" }
+WordHunterWoW_Dictionary_DE["gefängnisnetzwerk"] = { word = "Gefängnisnetzwerk", translation = "prison network", note = "" }
+WordHunterWoW_Dictionary_DE["gefässschutz"] = { word = "Gefäßschutz", translation = "vascular protection", note = "" }
+WordHunterWoW_Dictionary_DE["gefürchteter"] = { word = "Gefürchteter", translation = "dreaded one", note = "" }
+WordHunterWoW_Dictionary_DE["gegarten"] = { word = "gegarten", translation = "cooked", note = "" }
+WordHunterWoW_Dictionary_DE["gegarter"] = { word = "gegarter", translation = "cooked", note = "" }
+WordHunterWoW_Dictionary_DE["gegenflitzer"] = { word = "Gegenflitzer", translation = "counter speedster", note = "" }
+WordHunterWoW_Dictionary_DE["gegenstandsfähigkeiten"] = { word = "Gegenstandsfähigkeiten", translation = "item Abilities", note = "" }
+WordHunterWoW_Dictionary_DE["gegenstandsverbesserungen"] = { word = "Gegenstandsverbesserungen", translation = "item improvements", note = "" }
+WordHunterWoW_Dictionary_DE["gegnere"] = { word = "Gegnere", translation = "opponents", note = "" }
+WordHunterWoW_Dictionary_DE["gegnererkennung"] = { word = "Gegnererkennung", translation = "enemy detection", note = "" }
+WordHunterWoW_Dictionary_DE["geheimvorrat"] = { word = "Geheimvorrat", translation = "secret stash", note = "" }
+WordHunterWoW_Dictionary_DE["geholsterte"] = { word = "Geholsterte", translation = "holstered", note = "" }
+WordHunterWoW_Dictionary_DE["geisselfeste"] = { word = "Geißelfeste", translation = "scourgehold", note = "" }
+WordHunterWoW_Dictionary_DE["geistberührte"] = { word = "Geistberührte", translation = "spirit-touched", note = "" }
+WordHunterWoW_Dictionary_DE["geistblitz"] = { word = "Geistblitz", translation = "brainstorm", note = "" }
+WordHunterWoW_Dictionary_DE["geistblitze"] = { word = "Geistblitze", translation = "flashes of inspiration", note = "" }
+WordHunterWoW_Dictionary_DE["geistbombe"] = { word = "Geistbombe", translation = "mind Bomb", note = "" }
+WordHunterWoW_Dictionary_DE["geisteransturm"] = { word = "Geisteransturm", translation = "ghost Rush", note = "" }
+WordHunterWoW_Dictionary_DE["geistereisenvorkommen"] = { word = "Geistereisenvorkommen", translation = "ghost iron deposits", note = "" }
+WordHunterWoW_Dictionary_DE["geisterfeuerstrahl"] = { word = "Geisterfeuerstrahl", translation = "spirit Fire Beam", note = "" }
+WordHunterWoW_Dictionary_DE["geistergeschoss"] = { word = "Geistergeschoss", translation = "ghost bullet", note = "" }
+WordHunterWoW_Dictionary_DE["geisterhieb"] = { word = "Geisterhieb", translation = "ghost Slash", note = "" }
+WordHunterWoW_Dictionary_DE["geisterlicht"] = { word = "Geisterlicht", translation = "ghost light", note = "" }
+WordHunterWoW_Dictionary_DE["geisterperle"] = { word = "Geisterperle", translation = "ghost Pearl", note = "" }
+WordHunterWoW_Dictionary_DE["geisterrachens"] = { word = "Geisterrachens", translation = "ghost Jaws", note = "" }
+WordHunterWoW_Dictionary_DE["geisterschlag"] = { word = "Geisterschlag", translation = "ghost Strike", note = "" }
+WordHunterWoW_Dictionary_DE["geisterschnallengürtel"] = { word = "Geisterschnallengürtel", translation = "ghost buckle belt", note = "" }
+WordHunterWoW_Dictionary_DE["geisterschritt"] = { word = "Geisterschritt", translation = "ghost step", note = "" }
+WordHunterWoW_Dictionary_DE["geistersperrfeuer"] = { word = "Geistersperrfeuer", translation = "ghost barrage", note = "" }
+WordHunterWoW_Dictionary_DE["geisterstrahl"] = { word = "Geisterstrahl", translation = "ghost Ray", note = "" }
+WordHunterWoW_Dictionary_DE["geisterwinde"] = { word = "Geisterwinde", translation = "ghost winds", note = "" }
+WordHunterWoW_Dictionary_DE["geisterzwirnkapuze"] = { word = "Geisterzwirnkapuze", translation = "ghostweave hood", note = "" }
+WordHunterWoW_Dictionary_DE["geisterzwirnkordel"] = { word = "Geisterzwirnkordel", translation = "ghost twine cord", note = "" }
+WordHunterWoW_Dictionary_DE["geisterzwirnmantel"] = { word = "Geisterzwirnmantel", translation = "ghostweave Cloak", note = "" }
+WordHunterWoW_Dictionary_DE["geisterzwirnstiefel"] = { word = "Geisterzwirnstiefel", translation = "ghostweave Boots", note = "" }
+WordHunterWoW_Dictionary_DE["geistfangs"] = { word = "Geistfangs", translation = "mindfangs", note = "" }
+WordHunterWoW_Dictionary_DE["geistinfusion"] = { word = "Geistinfusion", translation = "spirit Infusion", note = "" }
+WordHunterWoW_Dictionary_DE["geistruferbeinschützer"] = { word = "Geistruferbeinschützer", translation = "spiritcaller Legguards", note = "" }
+WordHunterWoW_Dictionary_DE["geistrufergamaschen"] = { word = "Geistrufergamaschen", translation = "spiritcaller Leggings", note = "" }
+WordHunterWoW_Dictionary_DE["geistruferhandschuhe"] = { word = "Geistruferhandschuhe", translation = "spiritcaller Gloves", note = "" }
+WordHunterWoW_Dictionary_DE["geistruferhandschutz"] = { word = "Geistruferhandschutz", translation = "spiritcaller Handguards", note = "" }
+WordHunterWoW_Dictionary_DE["geistruferhose"] = { word = "Geistruferhose", translation = "spirit Caller Pants", note = "" }
+WordHunterWoW_Dictionary_DE["geistruferkilt"] = { word = "Geistruferkilt", translation = "spiritcaller kilt", note = "" }
+WordHunterWoW_Dictionary_DE["geistrufermantelung"] = { word = "Geistrufermantelung", translation = "spiritcaller Mantle", note = "" }
+WordHunterWoW_Dictionary_DE["geistruferschiftung"] = { word = "Geistruferschiftung", translation = "spiritcaller Spaulders", note = "" }
+WordHunterWoW_Dictionary_DE["geistruferschulterklappen"] = { word = "Geistruferschulterklappen", translation = "spiritcaller epaulettes", note = "" }
+WordHunterWoW_Dictionary_DE["geistruferstiefel"] = { word = "Geistruferstiefel", translation = "spiritcaller Boots", note = "" }
+WordHunterWoW_Dictionary_DE["geistruferstulpen"] = { word = "Geistruferstulpen", translation = "spiritcaller Gauntlets", note = "" }
+WordHunterWoW_Dictionary_DE["geistrufertreter"] = { word = "Geistrufertreter", translation = "spiritcaller Treader", note = "" }
+WordHunterWoW_Dictionary_DE["gekräuselte"] = { word = "Gekräuselte", translation = "ruffled", note = "" }
+WordHunterWoW_Dictionary_DE["gekrümmter"] = { word = "Gekrümmter", translation = "curved", note = "" }
+WordHunterWoW_Dictionary_DE["gelbschwanz"] = { word = "Gelbschwanz", translation = "yellowtail", note = "" }
+WordHunterWoW_Dictionary_DE["geldkanone"] = { word = "Geldkanone", translation = "money cannon", note = "" }
+WordHunterWoW_Dictionary_DE["gelegefürsten"] = { word = "Gelegefürsten", translation = "clutch princes", note = "" }
+WordHunterWoW_Dictionary_DE["gelehrtenanhänger"] = { word = "Gelehrtenanhänger", translation = "scholar Follower", note = "" }
+WordHunterWoW_Dictionary_DE["gelenkigkeit"] = { word = "Gelenkigkeit", translation = "flexibility", note = "" }
+WordHunterWoW_Dictionary_DE["gelenkplatten"] = { word = "Gelenkplatten", translation = "joint plates", note = "" }
+WordHunterWoW_Dictionary_DE["gelhardts"] = { word = "Gelhardts", translation = "Gelhardt's", note = "genitive of Gelhardt" }
+WordHunterWoW_Dictionary_DE["gelkisklans"] = { word = "Gelkisklans", translation = "gelki Clan", note = "" }
+WordHunterWoW_Dictionary_DE["gelöschter"] = { word = "Gelöschter", translation = "deleted", note = "" }
+WordHunterWoW_Dictionary_DE["gemerons"] = { word = "Gemerons", translation = "Gemeron's", note = "genitive of Gemeron" }
+WordHunterWoW_Dictionary_DE["gemässigter"] = { word = "Gemäßigter", translation = "moderate", note = "" }
+WordHunterWoW_Dictionary_DE["gemütszustand"] = { word = "Gemütszustand", translation = "state of mind", note = "" }
+WordHunterWoW_Dictionary_DE["genesisringe"] = { word = "Genesisringe", translation = "genesis rings", note = "" }
+WordHunterWoW_Dictionary_DE["genetisch"] = { word = "genetisch", translation = "genetically", note = "" }
+WordHunterWoW_Dictionary_DE["genutztem"] = { word = "genutztem", translation = "used", note = "" }
+WordHunterWoW_Dictionary_DE["geologiewälzer"] = { word = "Geologiewälzer", translation = "geology tome", note = "" }
+WordHunterWoW_Dictionary_DE["geomantenkopfputz"] = { word = "Geomantenkopfputz", translation = "geomancer headdress", note = "" }
+WordHunterWoW_Dictionary_DE["geometrie"] = { word = "Geometrie", translation = "geometry", note = "" }
+WordHunterWoW_Dictionary_DE["gepardenfellhandschutz"] = { word = "Gepardenfellhandschutz", translation = "cheetah skin hand protection", note = "" }
+WordHunterWoW_Dictionary_DE["gepolsterten"] = { word = "gepolsterten", translation = "padded", note = "" }
+WordHunterWoW_Dictionary_DE["geputzte"] = { word = "Geputzte", translation = "cleaned", note = "" }
+WordHunterWoW_Dictionary_DE["geratewohl"] = { word = "Geratewohl", translation = "random", note = "" }
+WordHunterWoW_Dictionary_DE["gerbgestell"] = { word = "Gerbgestell", translation = "tanning rack", note = "" }
+WordHunterWoW_Dictionary_DE["gereiste"] = { word = "gereiste", translation = "traveled", note = "" }
+WordHunterWoW_Dictionary_DE["gereizte"] = { word = "gereizte", translation = "irritable", note = "" }
+WordHunterWoW_Dictionary_DE["gereizter"] = { word = "Gereizter", translation = "more irritable", note = "" }
+WordHunterWoW_Dictionary_DE["gerinnender"] = { word = "Gerinnender", translation = "coagulating", note = "" }
+WordHunterWoW_Dictionary_DE["gerätschaftengurt"] = { word = "Gerätschaftengurt", translation = "equipment belt", note = "" }
+WordHunterWoW_Dictionary_DE["gesangbuch"] = { word = "Gesangbuch", translation = "hymn book", note = "" }
+WordHunterWoW_Dictionary_DE["geschenkgetümmel"] = { word = "Geschenkgetümmel", translation = "gift hustle and bustle", note = "" }
+WordHunterWoW_Dictionary_DE["geschichtenläufer"] = { word = "Geschichtenläufer", translation = "story Runner", note = "" }
+WordHunterWoW_Dictionary_DE["geschichtenzeit"] = { word = "Geschichtenzeit", translation = "story time", note = "" }
+WordHunterWoW_Dictionary_DE["geschmackvollen"] = { word = "geschmackvollen", translation = "tasteful", note = "" }
+WordHunterWoW_Dictionary_DE["geschnappter"] = { word = "Geschnappter", translation = "caught", note = "" }
+WordHunterWoW_Dictionary_DE["geschnittener"] = { word = "Geschnittener", translation = "cut", note = "" }
+WordHunterWoW_Dictionary_DE["geschossschleudertrieb"] = { word = "Geschossschleudertrieb", translation = "projectile ejection drive", note = "" }
+WordHunterWoW_Dictionary_DE["geschupptenschlachtens"] = { word = "Geschupptenschlachtens", translation = "scaled Slaughter", note = "" }
+WordHunterWoW_Dictionary_DE["geschwindigkeitsverringerungen"] = { word = "Geschwindigkeitsverringerungen", translation = "speed ​​reductions", note = "" }
+WordHunterWoW_Dictionary_DE["geschwollener"] = { word = "Geschwollener", translation = "more swollen", note = "" }
+WordHunterWoW_Dictionary_DE["geschäftete"] = { word = "geschäftete", translation = "did business", note = "" }
+WordHunterWoW_Dictionary_DE["geschäfteten"] = { word = "geschäfteten", translation = "did business", note = "" }
+WordHunterWoW_Dictionary_DE["geschäfteter"] = { word = "geschäfteter", translation = "busier", note = "" }
+WordHunterWoW_Dictionary_DE["gesellenbergbau"] = { word = "Gesellenbergbau", translation = "journeyman mining", note = "" }
+WordHunterWoW_Dictionary_DE["gesellenkräuterkunde"] = { word = "Gesellenkräuterkunde", translation = "journeyman herbalism", note = "" }
+WordHunterWoW_Dictionary_DE["gesellenschneiderei"] = { word = "Gesellenschneiderei", translation = "journeyman tailoring", note = "" }
+WordHunterWoW_Dictionary_DE["gesichtszermalmer"] = { word = "Gesichtszermalmer", translation = "face crusher", note = "" }
+WordHunterWoW_Dictionary_DE["gespenstertuch"] = { word = "Gespenstertuch", translation = "ghost cloth", note = "" }
+WordHunterWoW_Dictionary_DE["gespenstisches"] = { word = "Gespenstisches", translation = "spooky", note = "" }
+WordHunterWoW_Dictionary_DE["gesprächseinträge"] = { word = "Gesprächseinträge", translation = "conversation entries", note = "" }
+WordHunterWoW_Dictionary_DE["gestapelte"] = { word = "gestapelte", translation = "stacked", note = "" }
+WordHunterWoW_Dictionary_DE["gesteinsreagenzien"] = { word = "Gesteinsreagenzien", translation = "rock reagents", note = "" }
+WordHunterWoW_Dictionary_DE["gesteppter"] = { word = "gesteppter", translation = "quilted", note = "" }
+WordHunterWoW_Dictionary_DE["gesteuerter"] = { word = "Gesteuerter", translation = "controlled", note = "" }
+WordHunterWoW_Dictionary_DE["gestuftes"] = { word = "Gestuftes", translation = "tiered", note = "" }
+WordHunterWoW_Dictionary_DE["gestählten"] = { word = "gestählten", translation = "steeled", note = "" }
+WordHunterWoW_Dictionary_DE["gestählter"] = { word = "Gestählter", translation = "more steeled", note = "" }
+WordHunterWoW_Dictionary_DE["gestärktem"] = { word = "gestärktem", translation = "strengthened", note = "" }
+WordHunterWoW_Dictionary_DE["gesundheit-maximum"] = { word = "Gesundheit-Maximum", translation = "health maximum", note = "" }
+WordHunterWoW_Dictionary_DE["gesundheit-maximums"] = { word = "Gesundheit-Maximums", translation = "health maximum", note = "" }
+WordHunterWoW_Dictionary_DE["gesundheitsinjektor"] = { word = "Gesundheitsinjektor", translation = "health injector", note = "" }
+WordHunterWoW_Dictionary_DE["getreidelieferungsprotokolle"] = { word = "Getreidelieferungsprotokolle", translation = "grain delivery logs", note = "" }
+WordHunterWoW_Dictionary_DE["getrübtes"] = { word = "Getrübtes", translation = "tarnished", note = "" }
+WordHunterWoW_Dictionary_DE["gewehrschuss"] = { word = "Gewehrschuss", translation = "gun shot", note = "" }
+WordHunterWoW_Dictionary_DE["gewetzter"] = { word = "Gewetzter", translation = "sharper", note = "" }
+WordHunterWoW_Dictionary_DE["gewichtete"] = { word = "Gewichtete", translation = "weighted", note = "" }
+WordHunterWoW_Dictionary_DE["gewichts"] = { word = "Gewichts", translation = "weight", note = "" }
+WordHunterWoW_Dictionary_DE["gewichtssteinen"] = { word = "Gewichtssteinen", translation = "weight stones", note = "" }
+WordHunterWoW_Dictionary_DE["gewinnlinie"] = { word = "Gewinnlinie", translation = "payline", note = "" }
+WordHunterWoW_Dictionary_DE["gewissenhaftigkeit"] = { word = "Gewissenhaftigkeit", translation = "conscientiousness", note = "" }
+WordHunterWoW_Dictionary_DE["gewittersturmschild"] = { word = "Gewittersturmschild", translation = "thunderstorm sign", note = "" }
+WordHunterWoW_Dictionary_DE["gewitterwolken"] = { word = "Gewitterwolken", translation = "storm clouds", note = "" }
+WordHunterWoW_Dictionary_DE["gewölbten"] = { word = "gewölbten", translation = "arched", note = "" }
+WordHunterWoW_Dictionary_DE["gewölle"] = { word = "Gewölle", translation = "bulges", note = "" }
+WordHunterWoW_Dictionary_DE["gezeitenbringers"] = { word = "Gezeitenbringers", translation = "tidal Bringer", note = "" }
+WordHunterWoW_Dictionary_DE["gezeitenbändigers"] = { word = "Gezeitenbändigers", translation = "tide tamer", note = "" }
+WordHunterWoW_Dictionary_DE["gezeiteneruption"] = { word = "Gezeiteneruption", translation = "tidal eruption", note = "" }
+WordHunterWoW_Dictionary_DE["gezeitengebundener"] = { word = "Gezeitengebundener", translation = "tidebound", note = "" }
+WordHunterWoW_Dictionary_DE["gezeitenlieds"] = { word = "Gezeitenlieds", translation = "tide Song", note = "" }
+WordHunterWoW_Dictionary_DE["gezeitenrausch"] = { word = "Gezeitenrausch", translation = "tidal rush", note = "" }
+WordHunterWoW_Dictionary_DE["gezeitenschmettern"] = { word = "Gezeitenschmettern", translation = "tidal slams", note = "" }
+WordHunterWoW_Dictionary_DE["gezeitenspeer"] = { word = "Gezeitenspeer", translation = "tidespear", note = "" }
+WordHunterWoW_Dictionary_DE["gezeitensturm"] = { word = "Gezeitensturm", translation = "tidal storm", note = "" }
+WordHunterWoW_Dictionary_DE["ghamoo-ras"] = { word = "Ghamoo-ras", translation = "Ghamoo-ras", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["gib's"] = { word = "Gib's", translation = "give it", note = "contraction of gib es" }
+WordHunterWoW_Dictionary_DE["giergetriebene"] = { word = "Giergetriebene", translation = "greed-driven ones", note = "" }
+WordHunterWoW_Dictionary_DE["giftanwendungen"] = { word = "Giftanwendungen", translation = "poison applications", note = "" }
+WordHunterWoW_Dictionary_DE["giftatem"] = { word = "Giftatem", translation = "poison breath", note = "" }
+WordHunterWoW_Dictionary_DE["giftbenetzter"] = { word = "Giftbenetzter", translation = "poison-soaked", note = "" }
+WordHunterWoW_Dictionary_DE["giftbeschichtung"] = { word = "Giftbeschichtung", translation = "poison coating", note = "" }
+WordHunterWoW_Dictionary_DE["giftfall"] = { word = "Giftfall", translation = "poison case", note = "" }
+WordHunterWoW_Dictionary_DE["giftfalle"] = { word = "Giftfalle", translation = "poison trap", note = "" }
+WordHunterWoW_Dictionary_DE["giftgefässring"] = { word = "Giftgefäßring", translation = "poison vessel ring", note = "" }
+WordHunterWoW_Dictionary_DE["giftgeschosse"] = { word = "Giftgeschosse", translation = "poison bullets", note = "" }
+WordHunterWoW_Dictionary_DE["giftgriffsäuberung"] = { word = "Giftgriffsäuberung", translation = "poison Grip Cleanup", note = "" }
+WordHunterWoW_Dictionary_DE["giftinfusion"] = { word = "Giftinfusion", translation = "poison infusion", note = "" }
+WordHunterWoW_Dictionary_DE["giftnova"] = { word = "Giftnova", translation = "poison Nova", note = "" }
+WordHunterWoW_Dictionary_DE["giftschutze"] = { word = "Giftschutze", translation = "poison protection", note = "" }
+WordHunterWoW_Dictionary_DE["giftspeiers"] = { word = "Giftspeiers", translation = "poison spewer", note = "" }
+WordHunterWoW_Dictionary_DE["giftspritzer"] = { word = "Giftspritzer", translation = "poison splashes", note = "" }
+WordHunterWoW_Dictionary_DE["giftstich"] = { word = "Giftstich", translation = "poison sting", note = "" }
+WordHunterWoW_Dictionary_DE["gifttriefendes"] = { word = "Gifttriefendes", translation = "dripping with poison", note = "" }
+WordHunterWoW_Dictionary_DE["giftwoge"] = { word = "Giftwoge", translation = "surge of poison", note = "" }
+WordHunterWoW_Dictionary_DE["gigahogger"] = { word = "Gigahogger", translation = "Gigahogger", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["gigamacht"] = { word = "Gigamacht", translation = "gigapower", note = "" }
+WordHunterWoW_Dictionary_DE["giganta"] = { word = "Giganta", translation = "Giganta", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["gildenkampfmeister"] = { word = "Gildenkampfmeister", translation = "guild Battle Master", note = "" }
+WordHunterWoW_Dictionary_DE["gildenruhm"] = { word = "Gildenruhm", translation = "guild Glory", note = "" }
+WordHunterWoW_Dictionary_DE["gildentresor"] = { word = "Gildentresor", translation = "guild vault", note = "" }
+WordHunterWoW_Dictionary_DE["gillijims"] = { word = "Gillijims", translation = "Gillijim's", note = "genitive of Gillijim" }
+WordHunterWoW_Dictionary_DE["gimashis"] = { word = "Gimashis", translation = "Gimashi's", note = "genitive of Gimashi" }
+WordHunterWoW_Dictionary_DE["gipfelt"] = { word = "gipfelt", translation = "culminates", note = "" }
+WordHunterWoW_Dictionary_DE["gipfeltuch"] = { word = "Gipfeltuch", translation = "summit cloth", note = "" }
+WordHunterWoW_Dictionary_DE["gipfelwächter"] = { word = "Gipfelwächter", translation = "summit Guardian", note = "" }
+WordHunterWoW_Dictionary_DE["gizlocks"] = { word = "Gizlocks", translation = "Gizlock's", note = "genitive of Gizlock" }
+WordHunterWoW_Dictionary_DE["gladiatorenecho"] = { word = "Gladiatorenecho", translation = "gladiator echo", note = "" }
+WordHunterWoW_Dictionary_DE["glanzaugenpantoffeln"] = { word = "Glanzaugenpantoffeln", translation = "shiny eye slippers", note = "" }
+WordHunterWoW_Dictionary_DE["glanzkarten"] = { word = "Glanzkarten", translation = "gloss cards", note = "" }
+WordHunterWoW_Dictionary_DE["glasreagenzien"] = { word = "Glasreagenzien", translation = "glass reagents", note = "" }
+WordHunterWoW_Dictionary_DE["glaswaren"] = { word = "Glaswaren", translation = "glassware", note = "" }
+WordHunterWoW_Dictionary_DE["glaubensrüstung"] = { word = "Glaubensrüstung", translation = "armor of faith", note = "" }
+WordHunterWoW_Dictionary_DE["glaubenssystem"] = { word = "Glaubenssystem", translation = "belief system", note = "" }
+WordHunterWoW_Dictionary_DE["glaubensverschworene"] = { word = "Glaubensverschworene", translation = "faith conspirators", note = "" }
+WordHunterWoW_Dictionary_DE["gletschersperrfeuer"] = { word = "Gletschersperrfeuer", translation = "glacier barrage", note = "" }
+WordHunterWoW_Dictionary_DE["gletscherstrahl"] = { word = "Gletscherstrahl", translation = "glacier jet", note = "" }
+WordHunterWoW_Dictionary_DE["gletscherwinde"] = { word = "Gletscherwinde", translation = "glacial winds", note = "" }
+WordHunterWoW_Dictionary_DE["gletscherüberladung"] = { word = "Gletscherüberladung", translation = "glacier overload", note = "" }
+WordHunterWoW_Dictionary_DE["glevenbombardement"] = { word = "Glevenbombardement", translation = "glaive bombardment", note = "" }
+WordHunterWoW_Dictionary_DE["glevenschlag"] = { word = "Glevenschlag", translation = "glaive strike", note = "" }
+WordHunterWoW_Dictionary_DE["glevenschleuder-schalldämpfer"] = { word = "Glevenschleuder-Schalldämpfer", translation = "glaive Sling Silencer", note = "" }
+WordHunterWoW_Dictionary_DE["glevensturm"] = { word = "Glevensturm", translation = "glaivestorm", note = "" }
+WordHunterWoW_Dictionary_DE["glevenwurf"] = { word = "Glevenwurf", translation = "glaive Throw", note = "" }
+WordHunterWoW_Dictionary_DE["glibberüberzogene"] = { word = "Glibberüberzogene", translation = "goo-coated ones", note = "" }
+WordHunterWoW_Dictionary_DE["glimmendem"] = { word = "glimmendem", translation = "smoldering", note = "" }
+WordHunterWoW_Dictionary_DE["glimmendes"] = { word = "glimmendes", translation = "smoldering", note = "" }
+WordHunterWoW_Dictionary_DE["glimmernde"] = { word = "Glimmernde", translation = "glimmering", note = "" }
+WordHunterWoW_Dictionary_DE["glitschi"] = { word = "Glitschi", translation = "glitch", note = "" }
+WordHunterWoW_Dictionary_DE["globaler"] = { word = "Globaler", translation = "more global", note = "" }
+WordHunterWoW_Dictionary_DE["glublupp"] = { word = "Glublupp", translation = "Glublupp", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["glutarrs"] = { word = "Glutarrs", translation = "Glutarr's", note = "genitive of Glutarr" }
+WordHunterWoW_Dictionary_DE["glutfluch"] = { word = "Glutfluch", translation = "ember Curse", note = "" }
+WordHunterWoW_Dictionary_DE["gluths"] = { word = "Gluths", translation = "Gluth's", note = "genitive of Gluth" }
+WordHunterWoW_Dictionary_DE["glutschuppensiegels"] = { word = "Glutschuppensiegels", translation = "emberscale Seal", note = "" }
+WordHunterWoW_Dictionary_DE["glyphenjäger"] = { word = "Glyphenjäger", translation = "glyph hunter", note = "" }
+WordHunterWoW_Dictionary_DE["glückbringende"] = { word = "Glückbringende", translation = "lucky ones", note = "" }
+WordHunterWoW_Dictionary_DE["glücksbüchse"] = { word = "Glücksbüchse", translation = "lucky box", note = "" }
+WordHunterWoW_Dictionary_DE["glücksfeder"] = { word = "Glücksfeder", translation = "lucky Feather", note = "" }
+WordHunterWoW_Dictionary_DE["glückssiegel"] = { word = "Glückssiegel", translation = "lucky seal", note = "" }
+WordHunterWoW_Dictionary_DE["glücksstein"] = { word = "Glücksstein", translation = "lucky stone", note = "" }
+WordHunterWoW_Dictionary_DE["gm-insel"] = { word = "GM-Insel", translation = "GM Island", note = "" }
+WordHunterWoW_Dictionary_DE["gniodin"] = { word = "Gniodin", translation = "Gniodin", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["gnollbericht"] = { word = "Gnollbericht", translation = "gnoll report", note = "" }
+WordHunterWoW_Dictionary_DE["gnollblutrobe"] = { word = "Gnollblutrobe", translation = "gnoll blood robe", note = "" }
+WordHunterWoW_Dictionary_DE["gnollbrechers"] = { word = "Gnollbrechers", translation = "gnollbreaker", note = "" }
+WordHunterWoW_Dictionary_DE["gnollfellhose"] = { word = "Gnollfellhose", translation = "gnoll skin pants", note = "" }
+WordHunterWoW_Dictionary_DE["gnollfesseln"] = { word = "Gnollfesseln", translation = "gnoll shackles", note = "" }
+WordHunterWoW_Dictionary_DE["gnollhaut-tunika"] = { word = "Gnollhaut-Tunika", translation = "gnollskin tunic", note = "" }
+WordHunterWoW_Dictionary_DE["gnollkriegsperlen"] = { word = "Gnollkriegsperlen", translation = "gnoll War Pearls", note = "" }
+WordHunterWoW_Dictionary_DE["gnolllederstiefel"] = { word = "Gnolllederstiefel", translation = "gnoll leather boots", note = "" }
+WordHunterWoW_Dictionary_DE["gnollzuchtmeisterpeitsche"] = { word = "Gnollzuchtmeisterpeitsche", translation = "gnoll Disciplinarian Whip", note = "" }
+WordHunterWoW_Dictionary_DE["gnomenschädel"] = { word = "Gnomenschädel", translation = "Gnome skull", note = "" }
+WordHunterWoW_Dictionary_DE["gnomeregan-bug"] = { word = "Gnomeregan-Bug", translation = "gnomeregan bug", note = "" }
+WordHunterWoW_Dictionary_DE["goazwärter"] = { word = "Goazwärter", translation = "goazguard", note = "" }
+WordHunterWoW_Dictionary_DE["gobbi"] = { word = "Gobbi", translation = "gobby", note = "" }
+WordHunterWoW_Dictionary_DE["goblin-apparat"] = { word = "Goblin-Apparat", translation = "Goblin device", note = "" }
+WordHunterWoW_Dictionary_DE["goblinfettlöser"] = { word = "Goblinfettlöser", translation = "Goblin degreaser", note = "" }
+WordHunterWoW_Dictionary_DE["goblingleiter"] = { word = "Goblingleiter", translation = "Goblin ladder", note = "" }
+WordHunterWoW_Dictionary_DE["goblinhammer"] = { word = "Goblinhammer", translation = "Goblin hammer", note = "" }
+WordHunterWoW_Dictionary_DE["goblinraketen"] = { word = "Goblinraketen", translation = "Goblin rockets", note = "" }
+WordHunterWoW_Dictionary_DE["goblinraketenstiefeln"] = { word = "Goblinraketenstiefeln", translation = "Goblin rocket boots", note = "" }
+WordHunterWoW_Dictionary_DE["goblinschocker"] = { word = "Goblinschocker", translation = "Goblin Shocker", note = "" }
+WordHunterWoW_Dictionary_DE["goblinspringmesser"] = { word = "Goblinspringmesser", translation = "Goblin switchblade", note = "" }
+WordHunterWoW_Dictionary_DE["goblintodesbombe"] = { word = "Goblintodesbombe", translation = "Goblin Death Bomb", note = "" }
+WordHunterWoW_Dictionary_DE["goblinüberbrückungskabeln"] = { word = "Goblinüberbrückungskabeln", translation = "Goblin jumper cables", note = "" }
+WordHunterWoW_Dictionary_DE["gobtrotter"] = { word = "Gobtrotter", translation = "Gobtrotter", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["goldader"] = { word = "Goldader", translation = "gold vein", note = "" }
+WordHunterWoW_Dictionary_DE["goldblock"] = { word = "Goldblock", translation = "gold block", note = "" }
+WordHunterWoW_Dictionary_DE["goldfarbene"] = { word = "Goldfarbene", translation = "gold colored ones", note = "" }
+WordHunterWoW_Dictionary_DE["goldgepanzert"] = { word = "Goldgepanzert", translation = "gold armored", note = "" }
+WordHunterWoW_Dictionary_DE["goldklumpen"] = { word = "Goldklumpen", translation = "gold nuggets", note = "" }
+WordHunterWoW_Dictionary_DE["goldküste"] = { word = "Goldküste", translation = "gold Coast", note = "" }
+WordHunterWoW_Dictionary_DE["goldpreis"] = { word = "Goldpreis", translation = "gold price", note = "" }
+WordHunterWoW_Dictionary_DE["goldsack"] = { word = "Goldsack", translation = "bag of gold", note = "" }
+WordHunterWoW_Dictionary_DE["golemaggs"] = { word = "Golemaggs", translation = "Golemagg's", note = "genitive of Golemagg" }
+WordHunterWoW_Dictionary_DE["golembeschützers"] = { word = "Golembeschützers", translation = "golem Protector", note = "" }
+WordHunterWoW_Dictionary_DE["golembrustschutz"] = { word = "Golembrustschutz", translation = "golem chest protector", note = "" }
+WordHunterWoW_Dictionary_DE["golemfaust"] = { word = "Golemfaust", translation = "golem Fist", note = "" }
+WordHunterWoW_Dictionary_DE["golemhandschutz"] = { word = "Golemhandschutz", translation = "golem handguard", note = "" }
+WordHunterWoW_Dictionary_DE["golemherz"] = { word = "Golemherz", translation = "golem heart", note = "" }
+WordHunterWoW_Dictionary_DE["golemherzstab"] = { word = "Golemherzstab", translation = "golem Heart Staff", note = "" }
+WordHunterWoW_Dictionary_DE["golemisofeder"] = { word = "Golemisofeder", translation = "golemiso feather", note = "" }
+WordHunterWoW_Dictionary_DE["golemsicht"] = { word = "Golemsicht", translation = "golem vision", note = "" }
+WordHunterWoW_Dictionary_DE["gordokoger"] = { word = "Gordokoger", translation = "gordocoger", note = "" }
+WordHunterWoW_Dictionary_DE["gorianisches"] = { word = "gorianisches", translation = "gorian", note = "" }
+WordHunterWoW_Dictionary_DE["gorillabots"] = { word = "Gorillabots", translation = "Gorillabot's", note = "genitive of Gorillabot" }
+WordHunterWoW_Dictionary_DE["grabendes"] = { word = "Grabendes", translation = "digging", note = "" }
+WordHunterWoW_Dictionary_DE["grabesläutens"] = { word = "Grabesläutens", translation = "grave ringing", note = "" }
+WordHunterWoW_Dictionary_DE["grabesschleier"] = { word = "Grabesschleier", translation = "grave veil", note = "" }
+WordHunterWoW_Dictionary_DE["grabesschöpfung"] = { word = "Grabesschöpfung", translation = "grave creation", note = "" }
+WordHunterWoW_Dictionary_DE["grabkrautblüte"] = { word = "Grabkrautblüte", translation = "graveweed flower", note = "" }
+WordHunterWoW_Dictionary_DE["grabräuberhandschuhe"] = { word = "Grabräuberhandschuhe", translation = "tomb Raider Gloves", note = "" }
+WordHunterWoW_Dictionary_DE["grabräubers"] = { word = "Grabräubers", translation = "grave robbers", note = "" }
+WordHunterWoW_Dictionary_DE["grabstachels"] = { word = "Grabstachels", translation = "grave spines", note = "" }
+WordHunterWoW_Dictionary_DE["grabtuch"] = { word = "Grabtuch", translation = "shroud", note = "" }
+WordHunterWoW_Dictionary_DE["grabwebers"] = { word = "Grabwebers", translation = "grave weavers", note = "" }
+WordHunterWoW_Dictionary_DE["grantelschnauzenschiesser"] = { word = "Grantelschnauzenschießer", translation = "grantel-snouted shooter", note = "" }
+WordHunterWoW_Dictionary_DE["grasschnitt"] = { word = "Grasschnitt", translation = "grass clippings", note = "" }
+WordHunterWoW_Dictionary_DE["grastöter"] = { word = "Grastöter", translation = "grass killer", note = "" }
+WordHunterWoW_Dictionary_DE["gratistränke"] = { word = "Gratistränke", translation = "free potions", note = "" }
+WordHunterWoW_Dictionary_DE["graunebelmesser"] = { word = "Graunebelmesser", translation = "gray fog meter", note = "" }
+WordHunterWoW_Dictionary_DE["graunebelstulpen"] = { word = "Graunebelstulpen", translation = "graymist Gauntlets", note = "" }
+WordHunterWoW_Dictionary_DE["graupelsturm"] = { word = "Graupelsturm", translation = "sleet storm", note = "" }
+WordHunterWoW_Dictionary_DE["grausamkeitsarmbinden"] = { word = "Grausamkeitsarmbinden", translation = "cruelty armbands", note = "" }
+WordHunterWoW_Dictionary_DE["grausamkeitsbeinkleider"] = { word = "Grausamkeitsbeinkleider", translation = "cruelty trousers", note = "" }
+WordHunterWoW_Dictionary_DE["grausamkeitsgewandung"] = { word = "Grausamkeitsgewandung", translation = "garb of Cruelty", note = "" }
+WordHunterWoW_Dictionary_DE["grausamkeitsgugel"] = { word = "Grausamkeitsgugel", translation = "cruelty Cowl", note = "" }
+WordHunterWoW_Dictionary_DE["grausamkeitshandschützer"] = { word = "Grausamkeitshandschützer", translation = "cruelty Handguards", note = "" }
+WordHunterWoW_Dictionary_DE["grausamkeitsmanschetten"] = { word = "Grausamkeitsmanschetten", translation = "cruelty Cuffs", note = "" }
+WordHunterWoW_Dictionary_DE["grauschuppenarmschienen"] = { word = "Grauschuppenarmschienen", translation = "greyscale Bracers", note = "" }
+WordHunterWoW_Dictionary_DE["graustein-schultern"] = { word = "Graustein-Schultern", translation = "greystone Shoulders", note = "" }
+WordHunterWoW_Dictionary_DE["gravitationsbomben"] = { word = "Gravitationsbomben", translation = "gravity bombs", note = "" }
+WordHunterWoW_Dictionary_DE["gravitationskraft"] = { word = "Gravitationskraft", translation = "gravitational force", note = "" }
+WordHunterWoW_Dictionary_DE["gravitationsschmettern"] = { word = "Gravitationsschmettern", translation = "gravity smash", note = "" }
+WordHunterWoW_Dictionary_DE["gravitationssprungbrett"] = { word = "Gravitationssprungbrett", translation = "gravity springboard", note = "" }
+WordHunterWoW_Dictionary_DE["gravitationstrichter"] = { word = "Gravitationstrichter", translation = "gravity funnel", note = "" }
+WordHunterWoW_Dictionary_DE["gravitationsverlust"] = { word = "Gravitationsverlust", translation = "gravitational loss", note = "" }
+WordHunterWoW_Dictionary_DE["greifbareren"] = { word = "greifbareren", translation = "more tangible", note = "" }
+WordHunterWoW_Dictionary_DE["greifenei"] = { word = "Greifenei", translation = "griffin egg", note = "" }
+WordHunterWoW_Dictionary_DE["greifenreitergerte"] = { word = "Greifenreitergerte", translation = "griffin riding crop", note = "" }
+WordHunterWoW_Dictionary_DE["greifhakenziel"] = { word = "Greifhakenziel", translation = "grappling hook target", note = "" }
+WordHunterWoW_Dictionary_DE["greifmichan"] = { word = "Greifmichan", translation = "attack me", note = "greif mich an; compound taunt name" }
+WordHunterWoW_Dictionary_DE["grenzenloser"] = { word = "Grenzenloser", translation = "boundless", note = "" }
+WordHunterWoW_Dictionary_DE["grenzenloses"] = { word = "Grenzenloses", translation = "limitless", note = "" }
+WordHunterWoW_Dictionary_DE["griffstabilisierer"] = { word = "Griffstabilisierer", translation = "grip stabilizer", note = "" }
+WordHunterWoW_Dictionary_DE["grimloks"] = { word = "Grimloks", translation = "Grimlok's", note = "genitive of Grimlok" }
+WordHunterWoW_Dictionary_DE["grimmgleises"] = { word = "Grimmgleises", translation = "grimmgleis", note = "" }
+WordHunterWoW_Dictionary_DE["grimmlingflitzers"] = { word = "Grimmlingflitzers", translation = "grimmling Speedsters", note = "" }
+WordHunterWoW_Dictionary_DE["grimmstichhandschuhe"] = { word = "Grimmstichhandschuhe", translation = "grim Stitch Gloves", note = "" }
+WordHunterWoW_Dictionary_DE["grimmstichhose"] = { word = "Grimmstichhose", translation = "grim Stitch Pants", note = "" }
+WordHunterWoW_Dictionary_DE["grimmstichschiftung"] = { word = "Grimmstichschiftung", translation = "grimm stitch spaulders", note = "" }
+WordHunterWoW_Dictionary_DE["grimmstichstiefel"] = { word = "Grimmstichstiefel", translation = "grimsting Boots", note = "" }
+WordHunterWoW_Dictionary_DE["grippeimpfungsengpass"] = { word = "Grippeimpfungsengpass", translation = "flu vaccine shortage", note = "" }
+WordHunterWoW_Dictionary_DE["grizzles"] = { word = "Grizzles", translation = "Grizzle's", note = "genitive of Grizzle" }
+WordHunterWoW_Dictionary_DE["grizzlyveteran"] = { word = "Grizzlyveteran", translation = "Grizzly veteran", note = "" }
+WordHunterWoW_Dictionary_DE["gronoks"] = { word = "Gronoks", translation = "Gronok's", note = "genitive of Gronok" }
+WordHunterWoW_Dictionary_DE["grossbeutejäger"] = { word = "Großbeutejäger", translation = "big prey hunter", note = "" }
+WordHunterWoW_Dictionary_DE["grossflankenschinder"] = { word = "Großflankenschinder", translation = "large flank flayer", note = "" }
+WordHunterWoW_Dictionary_DE["grossknechtpeitsche"] = { word = "Großknechtpeitsche", translation = "grand servant's whip", note = "" }
+WordHunterWoW_Dictionary_DE["grossmeisterkoch"] = { word = "Großmeisterkoch", translation = "grandmaster Chef", note = "" }
+WordHunterWoW_Dictionary_DE["grossschild"] = { word = "Großschild", translation = "great shield", note = "" }
+WordHunterWoW_Dictionary_DE["gruffs"] = { word = "Gruffs", translation = "Gruff's", note = "genitive of Gruff" }
+WordHunterWoW_Dictionary_DE["gruftlords"] = { word = "Gruftlords", translation = "tomb Lords", note = "" }
+WordHunterWoW_Dictionary_DE["gruftwandlerarmschienen"] = { word = "Gruftwandlerarmschienen", translation = "tombwalker Bracers", note = "" }
+WordHunterWoW_Dictionary_DE["gruklashs"] = { word = "Gruklashs", translation = "Gruklash's", note = "genitive of Gruklash" }
+WordHunterWoW_Dictionary_DE["grundwasser"] = { word = "Grundwasser", translation = "groundwater", note = "" }
+WordHunterWoW_Dictionary_DE["gruppensuche"] = { word = "Gruppensuche", translation = "group search", note = "" }
+WordHunterWoW_Dictionary_DE["gräuelbarts"] = { word = "Gräuelbarts", translation = "horrorbeards", note = "" }
+WordHunterWoW_Dictionary_DE["grösseninfo"] = { word = "Größeninfo", translation = "size info", note = "" }
+WordHunterWoW_Dictionary_DE["grössenskalierung"] = { word = "Größenskalierung", translation = "size scaling", note = "" }
+WordHunterWoW_Dictionary_DE["gründistelwaldes"] = { word = "Gründistelwaldes", translation = "green thistle forest", note = "" }
+WordHunterWoW_Dictionary_DE["grünhammer"] = { word = "Grünhammer", translation = "greenhammer", note = "" }
+WordHunterWoW_Dictionary_DE["grünhauts"] = { word = "Grünhauts", translation = "greenskin", note = "" }
+WordHunterWoW_Dictionary_DE["grünland"] = { word = "Grünland", translation = "grassland", note = "" }
+WordHunterWoW_Dictionary_DE["grünschnabels"] = { word = "Grünschnabels", translation = "greenhorns", note = "" }
+WordHunterWoW_Dictionary_DE["grünschuppensiegels"] = { word = "Grünschuppensiegels", translation = "greenscale seal", note = "" }
+WordHunterWoW_Dictionary_DE["gunstans"] = { word = "Gunstans", translation = "Gunstan's", note = "genitive of Gunstan" }
+WordHunterWoW_Dictionary_DE["gurubashiarena"] = { word = "Gurubashiarena", translation = "gurubashi Arena", note = "" }
+WordHunterWoW_Dictionary_DE["gutsherrengürtel"] = { word = "Gutsherrengürtel", translation = "landlord's belt", note = "" }
+WordHunterWoW_Dictionary_DE["gutsherrenhemd"] = { word = "Gutsherrenhemd", translation = "squire's shirt", note = "" }
+WordHunterWoW_Dictionary_DE["gutsherrenhose"] = { word = "Gutsherrenhose", translation = "squire's trousers", note = "" }
+WordHunterWoW_Dictionary_DE["gutsherrenstiefel"] = { word = "Gutsherrenstiefel", translation = "landlord's boots", note = "" }
+WordHunterWoW_Dictionary_DE["gyroskopisches"] = { word = "Gyroskopisches", translation = "gyroscopic", note = "" }
+WordHunterWoW_Dictionary_DE["gyrostabilisatoren"] = { word = "Gyrostabilisatoren", translation = "gyrostabilizers", note = "" }
+WordHunterWoW_Dictionary_DE["gyths"] = { word = "Gyths", translation = "Gyth's", note = "genitive of Gyth" }
+WordHunterWoW_Dictionary_DE["gängiges"] = { word = "Gängiges", translation = "common stuff", note = "" }
+WordHunterWoW_Dictionary_DE["gärbehälter"] = { word = "Gärbehälter", translation = "fermentation tank", note = "" }
+WordHunterWoW_Dictionary_DE["gönnern"] = { word = "Gönnern", translation = "patrons", note = "" }
+WordHunterWoW_Dictionary_DE["güldenes"] = { word = "Güldenes", translation = "gildenes", note = "" }
+WordHunterWoW_Dictionary_DE["gürtelsiegel"] = { word = "Gürtelsiegel", translation = "belt seal", note = "" }
+WordHunterWoW_Dictionary_DE["haaliens"] = { word = "Haaliens", translation = "Haalien's", note = "genitive of Haalien" }
+WordHunterWoW_Dictionary_DE["haarband"] = { word = "Haarband", translation = "hair band", note = "" }
+WordHunterWoW_Dictionary_DE["haarklammer"] = { word = "Haarklammer", translation = "hair clip", note = "" }
+WordHunterWoW_Dictionary_DE["habgierig"] = { word = "habgierig", translation = "greedy", note = "" }
+WordHunterWoW_Dictionary_DE["hadal-tyrann"] = { word = "Hadal-Tyrann", translation = "hadal tyrant", note = "" }
+WordHunterWoW_Dictionary_DE["haftgranate"] = { word = "Haftgranate", translation = "sticky grenade", note = "" }
+WordHunterWoW_Dictionary_DE["hagelriesenfäuste"] = { word = "Hagelriesenfäuste", translation = "hail giant fists", note = "" }
+WordHunterWoW_Dictionary_DE["hagelschufts"] = { word = "Hagelschufts", translation = "hailstorm", note = "" }
+WordHunterWoW_Dictionary_DE["haiangriff"] = { word = "Haiangriff", translation = "shark attack", note = "" }
+WordHunterWoW_Dictionary_DE["hainbuchenaxt"] = { word = "Hainbuchenaxt", translation = "hornbeam axe", note = "" }
+WordHunterWoW_Dictionary_DE["hainschufts"] = { word = "Hainschufts", translation = "grove villains", note = "" }
+WordHunterWoW_Dictionary_DE["hainschulterpolster"] = { word = "Hainschulterpolster", translation = "grove shoulder pads", note = "" }
+WordHunterWoW_Dictionary_DE["hainunterwerfers"] = { word = "Hainunterwerfers", translation = "grove subjugator", note = "" }
+WordHunterWoW_Dictionary_DE["hainwandler"] = { word = "Hainwandler", translation = "grovewalker", note = "" }
+WordHunterWoW_Dictionary_DE["hainwandlersaft"] = { word = "Hainwandlersaft", translation = "grove shifter sap", note = "" }
+WordHunterWoW_Dictionary_DE["haiverseuchte"] = { word = "Haiverseuchte", translation = "shark-infested", note = "" }
+WordHunterWoW_Dictionary_DE["hakenpfeilsalve"] = { word = "Hakenpfeilsalve", translation = "hook arrow volley", note = "" }
+WordHunterWoW_Dictionary_DE["hakenstoss"] = { word = "Hakenstoß", translation = "hook kick", note = "" }
+WordHunterWoW_Dictionary_DE["hakenzunge"] = { word = "Hakenzunge", translation = "hooked tongue", note = "" }
+WordHunterWoW_Dictionary_DE["hakkaricape"] = { word = "Hakkaricape", translation = "Hakkari cape", note = "" }
+WordHunterWoW_Dictionary_DE["hakkarigründe"] = { word = "Hakkarigründe", translation = "Hakkari grounds", note = "" }
+WordHunterWoW_Dictionary_DE["halaans"] = { word = "Halaans", translation = "Halaan's", note = "genitive of Halaan" }
+WordHunterWoW_Dictionary_DE["halbgefressene"] = { word = "Halbgefressene", translation = "half-eaten ones", note = "" }
+WordHunterWoW_Dictionary_DE["halbgöttin"] = { word = "Halbgöttin", translation = "demigoddess", note = "" }
+WordHunterWoW_Dictionary_DE["halbluxuriöses"] = { word = "halbluxuriöses", translation = "semi-luxurious", note = "" }
+WordHunterWoW_Dictionary_DE["halbwüchsigen"] = { word = "halbwüchsigen", translation = "adolescent", note = "" }
+WordHunterWoW_Dictionary_DE["halehs"] = { word = "Halehs", translation = "Haleh's", note = "genitive of Haleh" }
+WordHunterWoW_Dictionary_DE["halikors"] = { word = "Halikors", translation = "Halikor's", note = "genitive of Halikor" }
+WordHunterWoW_Dictionary_DE["halm"] = { word = "Halm", translation = "stalk; blade of grass", note = "" }
+WordHunterWoW_Dictionary_DE["halsabschneiders"] = { word = "Halsabschneiders", translation = "cutthroat", note = "" }
+WordHunterWoW_Dictionary_DE["halskettenvorlagen"] = { word = "Halskettenvorlagen", translation = "necklace templates", note = "" }
+WordHunterWoW_Dictionary_DE["halter"] = { word = "Halter", translation = "holder", note = "" }
+WordHunterWoW_Dictionary_DE["halycons"] = { word = "Halycons", translation = "Halycon's", note = "genitive of Halycon" }
+WordHunterWoW_Dictionary_DE["hamhocks"] = { word = "Hamhocks", translation = "Hamhock's", note = "genitive of Hamhock" }
+WordHunterWoW_Dictionary_DE["hammelkäule"] = { word = "Hammelkäule", translation = "leg of mutton", note = "" }
+WordHunterWoW_Dictionary_DE["hammerbräuschlag"] = { word = "Hammerbräuschlag", translation = "Hammerbrew strike", note = "" }
+WordHunterWoW_Dictionary_DE["hammerknochen"] = { word = "Hammerknochen", translation = "hammerbone", note = "" }
+WordHunterWoW_Dictionary_DE["hammerschmiedekunst"] = { word = "Hammerschmiedekunst", translation = "hammersmithing", note = "" }
+WordHunterWoW_Dictionary_DE["handarmbrust"] = { word = "Handarmbrust", translation = "hand crossbow", note = "" }
+WordHunterWoW_Dictionary_DE["handelsvertreter"] = { word = "Handelsvertreter", translation = "sales representative", note = "" }
+WordHunterWoW_Dictionary_DE["handgelenkbindungen"] = { word = "Handgelenkbindungen", translation = "wrist ties", note = "" }
+WordHunterWoW_Dictionary_DE["handgelenkssiegel"] = { word = "Handgelenkssiegel", translation = "wrist seal", note = "" }
+WordHunterWoW_Dictionary_DE["handgelenkstücken"] = { word = "Handgelenkstücken", translation = "wrist pieces", note = "" }
+WordHunterWoW_Dictionary_DE["handgeschnitzter"] = { word = "Handgeschnitzter", translation = "hand carved", note = "" }
+WordHunterWoW_Dictionary_DE["handgestickte"] = { word = "Handgestickte", translation = "hand embroidered", note = "" }
+WordHunterWoW_Dictionary_DE["handgewebter"] = { word = "handgewebter", translation = "handwoven", note = "" }
+WordHunterWoW_Dictionary_DE["handlichen"] = { word = "handlichen", translation = "handy", note = "" }
+WordHunterWoW_Dictionary_DE["handrüstung"] = { word = "Handrüstung", translation = "hand armor", note = "" }
+WordHunterWoW_Dictionary_DE["handsiegel"] = { word = "Handsiegel", translation = "hand seal", note = "" }
+WordHunterWoW_Dictionary_DE["handteile"] = { word = "Handteile", translation = "hand parts", note = "" }
+WordHunterWoW_Dictionary_DE["handwerkerexperten"] = { word = "Handwerkerexperten", translation = "expert craftsmen", note = "" }
+WordHunterWoW_Dictionary_DE["handwerkerfachmänner"] = { word = "Handwerkerfachmänner", translation = "craftsmen", note = "" }
+WordHunterWoW_Dictionary_DE["handwerkergesellen"] = { word = "Handwerkergesellen", translation = "journeymen", note = "" }
+WordHunterWoW_Dictionary_DE["handwerkerlehrlinge"] = { word = "Handwerkerlehrlinge", translation = "apprentice craftsmen", note = "" }
+WordHunterWoW_Dictionary_DE["handwerkernovizen"] = { word = "Handwerkernovizen", translation = "novice craftsmen", note = "" }
+WordHunterWoW_Dictionary_DE["handwerkerstufengegenständen"] = { word = "Handwerkerstufengegenständen", translation = "artisan level items", note = "" }
+WordHunterWoW_Dictionary_DE["handwerksringe"] = { word = "Handwerksringe", translation = "craft rings", note = "" }
+WordHunterWoW_Dictionary_DE["handwerksverfügungen"] = { word = "Handwerksverfügungen", translation = "craft orders", note = "" }
+WordHunterWoW_Dictionary_DE["handwerkswegweiserspielzeug"] = { word = "Handwerkswegweiserspielzeug", translation = "craft signpost toy", note = "" }
+WordHunterWoW_Dictionary_DE["haranirhabitus"] = { word = "Haranirhabitus", translation = "Haranir habitus", note = "" }
+WordHunterWoW_Dictionary_DE["haranirphiole"] = { word = "Haranirphiole", translation = "Haranir vial", note = "" }
+WordHunterWoW_Dictionary_DE["haranirphiolen"] = { word = "Haranirphiolen", translation = "Haranir vials", note = "" }
+WordHunterWoW_Dictionary_DE["harmonieblume"] = { word = "Harmonieblume", translation = "harmony flower", note = "" }
+WordHunterWoW_Dictionary_DE["haromms"] = { word = "Haromms", translation = "Haromm's", note = "genitive of Haromm" }
+WordHunterWoW_Dictionary_DE["harpyienamulett"] = { word = "Harpyienamulett", translation = "harpy amulet", note = "" }
+WordHunterWoW_Dictionary_DE["harpyienklauenring"] = { word = "Harpyienklauenring", translation = "harpy claw ring", note = "" }
+WordHunterWoW_Dictionary_DE["harpyienreifen"] = { word = "Harpyienreifen", translation = "harpy tires", note = "" }
+WordHunterWoW_Dictionary_DE["hartgekochte"] = { word = "Hartgekochte", translation = "hard-boiled", note = "" }
+WordHunterWoW_Dictionary_DE["hartgoldarmschienen"] = { word = "Hartgoldarmschienen", translation = "hard gold bracers", note = "" }
+WordHunterWoW_Dictionary_DE["hartgoldgamaschen"] = { word = "Hartgoldgamaschen", translation = "hard gold leggings", note = "" }
+WordHunterWoW_Dictionary_DE["hartgoldkappe"] = { word = "Hartgoldkappe", translation = "hard gold cap", note = "" }
+WordHunterWoW_Dictionary_DE["hartgoldkürass"] = { word = "Hartgoldkürass", translation = "hard gold cuirass", note = "" }
+WordHunterWoW_Dictionary_DE["hartgoldschulterstücke"] = { word = "Hartgoldschulterstücke", translation = "hard gold pauldrons", note = "" }
+WordHunterWoW_Dictionary_DE["hartgoldstiefel"] = { word = "Hartgoldstiefel", translation = "hard gold boots", note = "" }
+WordHunterWoW_Dictionary_DE["hartgoldstulpen"] = { word = "Hartgoldstulpen", translation = "hard gold gauntlets", note = "" }
+WordHunterWoW_Dictionary_DE["hasenbaus"] = { word = "Hasenbaus", translation = "rabbit hole", note = "" }
+WordHunterWoW_Dictionary_DE["hasenkadaver"] = { word = "Hasenkadaver", translation = "rabbit carcass", note = "" }
+WordHunterWoW_Dictionary_DE["hasskreischs"] = { word = "Hasskreischs", translation = "hate screech", note = "" }
+WordHunterWoW_Dictionary_DE["hassspalter"] = { word = "Hassspalter", translation = "hate splitter", note = "" }
+WordHunterWoW_Dictionary_DE["hastiger"] = { word = "hastiger", translation = "more hastily", note = "" }
+WordHunterWoW_Dictionary_DE["hauerklingenhellebarde"] = { word = "Hauerklingenhellebarde", translation = "tuskblade halberd", note = "" }
+WordHunterWoW_Dictionary_DE["hauerwickelgürtel"] = { word = "Hauerwickelgürtel", translation = "tusk Wrap Belt", note = "" }
+WordHunterWoW_Dictionary_DE["haupthand"] = { word = "Haupthand", translation = "main hand", note = "" }
+WordHunterWoW_Dictionary_DE["haupthandelswege"] = { word = "Haupthandelswege", translation = "main trade routes", note = "" }
+WordHunterWoW_Dictionary_DE["haustierglück"] = { word = "Haustierglück", translation = "pet happiness", note = "" }
+WordHunterWoW_Dictionary_DE["haustierraufbold"] = { word = "Haustierraufbold", translation = "pet brawler", note = "haustier (pet) + raufbold (brawler)" }
+WordHunterWoW_Dictionary_DE["haustierrauferei"] = { word = "Haustierrauferei", translation = "pet fight", note = "" }
+WordHunterWoW_Dictionary_DE["haustierschreck"] = { word = "Haustierschreck", translation = "pet fright", note = "" }
+WordHunterWoW_Dictionary_DE["haustiertauchen"] = { word = "Haustiertauchen", translation = "pet diving", note = "" }
+WordHunterWoW_Dictionary_DE["hautgeschundene"] = { word = "Hautgeschundene", translation = "skin damaged", note = "" }
+WordHunterWoW_Dictionary_DE["hautschinder"] = { word = "Hautschinder", translation = "skin flayer", note = "" }
+WordHunterWoW_Dictionary_DE["hautverbrennungen"] = { word = "Hautverbrennungen", translation = "skin burns", note = "" }
+WordHunterWoW_Dictionary_DE["hautversenger"] = { word = "Hautversenger", translation = "skin singer", note = "" }
+WordHunterWoW_Dictionary_DE["hauwegstarkbier"] = { word = "Hauwegstarkbier", translation = "homemade strong beer", note = "" }
+WordHunterWoW_Dictionary_DE["hearthbox"] = { word = "Hearthbox", translation = "Hearthbox", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["hechtsprung"] = { word = "Hechtsprung", translation = "pike jump", note = "" }
+WordHunterWoW_Dictionary_DE["heckenschützenzielfernrohr"] = { word = "Heckenschützenzielfernrohr", translation = "sniper scope", note = "" }
+WordHunterWoW_Dictionary_DE["heckenschützenzielfernrohrs"] = { word = "Heckenschützenzielfernrohrs", translation = "sniper rifle scope", note = "" }
+WordHunterWoW_Dictionary_DE["heftchen"] = { word = "Heftchen", translation = "booklets", note = "" }
+WordHunterWoW_Dictionary_DE["heilerstab"] = { word = "Heilerstab", translation = "healer's staff", note = "" }
+WordHunterWoW_Dictionary_DE["heiligkanalisierung"] = { word = "Heiligkanalisierung", translation = "holy Channeling", note = "" }
+WordHunterWoW_Dictionary_DE["heiligzauberschaden"] = { word = "Heiligzauberschaden", translation = "holy spell damage", note = "" }
+WordHunterWoW_Dictionary_DE["heilkugel"] = { word = "Heilkugel", translation = "healing ball", note = "" }
+WordHunterWoW_Dictionary_DE["heiltrance"] = { word = "Heiltrance", translation = "healing trance", note = "" }
+WordHunterWoW_Dictionary_DE["heilungskoeffizient"] = { word = "Heilungskoeffizient", translation = "healing coefficient", note = "" }
+WordHunterWoW_Dictionary_DE["heilungsstab"] = { word = "Heilungsstab", translation = "healing staff", note = "" }
+WordHunterWoW_Dictionary_DE["heilungswirkung"] = { word = "Heilungswirkung", translation = "healing effect", note = "" }
+WordHunterWoW_Dictionary_DE["heilzaubereffekte"] = { word = "Heilzaubereffekte", translation = "healing spell effects", note = "" }
+WordHunterWoW_Dictionary_DE["heks"] = { word = "Heks", translation = "Hek's", note = "genitive of Hek" }
+WordHunterWoW_Dictionary_DE["heldenruhm"] = { word = "Heldenruhm", translation = "hero glory", note = "" }
+WordHunterWoW_Dictionary_DE["hellbraunen"] = { word = "Hellbraunen", translation = "light browns", note = "" }
+WordHunterWoW_Dictionary_DE["hellscreams"] = { word = "Hellscreams", translation = "Hellscream's", note = "genitive of Hellscream" }
+WordHunterWoW_Dictionary_DE["helmes"] = { word = "Helmes", translation = "helmet", note = "" }
+WordHunterWoW_Dictionary_DE["helmspalter"] = { word = "Helmspalter", translation = "helm splitter", note = "" }
+WordHunterWoW_Dictionary_DE["hematos"] = { word = "Hematos", translation = "hematosus", note = "" }
+WordHunterWoW_Dictionary_DE["hemmender"] = { word = "Hemmender", translation = "more inhibitory", note = "" }
+WordHunterWoW_Dictionary_DE["hengstes"] = { word = "Hengstes", translation = "stallion", note = "" }
+WordHunterWoW_Dictionary_DE["henkermantel"] = { word = "Henkermantel", translation = "executioner's coat", note = "" }
+WordHunterWoW_Dictionary_DE["heraks"] = { word = "Heraks", translation = "Herak's", note = "genitive of Herak" }
+WordHunterWoW_Dictionary_DE["heranteleportieren"] = { word = "heranteleportieren", translation = "teleport in", note = "" }
+WordHunterWoW_Dictionary_DE["herausbrät"] = { word = "herausbrät", translation = "frying out", note = "" }
+WordHunterWoW_Dictionary_DE["herausforderungskriegsherren"] = { word = "Herausforderungskriegsherren", translation = "Challenge Warlords", note = "" }
+WordHunterWoW_Dictionary_DE["herausforderungsmeister"] = { word = "Herausforderungsmeister", translation = "Challenge Master", note = "" }
+WordHunterWoW_Dictionary_DE["herausforderungswertungen"] = { word = "Herausforderungswertungen", translation = "Challenge Ratings", note = "" }
+WordHunterWoW_Dictionary_DE["hereinbrechender"] = { word = "Hereinbrechender", translation = "invading", note = "" }
+WordHunterWoW_Dictionary_DE["heroisches"] = { word = "Heroisches", translation = "heroic", note = "" }
+WordHunterWoW_Dictionary_DE["herrschaftsketten"] = { word = "Herrschaftsketten", translation = "chains of domination", note = "" }
+WordHunterWoW_Dictionary_DE["herrschenden"] = { word = "herrschenden", translation = "ruling", note = "" }
+WordHunterWoW_Dictionary_DE["herstellungsboni"] = { word = "Herstellungsboni", translation = "crafting bonuses", note = "" }
+WordHunterWoW_Dictionary_DE["herstellungsmaterialien"] = { word = "Herstellungsmaterialien", translation = "manufacturing materials", note = "" }
+WordHunterWoW_Dictionary_DE["herstellungsreagenzien"] = { word = "Herstellungsreagenzien", translation = "manufacturing reagents", note = "" }
+WordHunterWoW_Dictionary_DE["herstellungswerkzeuge"] = { word = "Herstellungswerkzeuge", translation = "manufacturing tools", note = "" }
+WordHunterWoW_Dictionary_DE["herstellungszeit"] = { word = "Herstellungszeit", translation = "manufacturing time", note = "" }
+WordHunterWoW_Dictionary_DE["herunterstürzen"] = { word = "Herunterstürzen", translation = "falling down", note = "" }
+WordHunterWoW_Dictionary_DE["hervorblitzen"] = { word = "hervorblitzen", translation = "flash out", note = "" }
+WordHunterWoW_Dictionary_DE["hervorbrechende"] = { word = "hervorbrechende", translation = "erupting", note = "" }
+WordHunterWoW_Dictionary_DE["hervordringen"] = { word = "hervordringen", translation = "emerge", note = "" }
+WordHunterWoW_Dictionary_DE["hervorstechende"] = { word = "Hervorstechende", translation = "salient ones", note = "" }
+WordHunterWoW_Dictionary_DE["herzband"] = { word = "Herzband", translation = "heart ribbon", note = "" }
+WordHunterWoW_Dictionary_DE["herzfeuerstulpen"] = { word = "Herzfeuerstulpen", translation = "heartfire Gauntlets", note = "" }
+WordHunterWoW_Dictionary_DE["herzsuchender"] = { word = "Herzsuchender", translation = "heart seeker", note = "" }
+WordHunterWoW_Dictionary_DE["herzwundenbeinplatten"] = { word = "Herzwundenbeinplatten", translation = "heart wound legplates", note = "" }
+WordHunterWoW_Dictionary_DE["herzwundenbrustplatte"] = { word = "Herzwundenbrustplatte", translation = "heart Wound Breastplate", note = "" }
+WordHunterWoW_Dictionary_DE["herzwundengurt"] = { word = "Herzwundengurt", translation = "heart wound belt", note = "" }
+WordHunterWoW_Dictionary_DE["herzwundenhelm"] = { word = "Herzwundenhelm", translation = "heartwound Helmet", note = "" }
+WordHunterWoW_Dictionary_DE["herzwundensabatons"] = { word = "Herzwundensabatons", translation = "heart Wound Sabatons", note = "" }
+WordHunterWoW_Dictionary_DE["herzwundenschulterstücke"] = { word = "Herzwundenschulterstücke", translation = "heartwound Pauldrons", note = "" }
+WordHunterWoW_Dictionary_DE["herzwundenstulpen"] = { word = "Herzwundenstulpen", translation = "heart Wound Gauntlets", note = "" }
+WordHunterWoW_Dictionary_DE["herzwundenunterarmschienen"] = { word = "Herzwundenunterarmschienen", translation = "heart Wound Vambraces", note = "" }
+WordHunterWoW_Dictionary_DE["herübergeweht"] = { word = "herübergeweht", translation = "blown over", note = "" }
+WordHunterWoW_Dictionary_DE["heuerten"] = { word = "heuerten", translation = "hired", note = "" }
+WordHunterWoW_Dictionary_DE["heulbalgweste"] = { word = "Heulbalgweste", translation = "Howling Bellows Vest", note = "" }
+WordHunterWoW_Dictionary_DE["hexenbedrohung"] = { word = "Hexenbedrohung", translation = "witch threat", note = "" }
+WordHunterWoW_Dictionary_DE["hexengabe"] = { word = "Hexengabe", translation = "witch's gift", note = "" }
+WordHunterWoW_Dictionary_DE["hexenmeisterknochen"] = { word = "Hexenmeisterknochen", translation = "warlock Bones", note = "" }
+WordHunterWoW_Dictionary_DE["hexenmeisterlager"] = { word = "Hexenmeisterlager", translation = "warlock camp", note = "" }
+WordHunterWoW_Dictionary_DE["hexenmeisternovize"] = { word = "Hexenmeisternovize", translation = "novice Warlock", note = "" }
+WordHunterWoW_Dictionary_DE["hexenmeisterverkleidung"] = { word = "Hexenmeisterverkleidung", translation = "warlock disguise", note = "" }
+WordHunterWoW_Dictionary_DE["hexenmeisterzauber"] = { word = "Hexenmeisterzauber", translation = "warlock spells", note = "" }
+WordHunterWoW_Dictionary_DE["hexmaskenfamiliar"] = { word = "Hexmaskenfamiliar", translation = "hexmask family", note = "" }
+WordHunterWoW_Dictionary_DE["hexxs"] = { word = "Hexxs", translation = "Hexx's", note = "genitive of Hexx" }
+WordHunterWoW_Dictionary_DE["hilfe-anleitungen"] = { word = "Hilfe-Anleitungen", translation = "help guides", note = "" }
+WordHunterWoW_Dictionary_DE["hilfsmodul"] = { word = "Hilfsmodul", translation = "auxiliary module", note = "" }
+WordHunterWoW_Dictionary_DE["hillsbradmiliz"] = { word = "Hillsbradmiliz", translation = "Hillsbrad Militia", note = "" }
+WordHunterWoW_Dictionary_DE["himmelsakrobat"] = { word = "Himmelsakrobat", translation = "sky acrobat", note = "" }
+WordHunterWoW_Dictionary_DE["himmelsbeschuss"] = { word = "Himmelsbeschuss", translation = "sky Bombardment", note = "" }
+WordHunterWoW_Dictionary_DE["himmelscheddar"] = { word = "Himmelscheddar", translation = "sky cheddar", note = "" }
+WordHunterWoW_Dictionary_DE["himmelsehers"] = { word = "Himmelsehers", translation = "skyseer", note = "" }
+WordHunterWoW_Dictionary_DE["himmelsgeschmiedeten"] = { word = "himmelsgeschmiedeten", translation = "heaven-forged", note = "" }
+WordHunterWoW_Dictionary_DE["himmelsgeschmiedeter"] = { word = "himmelsgeschmiedeter", translation = "heavenforged", note = "" }
+WordHunterWoW_Dictionary_DE["himmelsgeschmiedetes"] = { word = "himmelsgeschmiedetes", translation = "heaven-forged", note = "" }
+WordHunterWoW_Dictionary_DE["himmelshüpfer"] = { word = "Himmelshüpfer", translation = "skyhopper", note = "" }
+WordHunterWoW_Dictionary_DE["himmelsjägers"] = { word = "Himmelsjägers", translation = "sky hunters", note = "" }
+WordHunterWoW_Dictionary_DE["himmelskettengürtel"] = { word = "Himmelskettengürtel", translation = "sky Chain Belt", note = "" }
+WordHunterWoW_Dictionary_DE["himmelsschauergewänder"] = { word = "Himmelsschauergewänder", translation = "skyshow Robes", note = "" }
+WordHunterWoW_Dictionary_DE["himmelsschiffes"] = { word = "Himmelsschiffes", translation = "celestial ship", note = "" }
+WordHunterWoW_Dictionary_DE["himmelsseglerschiffe"] = { word = "Himmelsseglerschiffe", translation = "sky sailing ships", note = "" }
+WordHunterWoW_Dictionary_DE["himmelsseidenhandgelenksschützer"] = { word = "Himmelsseidenhandgelenksschützer", translation = "skysilk wristguards", note = "" }
+WordHunterWoW_Dictionary_DE["himmelsstecherspeer"] = { word = "Himmelsstecherspeer", translation = "skystealer Spear", note = "" }
+WordHunterWoW_Dictionary_DE["himmelsstrahl"] = { word = "Himmelsstrahl", translation = "sky Ray", note = "" }
+WordHunterWoW_Dictionary_DE["himmelsströme"] = { word = "Himmelsströme", translation = "heavenly streams", note = "" }
+WordHunterWoW_Dictionary_DE["himmelssturz"] = { word = "Himmelssturz", translation = "skyfall", note = "" }
+WordHunterWoW_Dictionary_DE["himmelswindschreiter"] = { word = "Himmelswindschreiter", translation = "skywind Strider", note = "" }
+WordHunterWoW_Dictionary_DE["himmelswächters"] = { word = "Himmelswächters", translation = "sky Guardian", note = "" }
+WordHunterWoW_Dictionary_DE["himmelszorn"] = { word = "Himmelszorn", translation = "heaven's Wrath", note = "" }
+WordHunterWoW_Dictionary_DE["himmelversengers"] = { word = "Himmelversengers", translation = "himmelsengers", note = "" }
+WordHunterWoW_Dictionary_DE["himmlisch"] = { word = "himmlisch", translation = "heavenly", note = "" }
+WordHunterWoW_Dictionary_DE["hinabspringen"] = { word = "Hinabspringen", translation = "jump down", note = "" }
+WordHunterWoW_Dictionary_DE["hinausschreiten"] = { word = "hinausschreiten", translation = "step out", note = "" }
+WordHunterWoW_Dictionary_DE["hinausteleportieren"] = { word = "hinausteleportieren", translation = "teleport out", note = "" }
+WordHunterWoW_Dictionary_DE["hingabesignet"] = { word = "Hingabesignet", translation = "devotion signet", note = "" }
+WordHunterWoW_Dictionary_DE["hinrichtungsaufschub"] = { word = "Hinrichtungsaufschub", translation = "stay of execution", note = "" }
+WordHunterWoW_Dictionary_DE["hinterkopfschlag"] = { word = "Hinterkopfschlag", translation = "back of the head punch", note = "" }
+WordHunterWoW_Dictionary_DE["hinterzimmerbollwerk"] = { word = "Hinterzimmerbollwerk", translation = "backroom bulwark", note = "" }
+WordHunterWoW_Dictionary_DE["hinweishappen"] = { word = "Hinweishappen", translation = "clue bite", note = "" }
+WordHunterWoW_Dictionary_DE["hippogryphenbalgstiefel"] = { word = "Hippogryphenbalgstiefel", translation = "hippogryph Hide Boots", note = "" }
+WordHunterWoW_Dictionary_DE["hippogryphenbeschützer"] = { word = "Hippogryphenbeschützer", translation = "hippogryph protector", note = "" }
+WordHunterWoW_Dictionary_DE["hippogryphendaunen"] = { word = "Hippogryphendaunen", translation = "hippogryph down", note = "" }
+WordHunterWoW_Dictionary_DE["hippogryphendaunengamaschen"] = { word = "Hippogryphendaunengamaschen", translation = "hippogryph down leggings", note = "" }
+WordHunterWoW_Dictionary_DE["hippogryphenflankenstück"] = { word = "Hippogryphenflankenstück", translation = "hippogryph flank piece", note = "" }
+WordHunterWoW_Dictionary_DE["hippogryphenmatriarchin"] = { word = "Hippogryphenmatriarchin", translation = "hippogryph matriarch", note = "" }
+WordHunterWoW_Dictionary_DE["hippogryphenschikane"] = { word = "Hippogryphenschikane", translation = "hippogryph harassment", note = "" }
+WordHunterWoW_Dictionary_DE["hirschadlerbär"] = { word = "Hirschadlerbär", translation = "deer eagle bear", note = "" }
+WordHunterWoW_Dictionary_DE["hirschbalgarmschützer"] = { word = "Hirschbalgarmschützer", translation = "deer skin guards", note = "" }
+WordHunterWoW_Dictionary_DE["hirschbalggamaschen"] = { word = "Hirschbalggamaschen", translation = "deer hide leggings", note = "" }
+WordHunterWoW_Dictionary_DE["hirschbalgtuch"] = { word = "Hirschbalgtuch", translation = "deer hide cloth", note = "" }
+WordHunterWoW_Dictionary_DE["hirschfellhose"] = { word = "Hirschfellhose", translation = "deer skin trousers", note = "" }
+WordHunterWoW_Dictionary_DE["hirschfrikadelle"] = { word = "Hirschfrikadelle", translation = "venison meatball", note = "" }
+WordHunterWoW_Dictionary_DE["hirschlords"] = { word = "Hirschlords", translation = "deer Lords", note = "" }
+WordHunterWoW_Dictionary_DE["hirschpaket"] = { word = "Hirschpaket", translation = "deer package", note = "" }
+WordHunterWoW_Dictionary_DE["hirschsteak"] = { word = "Hirschsteak", translation = "venison steak", note = "" }
+WordHunterWoW_Dictionary_DE["hitzestrahlung"] = { word = "Hitzestrahlung", translation = "heat radiation", note = "" }
+WordHunterWoW_Dictionary_DE["hitzwelle"] = { word = "Hitzwelle", translation = "heat wave", note = "" }
+WordHunterWoW_Dictionary_DE["ho-zen-stil"] = { word = "Ho-zen-Stil", translation = "hozen style", note = "" }
+WordHunterWoW_Dictionary_DE["hochfederarmreif"] = { word = "Hochfederarmreif", translation = "High feather bangle", note = "" }
+WordHunterWoW_Dictionary_DE["hochgeborenenerinnerungskristall"] = { word = "Hochgeborenenerinnerungskristall", translation = "highborne Memory Crystal", note = "" }
+WordHunterWoW_Dictionary_DE["hochgeborenenforschungstafel"] = { word = "Hochgeborenenforschungstafel", translation = "highborne Research Board", note = "" }
+WordHunterWoW_Dictionary_DE["hochgeborenenschatzes"] = { word = "Hochgeborenenschatzes", translation = "highborne Treasure", note = "" }
+WordHunterWoW_Dictionary_DE["hochgeschätzter"] = { word = "hochgeschätzter", translation = "highly valued", note = "" }
+WordHunterWoW_Dictionary_DE["hochgiftiger"] = { word = "Hochgiftiger", translation = "highly toxic", note = "" }
+WordHunterWoW_Dictionary_DE["hochklerikers"] = { word = "Hochklerikers", translation = "high cleric", note = "" }
+WordHunterWoW_Dictionary_DE["hochlandbanditen"] = { word = "Hochlandbanditen", translation = "highland bandits", note = "" }
+WordHunterWoW_Dictionary_DE["hochlanddamm"] = { word = "Hochlanddamm", translation = "highland Dam", note = "" }
+WordHunterWoW_Dictionary_DE["hochlandtoxin"] = { word = "Hochlandtoxin", translation = "highland Toxin", note = "" }
+WordHunterWoW_Dictionary_DE["hochlandverteidigers"] = { word = "Hochlandverteidigers", translation = "highland Defenders", note = "" }
+WordHunterWoW_Dictionary_DE["hochleistungsthermoscanner"] = { word = "Hochleistungsthermoscanner", translation = "High performance thermal scanner", note = "" }
+WordHunterWoW_Dictionary_DE["hochländer"] = { word = "Hochländer", translation = "highlanders", note = "" }
+WordHunterWoW_Dictionary_DE["hochländerin"] = { word = "Hochländerin", translation = "highlander", note = "" }
+WordHunterWoW_Dictionary_DE["hochwürgen"] = { word = "Hochwürgen", translation = "choking up", note = "" }
+WordHunterWoW_Dictionary_DE["hochälteste"] = { word = "Hochälteste", translation = "High Elders", note = "" }
+WordHunterWoW_Dictionary_DE["hoher-orden-blick"] = { word = "Hoher-Orden-Blick", translation = "High Order Look", note = "" }
+WordHunterWoW_Dictionary_DE["holderwildhosen"] = { word = "Holderwildhosen", translation = "holder game trousers", note = "" }
+WordHunterWoW_Dictionary_DE["holderwildkordel"] = { word = "Holderwildkordel", translation = "holder wild cord", note = "" }
+WordHunterWoW_Dictionary_DE["hollees"] = { word = "Hollees", translation = "Hollee's", note = "genitive of Hollee" }
+WordHunterWoW_Dictionary_DE["holobrillen"] = { word = "Holobrillen", translation = "holoboggles", note = "" }
+WordHunterWoW_Dictionary_DE["hologrammifizieren"] = { word = "Hologrammifizieren", translation = "hologramify", note = "" }
+WordHunterWoW_Dictionary_DE["holzarbeiters"] = { word = "Holzarbeiters", translation = "woodworker", note = "" }
+WordHunterWoW_Dictionary_DE["holzexplosion"] = { word = "Holzexplosion", translation = "wood explosion", note = "" }
+WordHunterWoW_Dictionary_DE["holzrohr"] = { word = "Holzrohr", translation = "wooden pipe", note = "" }
+WordHunterWoW_Dictionary_DE["holzschlepper"] = { word = "Holzschlepper", translation = "log tractor", note = "" }
+WordHunterWoW_Dictionary_DE["holzschlundfurbolgs"] = { word = "Holzschlundfurbolgs", translation = "timbermaw Furbolgs", note = "" }
+WordHunterWoW_Dictionary_DE["holzschnitzereiwaren"] = { word = "Holzschnitzereiwaren", translation = "wood carving goods", note = "" }
+WordHunterWoW_Dictionary_DE["holzstuhl"] = { word = "Holzstuhl", translation = "wooden chair", note = "" }
+WordHunterWoW_Dictionary_DE["holzturm"] = { word = "Holzturm", translation = "wooden tower", note = "" }
+WordHunterWoW_Dictionary_DE["holzturmschild"] = { word = "Holzturmschild", translation = "wooden tower sign", note = "" }
+WordHunterWoW_Dictionary_DE["hopfling"] = { word = "Hopfling", translation = "hopling", note = "from hopfen/hüpfen (hop) + -ling" }
+WordHunterWoW_Dictionary_DE["hordefraktionen"] = { word = "Hordefraktionen", translation = "Horde factions", note = "" }
+WordHunterWoW_Dictionary_DE["hordelore"] = { word = "Hordelore", translation = "Horde minecart", note = "false friend: German Lore means minecart, not lore" }
+WordHunterWoW_Dictionary_DE["hordeoperationen"] = { word = "Hordeoperationen", translation = "Horde operations", note = "" }
+WordHunterWoW_Dictionary_DE["hordewappenfragment"] = { word = "Hordewappenfragment", translation = "Horde coat of arms fragment", note = "" }
+WordHunterWoW_Dictionary_DE["horizontal"] = { word = "horizontal", translation = "horizontal", note = "" }
+WordHunterWoW_Dictionary_DE["hornhalskette"] = { word = "Hornhalskette", translation = "horn necklace", note = "" }
+WordHunterWoW_Dictionary_DE["horterfuss"] = { word = "Horterfuß", translation = "hoarder's foot", note = "" }
+WordHunterWoW_Dictionary_DE["hortraffer"] = { word = "Hortraffer", translation = "hoardraffer", note = "" }
+WordHunterWoW_Dictionary_DE["hortweben"] = { word = "Hortweben", translation = "hoard weaving", note = "" }
+WordHunterWoW_Dictionary_DE["hotte"] = { word = "Hotte", translation = "Hotte", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["howins"] = { word = "Howins", translation = "Howin's", note = "genitive of Howin" }
+WordHunterWoW_Dictionary_DE["hrathas"] = { word = "Hrathas", translation = "Hratha's", note = "genitive of Hratha" }
+WordHunterWoW_Dictionary_DE["hufförmiges"] = { word = "Hufförmiges", translation = "hoof-shaped", note = "" }
+WordHunterWoW_Dictionary_DE["huftaschenklinge"] = { word = "Huftaschenklinge", translation = "hoof pocket blade", note = "" }
+WordHunterWoW_Dictionary_DE["huhurans"] = { word = "Huhurans", translation = "Huhuran's", note = "genitive of Huhuran" }
+WordHunterWoW_Dictionary_DE["hukkus"] = { word = "Hukkus", translation = "Hukku's", note = "genitive of Hukku" }
+WordHunterWoW_Dictionary_DE["huldigend"] = { word = "huldigend", translation = "homage", note = "" }
+WordHunterWoW_Dictionary_DE["humanoidenkämpfer"] = { word = "Humanoidenkämpfer", translation = "humanoid fighters", note = "" }
+WordHunterWoW_Dictionary_DE["hundchen"] = { word = "Hundchen", translation = "pooch", note = "" }
+WordHunterWoW_Dictionary_DE["hundemeisterbumerang"] = { word = "Hundemeisterbumerang", translation = "dog master boomerang", note = "" }
+WordHunterWoW_Dictionary_DE["hupen"] = { word = "Hupen", translation = "honk", note = "" }
+WordHunterWoW_Dictionary_DE["hurleys"] = { word = "Hurleys", translation = "Hurley's", note = "genitive of Hurley" }
+WordHunterWoW_Dictionary_DE["huschers"] = { word = "Huschers", translation = "Huscher's", note = "genitive of Huscher" }
+WordHunterWoW_Dictionary_DE["hydralederbeinlinge"] = { word = "Hydralederbeinlinge", translation = "hydra leather leg warmers", note = "" }
+WordHunterWoW_Dictionary_DE["hydrastoss"] = { word = "Hydrastoß", translation = "hydra Strike", note = "" }
+WordHunterWoW_Dictionary_DE["hydrokanone"] = { word = "Hydrokanone", translation = "hydro cannon", note = "" }
+WordHunterWoW_Dictionary_DE["hydrolanze"] = { word = "Hydrolanze", translation = "hydrolance", note = "" }
+WordHunterWoW_Dictionary_DE["hydroling"] = { word = "Hydroling", translation = "hydroling", note = "" }
+WordHunterWoW_Dictionary_DE["hydross"] = { word = "Hydross", translation = "Hydros's", note = "genitive of Hydros" }
+WordHunterWoW_Dictionary_DE["hyjalbeeren"] = { word = "Hyjalbeeren", translation = "hyjalberries", note = "" }
+WordHunterWoW_Dictionary_DE["hyjaleintopf"] = { word = "Hyjaleintopf", translation = "hyja stew", note = "" }
+WordHunterWoW_Dictionary_DE["hyjalgeschwindigkeit"] = { word = "Hyjalgeschwindigkeit", translation = "hyjal speed", note = "" }
+WordHunterWoW_Dictionary_DE["hyjalkrater"] = { word = "Hyjalkrater", translation = "hyjal crater", note = "" }
+WordHunterWoW_Dictionary_DE["hyjalnektar"] = { word = "Hyjalnektar", translation = "hyjal nectar", note = "" }
+WordHunterWoW_Dictionary_DE["hyjalstinktier"] = { word = "Hyjalstinktier", translation = "hyjal skunk", note = "" }
+WordHunterWoW_Dictionary_DE["hyjaltransporters"] = { word = "Hyjaltransporters", translation = "Hyjaltransporter's", note = "genitive of Hyjaltransporter" }
+WordHunterWoW_Dictionary_DE["hyper-scharfschützengewehr"] = { word = "Hyper-Scharfschützengewehr", translation = "hyper sniper rifle", note = "" }
+WordHunterWoW_Dictionary_DE["hyperlegierungs-endoskelett"] = { word = "Hyperlegierungs-Endoskelett", translation = "hyperalloy endoskeleton", note = "" }
+WordHunterWoW_Dictionary_DE["hyperlichtschock"] = { word = "Hyperlichtschock", translation = "hyperlight shock", note = "" }
+WordHunterWoW_Dictionary_DE["hyperorganischer"] = { word = "Hyperorganischer", translation = "hyperorganic", note = "" }
+WordHunterWoW_Dictionary_DE["hyänenhauthelm"] = { word = "Hyänenhauthelm", translation = "hyena skin helmet", note = "" }
+WordHunterWoW_Dictionary_DE["häme"] = { word = "Häme", translation = "malice", note = "" }
+WordHunterWoW_Dictionary_DE["häschenaura"] = { word = "Häschenaura", translation = "bunny aura", note = "" }
+WordHunterWoW_Dictionary_DE["häschers"] = { word = "Häschers", translation = "henchman's; bailiff's", note = "genitive of Häscher (catcher/bailiff)" }
+WordHunterWoW_Dictionary_DE["häutungsversuch"] = { word = "Häutungsversuch", translation = "molting attempt", note = "" }
+WordHunterWoW_Dictionary_DE["höchstmenge"] = { word = "Höchstmenge", translation = "maximum quantity", note = "" }
+WordHunterWoW_Dictionary_DE["höchstwertung"] = { word = "Höchstwertung", translation = "top rating", note = "" }
+WordHunterWoW_Dictionary_DE["höcker"] = { word = "Höcker", translation = "hump", note = "" }
+WordHunterWoW_Dictionary_DE["höherwertige"] = { word = "höherwertige", translation = "higher quality", note = "" }
+WordHunterWoW_Dictionary_DE["höhlenbewohners"] = { word = "Höhlenbewohners", translation = "cave dweller", note = "" }
+WordHunterWoW_Dictionary_DE["höhlenchampions"] = { word = "Höhlenchampions", translation = "cave Champions", note = "" }
+WordHunterWoW_Dictionary_DE["höhlengräbers"] = { word = "Höhlengräbers", translation = "cave tombs", note = "" }
+WordHunterWoW_Dictionary_DE["höhlenkäferteile"] = { word = "Höhlenkäferteile", translation = "cave beetle parts", note = "" }
+WordHunterWoW_Dictionary_DE["höhlentauchen"] = { word = "Höhlentauchen", translation = "cave diving", note = "" }
+WordHunterWoW_Dictionary_DE["höhlenwächters"] = { word = "Höhlenwächters", translation = "cave Guardian", note = "" }
+WordHunterWoW_Dictionary_DE["höllenfeuerbombe"] = { word = "Höllenfeuerbombe", translation = "Hellfire bomb", note = "" }
+WordHunterWoW_Dictionary_DE["höllenfeuerschuss"] = { word = "Höllenfeuerschuss", translation = "Hellfire shot", note = "" }
+WordHunterWoW_Dictionary_DE["höllenstahlfragment"] = { word = "Höllenstahlfragment", translation = "hellsteel Fragment", note = "" }
+WordHunterWoW_Dictionary_DE["höllenwirkers"] = { word = "Höllenwirkers", translation = "hellweaver", note = "" }
+WordHunterWoW_Dictionary_DE["hüftrüstung"] = { word = "Hüftrüstung", translation = "hip armor", note = "" }
+WordHunterWoW_Dictionary_DE["hühnerparade"] = { word = "Hühnerparade", translation = "chicken parade", note = "" }
+WordHunterWoW_Dictionary_DE["hüpfender"] = { word = "Hüpfender", translation = "bouncy", note = "" }
+WordHunterWoW_Dictionary_DE["hütete"] = { word = "hütete", translation = "guarded", note = "" }
+WordHunterWoW_Dictionary_DE["iceblood-friedhof"] = { word = "Iceblood-Friedhof", translation = "iceblood Cemetery", note = "" }
+WordHunterWoW_Dictionary_DE["icewingpass"] = { word = "Icewingpass", translation = "icewing Pass", note = "" }
+WordHunterWoW_Dictionary_DE["icoke-einlösehändler"] = { word = "iCoke-Einlösehändler", translation = "iCoke Redemption Merchant", note = "" }
+WordHunterWoW_Dictionary_DE["idiotie"] = { word = "Idiotie", translation = "idiocy", note = "" }
+WordHunterWoW_Dictionary_DE["idlewindsee"] = { word = "Idlewindsee", translation = "idlewind Lake", note = "" }
+WordHunterWoW_Dictionary_DE["idyll"] = { word = "Idyll", translation = "idyll", note = "" }
+WordHunterWoW_Dictionary_DE["iglgamaschen"] = { word = "Iglgamaschen", translation = "igl leggings", note = "" }
+WordHunterWoW_Dictionary_DE["ilifars"] = { word = "Ilifars", translation = "Ilifar's", note = "genitive of Ilifar" }
+WordHunterWoW_Dictionary_DE["illegaler"] = { word = "illegaler", translation = "more illegal", note = "" }
+WordHunterWoW_Dictionary_DE["illusionsgütern"] = { word = "Illusionsgütern", translation = "illusion goods", note = "" }
+WordHunterWoW_Dictionary_DE["illusionsspiegel"] = { word = "Illusionsspiegel", translation = "illusion mirror", note = "" }
+WordHunterWoW_Dictionary_DE["illusionswirbel"] = { word = "Illusionswirbel", translation = "illusion vortex", note = "" }
+WordHunterWoW_Dictionary_DE["illustrierte"] = { word = "illustrierte", translation = "illustrated", note = "" }
+WordHunterWoW_Dictionary_DE["immerfrostprobe"] = { word = "Immerfrostprobe", translation = "everfrost test", note = "" }
+WordHunterWoW_Dictionary_DE["immersanginnovationen"] = { word = "Immersanginnovationen", translation = "always singing innovations", note = "" }
+WordHunterWoW_Dictionary_DE["immerwährender"] = { word = "immerwährender", translation = "more everlasting", note = "" }
+WordHunterWoW_Dictionary_DE["improvisiertes"] = { word = "Improvisiertes", translation = "improvised", note = "" }
+WordHunterWoW_Dictionary_DE["inaktivität"] = { word = "Inaktivität", translation = "inactivity", note = "" }
+WordHunterWoW_Dictionary_DE["indaris"] = { word = "Indaris", translation = "indiris", note = "" }
+WordHunterWoW_Dictionary_DE["indigener"] = { word = "indigener", translation = "indigenous", note = "" }
+WordHunterWoW_Dictionary_DE["individualität"] = { word = "Individualität", translation = "individuality", note = "" }
+WordHunterWoW_Dictionary_DE["indoktrinierten"] = { word = "Indoktrinierten", translation = "indoctrinated", note = "" }
+WordHunterWoW_Dictionary_DE["induktion"] = { word = "Induktion", translation = "induction", note = "" }
+WordHunterWoW_Dictionary_DE["industriebedarfsvorräte"] = { word = "Industriebedarfsvorräte", translation = "industrial supplies supplies", note = "" }
+WordHunterWoW_Dictionary_DE["infernokartensetschachtel"] = { word = "Infernokartensetschachtel", translation = "inferno card set box", note = "" }
+WordHunterWoW_Dictionary_DE["infernospucke"] = { word = "Infernospucke", translation = "inferno spit", note = "" }
+WordHunterWoW_Dictionary_DE["infoanzeige"] = { word = "Infoanzeige", translation = "info display", note = "" }
+WordHunterWoW_Dictionary_DE["infusionsleine"] = { word = "Infusionsleine", translation = "IV line", note = "" }
+WordHunterWoW_Dictionary_DE["infusionspylonen"] = { word = "Infusionspylonen", translation = "infusion pylons", note = "" }
+WordHunterWoW_Dictionary_DE["ingenieruskunst"] = { word = "Ingenieruskunst", translation = "engineering art", note = "" }
+WordHunterWoW_Dictionary_DE["ingenieurskunstbauplänen"] = { word = "Ingenieurskunstbauplänen", translation = "engineering schematics", note = "dative plural of Ingenieurskunstbauplan" }
+WordHunterWoW_Dictionary_DE["ingenieurskunstschemata"] = { word = "Ingenieurskunstschemata", translation = "engineering schemes", note = "" }
+WordHunterWoW_Dictionary_DE["ingenieurskunstschild"] = { word = "Ingenieurskunstschild", translation = "engineering art shield", note = "" }
+WordHunterWoW_Dictionary_DE["ingenieurskünsten"] = { word = "Ingenieurskünsten", translation = "engineering skills", note = "" }
+WordHunterWoW_Dictionary_DE["ingenieurswaren"] = { word = "Ingenieurswaren", translation = "engineering goods", note = "" }
+WordHunterWoW_Dictionary_DE["inigos"] = { word = "Inigos", translation = "Inigo's", note = "genitive of Inigo" }
+WordHunterWoW_Dictionary_DE["inschriftenfertigkeit"] = { word = "Inschriftenfertigkeit", translation = "inscription skill", note = "" }
+WordHunterWoW_Dictionary_DE["inschriftenkundeabhandlung"] = { word = "Inschriftenkundeabhandlung", translation = "inscription treatise", note = "" }
+WordHunterWoW_Dictionary_DE["inschriftenkundeangeboten"] = { word = "Inschriftenkundeangeboten", translation = "inscription offerings", note = "" }
+WordHunterWoW_Dictionary_DE["inschriftenkundeanleitungen"] = { word = "Inschriftenkundeanleitungen", translation = "inscription techniques", note = "" }
+WordHunterWoW_Dictionary_DE["inschriftenkundeausrüstung"] = { word = "Inschriftenkundeausrüstung", translation = "inscription equipment", note = "" }
+WordHunterWoW_Dictionary_DE["inschriftenkundeberufsausrüstung"] = { word = "Inschriftenkundeberufsausrüstung", translation = "inscription profession equipment", note = "" }
+WordHunterWoW_Dictionary_DE["inschriftenkundefederkielen"] = { word = "Inschriftenkundefederkielen", translation = "inscription quills", note = "" }
+WordHunterWoW_Dictionary_DE["inschriftenkundehandwerks"] = { word = "Inschriftenkundehandwerks", translation = "inscription crafts", note = "" }
+WordHunterWoW_Dictionary_DE["inschriftenkundereagenzien"] = { word = "Inschriftenkundereagenzien", translation = "inscription reagents", note = "" }
+WordHunterWoW_Dictionary_DE["inschriftenkunderezepten"] = { word = "Inschriftenkunderezepten", translation = "inscription recipes", note = "" }
+WordHunterWoW_Dictionary_DE["inschriftenkundewaren"] = { word = "Inschriftenkundewaren", translation = "inscription goods", note = "" }
+WordHunterWoW_Dictionary_DE["inschriftenwerkzeugen"] = { word = "Inschriftenwerkzeugen", translation = "inscription tools", note = "" }
+WordHunterWoW_Dictionary_DE["insektenpanzer"] = { word = "Insektenpanzer", translation = "insect shell", note = "" }
+WordHunterWoW_Dictionary_DE["insektoiden"] = { word = "insektoiden", translation = "insectoids", note = "" }
+WordHunterWoW_Dictionary_DE["inselbehüters"] = { word = "Inselbehüters", translation = "island guardian", note = "" }
+WordHunterWoW_Dictionary_DE["inselheimat"] = { word = "Inselheimat", translation = "island home", note = "" }
+WordHunterWoW_Dictionary_DE["inselstaat"] = { word = "Inselstaat", translation = "island nation", note = "" }
+WordHunterWoW_Dictionary_DE["inspirierter"] = { word = "Inspirierter", translation = "more inspired", note = "" }
+WordHunterWoW_Dictionary_DE["inspirierterer"] = { word = "inspirierterer", translation = "more inspired", note = "" }
+WordHunterWoW_Dictionary_DE["interdimensionaler"] = { word = "interdimensionaler", translation = "more interdimensional", note = "" }
+WordHunterWoW_Dictionary_DE["introquest"] = { word = "Introquest", translation = "intro quest", note = "" }
+WordHunterWoW_Dictionary_DE["inversionskugel"] = { word = "Inversionskugel", translation = "inversion sphere", note = "" }
+WordHunterWoW_Dictionary_DE["iodac"] = { word = "Iodac", translation = "Iodac", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["ionisierter"] = { word = "ionisierter", translation = "ionized", note = "" }
+WordHunterWoW_Dictionary_DE["ionisierung"] = { word = "Ionisierung", translation = "ionization", note = "" }
+WordHunterWoW_Dictionary_DE["iras"] = { word = "Iras", translation = "Ira's", note = "genitive of Ira" }
+WordHunterWoW_Dictionary_DE["irdenenrüstung"] = { word = "Irdenenrüstung", translation = "Earthen armor", note = "" }
+WordHunterWoW_Dictionary_DE["ironayas"] = { word = "Ironayas", translation = "Ironaya's", note = "genitive of Ironaya" }
+WordHunterWoW_Dictionary_DE["ironband-pulver-genehmigung"] = { word = "Ironband-Pulver-Genehmigung", translation = "ironband powder approval", note = "" }
+WordHunterWoW_Dictionary_DE["ironclad-gefängnis"] = { word = "Ironclad-Gefängnis", translation = "ironclad prison", note = "" }
+WordHunterWoW_Dictionary_DE["ironcladbucht"] = { word = "Ironcladbucht", translation = "ironclad Bay", note = "" }
+WordHunterWoW_Dictionary_DE["ironforge-luftgewehrs"] = { word = "Ironforge-Luftgewehrs", translation = "Ironforge air rifle", note = "" }
+WordHunterWoW_Dictionary_DE["ironforgekettenschulterstücke"] = { word = "Ironforgekettenschulterstücke", translation = "Ironforge Chain Pauldrons", note = "" }
+WordHunterWoW_Dictionary_DE["isofedern"] = { word = "Isofedern", translation = "isosprings", note = "" }
+WordHunterWoW_Dictionary_DE["ixthars"] = { word = "Ixthars", translation = "Ixthar's", note = "genitive of Ixthar" }
+WordHunterWoW_Dictionary_DE["jademirschuppenschild"] = { word = "Jademirschuppenschild", translation = "jademir Scale Shield", note = "" }
+WordHunterWoW_Dictionary_DE["jagdbelohnungen"] = { word = "Jagdbelohnungen", translation = "hunting rewards", note = "" }
+WordHunterWoW_Dictionary_DE["jagdschiftung"] = { word = "Jagdschiftung", translation = "hunting Spaulders", note = "" }
+WordHunterWoW_Dictionary_DE["jagdsiegeln"] = { word = "Jagdsiegeln", translation = "hunting seals", note = "" }
+WordHunterWoW_Dictionary_DE["jagdsprung"] = { word = "Jagdsprung", translation = "hunting jump", note = "" }
+WordHunterWoW_Dictionary_DE["jagdtasche"] = { word = "Jagdtasche", translation = "hunting bag", note = "" }
+WordHunterWoW_Dictionary_DE["jagdzielfernrohr"] = { word = "Jagdzielfernrohr", translation = "hunting rifle scope", note = "" }
+WordHunterWoW_Dictionary_DE["jamesons"] = { word = "Jamesons", translation = "jameson", note = "" }
+WordHunterWoW_Dictionary_DE["jariens"] = { word = "Jariens", translation = "Jarien's", note = "genitive of Jarien" }
+WordHunterWoW_Dictionary_DE["jarkals"] = { word = "Jarkals", translation = "Jarkal's", note = "genitive of Jarkal" }
+WordHunterWoW_Dictionary_DE["jasons"] = { word = "Jasons", translation = "Jason's", note = "" }
+WordHunterWoW_Dictionary_DE["jenneas"] = { word = "Jenneas", translation = "Jennea's", note = "genitive of Jennea" }
+WordHunterWoW_Dictionary_DE["jeremans"] = { word = "Jeremans", translation = "Jereman's", note = "genitive of Jereman" }
+WordHunterWoW_Dictionary_DE["jhordys"] = { word = "Jhordys", translation = "Jhordy's", note = "genitive of Jhordy" }
+WordHunterWoW_Dictionary_DE["jockey"] = { word = "Jockey", translation = "jockey", note = "" }
+WordHunterWoW_Dictionary_DE["jom-joms"] = { word = "Jom-Joms", translation = "yom-yoms", note = "" }
+WordHunterWoW_Dictionary_DE["jorells"] = { word = "Jorells", translation = "Jorell's", note = "genitive of Jorell" }
+WordHunterWoW_Dictionary_DE["jorins"] = { word = "Jorins", translation = "Jorin's", note = "genitive of Jorin" }
+WordHunterWoW_Dictionary_DE["julies"] = { word = "Julies", translation = "Julie's", note = "genitive of Julie" }
+WordHunterWoW_Dictionary_DE["jungfernschmerz"] = { word = "Jungfernschmerz", translation = "maidenache", note = "" }
+WordHunterWoW_Dictionary_DE["jungspunds"] = { word = "Jungspunds", translation = "youngsters", note = "" }
+WordHunterWoW_Dictionary_DE["juniors"] = { word = "Juniors", translation = "Junior's", note = "genitive of Junior" }
+WordHunterWoW_Dictionary_DE["jute"] = { word = "Jute", translation = "jute", note = "" }
+WordHunterWoW_Dictionary_DE["juwelenschliffvorlagen"] = { word = "Juwelenschliffvorlagen", translation = "jewelcrafting designs", note = "" }
+WordHunterWoW_Dictionary_DE["juwelierskunstmeissel"] = { word = "Juwelierskunstmeißel", translation = "jeweler's chisel", note = "" }
+WordHunterWoW_Dictionary_DE["juwelierskunstwaren"] = { word = "Juwelierskunstwaren", translation = "jewelcrafting goods", note = "" }
+WordHunterWoW_Dictionary_DE["juwelierssymbole"] = { word = "Juwelierssymbole", translation = "jeweler symbols", note = "" }
+WordHunterWoW_Dictionary_DE["juwelierswerkzeugen"] = { word = "Juwelierswerkzeugen", translation = "jeweler's tools", note = "" }
+WordHunterWoW_Dictionary_DE["jägerbedarf"] = { word = "Jägerbedarf", translation = "hunter supplies", note = "" }
+WordHunterWoW_Dictionary_DE["jägerfähigkeiten"] = { word = "Jägerfähigkeiten", translation = "hunter Skills", note = "" }
+WordHunterWoW_Dictionary_DE["kablamm"] = { word = "Kablamm", translation = "kalamm", note = "" }
+WordHunterWoW_Dictionary_DE["kaiju"] = { word = "Kaiju", translation = "kaiju", note = "" }
+WordHunterWoW_Dictionary_DE["kaiserliches"] = { word = "kaiserliches", translation = "imperial", note = "" }
+WordHunterWoW_Dictionary_DE["kaja'cola-träger"] = { word = "Kaja'Cola-Träger", translation = "Kaja'Cola carrier", note = "" }
+WordHunterWoW_Dictionary_DE["kaja'mitermächtigung"] = { word = "Kaja'mitermächtigung", translation = "kaja'coauthorization", note = "" }
+WordHunterWoW_Dictionary_DE["kajal"] = { word = "Kajal", translation = "kajal", note = "" }
+WordHunterWoW_Dictionary_DE["kaktusfeige"] = { word = "Kaktusfeige", translation = "prickly pear", note = "" }
+WordHunterWoW_Dictionary_DE["kaldorei-muster"] = { word = "Kaldorei-Muster", translation = "kaldorei pattern", note = "" }
+WordHunterWoW_Dictionary_DE["kaleidoskop"] = { word = "Kaleidoskop", translation = "kaleidoscope", note = "" }
+WordHunterWoW_Dictionary_DE["kalimdorrennenkomplettist"] = { word = "Kalimdorrennenkomplettist", translation = "Kalimdor Race Completist", note = "" }
+WordHunterWoW_Dictionary_DE["kaltflammensäbel"] = { word = "Kaltflammensäbel", translation = "cold Flame Saber", note = "" }
+WordHunterWoW_Dictionary_DE["kaltmetallschutz"] = { word = "Kaltmetallschutz", translation = "cold metal protection", note = "" }
+WordHunterWoW_Dictionary_DE["kameramodus"] = { word = "Kameramodus", translation = "camera mode", note = "" }
+WordHunterWoW_Dictionary_DE["kampfaktionen"] = { word = "Kampfaktionen", translation = "combat actions", note = "" }
+WordHunterWoW_Dictionary_DE["kampfanalysen"] = { word = "Kampfanalysen", translation = "combat analysis", note = "" }
+WordHunterWoW_Dictionary_DE["kampfassistent"] = { word = "Kampfassistent", translation = "combat assistant", note = "" }
+WordHunterWoW_Dictionary_DE["kampfausrüstungswaren"] = { word = "Kampfausrüstungswaren", translation = "combat equipment goods", note = "" }
+WordHunterWoW_Dictionary_DE["kampfende"] = { word = "Kampfende", translation = "end of fight", note = "" }
+WordHunterWoW_Dictionary_DE["kampffisch"] = { word = "Kampffisch", translation = "betta fish", note = "" }
+WordHunterWoW_Dictionary_DE["kampfgeborene"] = { word = "Kampfgeborene", translation = "battleborn", note = "" }
+WordHunterWoW_Dictionary_DE["kampfgeborenes"] = { word = "Kampfgeborenes", translation = "battleborn", note = "" }
+WordHunterWoW_Dictionary_DE["kampfgebrüll"] = { word = "Kampfgebrüll", translation = "battle roar", note = "" }
+WordHunterWoW_Dictionary_DE["kampfgedächtnis"] = { word = "Kampfgedächtnis", translation = "battle memory", note = "" }
+WordHunterWoW_Dictionary_DE["kampfgeschmiedeter"] = { word = "Kampfgeschmiedeter", translation = "battleforged", note = "" }
+WordHunterWoW_Dictionary_DE["kampfgildensaison"] = { word = "Kampfgildensaison", translation = "fighting Guild Season", note = "" }
+WordHunterWoW_Dictionary_DE["kampfgildentrank"] = { word = "Kampfgildentrank", translation = "battle Guild Potion", note = "" }
+WordHunterWoW_Dictionary_DE["kampfhandlungen"] = { word = "Kampfhandlungen", translation = "combat operations", note = "" }
+WordHunterWoW_Dictionary_DE["kampfkettenrundschild"] = { word = "Kampfkettenrundschild", translation = "battle chain round shield", note = "" }
+WordHunterWoW_Dictionary_DE["kampfkettenschild"] = { word = "Kampfkettenschild", translation = "battle chain shield", note = "" }
+WordHunterWoW_Dictionary_DE["kampfkettenschulterstücke"] = { word = "Kampfkettenschulterstücke", translation = "combat chain pauldrons", note = "" }
+WordHunterWoW_Dictionary_DE["kampfschiftung"] = { word = "Kampfschiftung", translation = "combat armor", note = "" }
+WordHunterWoW_Dictionary_DE["kampfschnauber"] = { word = "Kampfschnauber", translation = "battle Snout", note = "" }
+WordHunterWoW_Dictionary_DE["kampfstimmschlüssel"] = { word = "Kampfstimmschlüssel", translation = "combat tuning key", note = "" }
+WordHunterWoW_Dictionary_DE["kampfstulpen"] = { word = "Kampfstulpen", translation = "combat gauntlets", note = "" }
+WordHunterWoW_Dictionary_DE["kampfzauberstäbe"] = { word = "Kampfzauberstäbe", translation = "battle wands", note = "" }
+WordHunterWoW_Dictionary_DE["kampfzauberstäben"] = { word = "Kampfzauberstäben", translation = "battle wands", note = "" }
+WordHunterWoW_Dictionary_DE["kampfzerschlissen"] = { word = "Kampfzerschlissen", translation = "battle-torn", note = "" }
+WordHunterWoW_Dictionary_DE["kamuros"] = { word = "Kamuros", translation = "Kamuro's", note = "genitive of Kamuro" }
+WordHunterWoW_Dictionary_DE["kanais"] = { word = "Kanais", translation = "Kanai's", note = "genitive of Kanai" }
+WordHunterWoW_Dictionary_DE["kanalisationsausgangsrohr"] = { word = "Kanalisationsausgangsrohr", translation = "sewer outlet pipe", note = "" }
+WordHunterWoW_Dictionary_DE["kanalisationsschlüssel"] = { word = "Kanalisationsschlüssel", translation = "sewer key", note = "" }
+WordHunterWoW_Dictionary_DE["kanalisiertes"] = { word = "kanalisiertes", translation = "channeled", note = "" }
+WordHunterWoW_Dictionary_DE["kanalisierungskristall"] = { word = "Kanalisierungskristall", translation = "channeling Crystal", note = "" }
+WordHunterWoW_Dictionary_DE["kanalisierungskugel"] = { word = "Kanalisierungskugel", translation = "channeling Orb", note = "" }
+WordHunterWoW_Dictionary_DE["kannibalisiert"] = { word = "Kannibalisiert", translation = "cannibalized", note = "" }
+WordHunterWoW_Dictionary_DE["kanonade"] = { word = "Kanonade", translation = "cannonade", note = "" }
+WordHunterWoW_Dictionary_DE["kanonenkugelsalve"] = { word = "Kanonenkugelsalve", translation = "cannonball volley", note = "" }
+WordHunterWoW_Dictionary_DE["kanoniers"] = { word = "Kanoniers", translation = "gunners", note = "" }
+WordHunterWoW_Dictionary_DE["kapelan"] = { word = "Kapelan", translation = "capelin", note = "" }
+WordHunterWoW_Dictionary_DE["kapitänstitel"] = { word = "Kapitänstitel", translation = "captain title", note = "" }
+WordHunterWoW_Dictionary_DE["kaplans"] = { word = "Kaplans", translation = "chaplains", note = "" }
+WordHunterWoW_Dictionary_DE["kapselpfleger"] = { word = "Kapselpfleger", translation = "capsule keeper", note = "" }
+WordHunterWoW_Dictionary_DE["kargras"] = { word = "Kargras", translation = "kargrass", note = "" }
+WordHunterWoW_Dictionary_DE["karottensalat"] = { word = "Karottensalat", translation = "carrot salad", note = "" }
+WordHunterWoW_Dictionary_DE["kartellanführerin"] = { word = "Kartellanführerin", translation = "cartel leader", note = "" }
+WordHunterWoW_Dictionary_DE["kartenbündeln"] = { word = "Kartenbündeln", translation = "card bundles", note = "" }
+WordHunterWoW_Dictionary_DE["kartografierset"] = { word = "Kartografierset", translation = "mapping set", note = "" }
+WordHunterWoW_Dictionary_DE["kartografische"] = { word = "kartografische", translation = "cartographic", note = "" }
+WordHunterWoW_Dictionary_DE["kartätschenschuss"] = { word = "Kartätschenschuss", translation = "grape shot", note = "" }
+WordHunterWoW_Dictionary_DE["kaskadierender"] = { word = "Kaskadierender", translation = "cascading", note = "" }
+WordHunterWoW_Dictionary_DE["kaskadierendes"] = { word = "Kaskadierendes", translation = "cascading", note = "" }
+WordHunterWoW_Dictionary_DE["kataklysmisch"] = { word = "kataklysmisch", translation = "cataclysmic", note = "" }
+WordHunterWoW_Dictionary_DE["kataklysmischer"] = { word = "Kataklysmischer", translation = "cataclysmic mixer", note = "" }
+WordHunterWoW_Dictionary_DE["kataklysmus-schlachtzüglers"] = { word = "Kataklysmus-Schlachtzüglers", translation = "Cataclysm Raider", note = "" }
+WordHunterWoW_Dictionary_DE["katakombenumhang"] = { word = "Katakombenumhang", translation = "catacomb cloak", note = "" }
+WordHunterWoW_Dictionary_DE["katalysieren"] = { word = "katalysieren", translation = "catalyze", note = "" }
+WordHunterWoW_Dictionary_DE["katapultdrachen"] = { word = "Katapultdrachen", translation = "catapult kite", note = "" }
+WordHunterWoW_Dictionary_DE["katerinas"] = { word = "Katerinas", translation = "Katerina's", note = "" }
+WordHunterWoW_Dictionary_DE["kattunschulterpolster"] = { word = "Kattunschulterpolster", translation = "calico shoulder pads", note = "" }
+WordHunterWoW_Dictionary_DE["katzenaugentrunk"] = { word = "Katzenaugentrunk", translation = "cat's Eye Potion", note = "" }
+WordHunterWoW_Dictionary_DE["katzenbeherrschung"] = { word = "Katzenbeherrschung", translation = "cat domination", note = "" }
+WordHunterWoW_Dictionary_DE["katzenfamiliar"] = { word = "Katzenfamiliar", translation = "cat family", note = "" }
+WordHunterWoW_Dictionary_DE["katzenfamiliars"] = { word = "Katzenfamiliars", translation = "cat families", note = "" }
+WordHunterWoW_Dictionary_DE["katzengeistes"] = { word = "Katzengeistes", translation = "cat spirit", note = "" }
+WordHunterWoW_Dictionary_DE["katzenlady"] = { word = "Katzenlady", translation = "cat Lady", note = "" }
+WordHunterWoW_Dictionary_DE["katzentatze"] = { word = "Katzentatze", translation = "cat's paw", note = "" }
+WordHunterWoW_Dictionary_DE["kauls"] = { word = "Kauls", translation = "Kaul's", note = "genitive of Kaul" }
+WordHunterWoW_Dictionary_DE["kauterisierender"] = { word = "Kauterisierender", translation = "cauterizing", note = "" }
+WordHunterWoW_Dictionary_DE["kauterisierendes"] = { word = "Kauterisierendes", translation = "cauterizing", note = "" }
+WordHunterWoW_Dictionary_DE["kaylaenas"] = { word = "Kaylaenas", translation = "Kaylaena's", note = "genitive of Kaylaena" }
+WordHunterWoW_Dictionary_DE["kaysers"] = { word = "Kaysers", translation = "Kayser's", note = "genitive of Kayser" }
+WordHunterWoW_Dictionary_DE["kazons"] = { word = "Kazons", translation = "Kazon's", note = "genitive of Kazon" }
+WordHunterWoW_Dictionary_DE["keldaras"] = { word = "Keldaras", translation = "Keldara's", note = "genitive of Keldara" }
+WordHunterWoW_Dictionary_DE["kenatas"] = { word = "Kenatas", translation = "Kenata's", note = "genitive of Kenata" }
+WordHunterWoW_Dictionary_DE["keramikkrug"] = { word = "Keramikkrug", translation = "ceramic jug", note = "" }
+WordHunterWoW_Dictionary_DE["kerkermeisterkette"] = { word = "Kerkermeisterkette", translation = "jailer's Chain", note = "" }
+WordHunterWoW_Dictionary_DE["kernanzapfer"] = { word = "Kernanzapfer", translation = "core tapper", note = "" }
+WordHunterWoW_Dictionary_DE["kernfunkendetonation"] = { word = "Kernfunkendetonation", translation = "nuclear spark detonation", note = "" }
+WordHunterWoW_Dictionary_DE["kernfunkenpfählung"] = { word = "Kernfunkenpfählung", translation = "nuclear spark piles", note = "" }
+WordHunterWoW_Dictionary_DE["kernlogik"] = { word = "Kernlogik", translation = "core logic", note = "" }
+WordHunterWoW_Dictionary_DE["kernwegvorstoss"] = { word = "Kernwegvorstoß", translation = "core route advance", note = "" }
+WordHunterWoW_Dictionary_DE["kerzenbrand"] = { word = "Kerzenbrand", translation = "candle burning", note = "" }
+WordHunterWoW_Dictionary_DE["kerzenflamme"] = { word = "Kerzenflamme", translation = "candle flame", note = "" }
+WordHunterWoW_Dictionary_DE["kettenarmbinden"] = { word = "Kettenarmbinden", translation = "chain bracelets", note = "" }
+WordHunterWoW_Dictionary_DE["kettenpanzerschiftung"] = { word = "Kettenpanzerschiftung", translation = "chain mail spaulders", note = "" }
+WordHunterWoW_Dictionary_DE["kettenpanzerschulterstücke"] = { word = "Kettenpanzerschulterstücke", translation = "chain mail pauldrons", note = "" }
+WordHunterWoW_Dictionary_DE["kettenpanzerstulpen"] = { word = "Kettenpanzerstulpen", translation = "chain mail gauntlets", note = "" }
+WordHunterWoW_Dictionary_DE["kettenrüstungsmuster"] = { word = "Kettenrüstungsmuster", translation = "chain armor pattern", note = "" }
+WordHunterWoW_Dictionary_DE["kettenschmettern"] = { word = "Kettenschmettern", translation = "chain smash", note = "" }
+WordHunterWoW_Dictionary_DE["kettenschulterrüstung"] = { word = "Kettenschulterrüstung", translation = "mail shoulder armor", note = "" }
+WordHunterWoW_Dictionary_DE["kettenschulterrüstungen"] = { word = "Kettenschulterrüstungen", translation = "chain shoulder armor", note = "" }
+WordHunterWoW_Dictionary_DE["kettenstiefeln"] = { word = "Kettenstiefeln", translation = "mail boots", note = "" }
+WordHunterWoW_Dictionary_DE["kettenstrahl"] = { word = "Kettenstrahl", translation = "chain beam", note = "" }
+WordHunterWoW_Dictionary_DE["kettenverbindung"] = { word = "Kettenverbindung", translation = "chain connection", note = "" }
+WordHunterWoW_Dictionary_DE["kettenzug"] = { word = "Kettenzug", translation = "chain hoist", note = "" }
+WordHunterWoW_Dictionary_DE["kharons"] = { word = "Kharons", translation = "Kharon's", note = "genitive of Kharon" }
+WordHunterWoW_Dictionary_DE["khaz-algar-safari"] = { word = "Khaz-Algar-Safari", translation = "Khaz Algar Safari", note = "" }
+WordHunterWoW_Dictionary_DE["kicken"] = { word = "kicken", translation = "kick", note = "" }
+WordHunterWoW_Dictionary_DE["kiefernnadeln"] = { word = "Kiefernnadeln", translation = "pine needles", note = "" }
+WordHunterWoW_Dictionary_DE["kiefernzapfenharz"] = { word = "Kiefernzapfenharz", translation = "pine cone resin", note = "" }
+WordHunterWoW_Dictionary_DE["kielholers"] = { word = "Kielholers", translation = "keelhauler", note = "" }
+WordHunterWoW_Dictionary_DE["kielwasserspritzer"] = { word = "Kielwasserspritzer", translation = "wake splashes", note = "" }
+WordHunterWoW_Dictionary_DE["kilgars"] = { word = "Kilgars", translation = "Kilgar's", note = "genitive of Kilgar" }
+WordHunterWoW_Dictionary_DE["kindertagen"] = { word = "Kindertagen", translation = "childhood", note = "" }
+WordHunterWoW_Dictionary_DE["kindskönig"] = { word = "Kindskönig", translation = "child King", note = "" }
+WordHunterWoW_Dictionary_DE["kinelorys"] = { word = "Kinelorys", translation = "Kinelory's", note = "genitive of Kinelory" }
+WordHunterWoW_Dictionary_DE["kinetischer"] = { word = "Kinetischer", translation = "kinetic", note = "" }
+WordHunterWoW_Dictionary_DE["kirchendieners"] = { word = "Kirchendieners", translation = "church minister", note = "" }
+WordHunterWoW_Dictionary_DE["kissenrolle"] = { word = "Kissenrolle", translation = "pillow roll", note = "" }
+WordHunterWoW_Dictionary_DE["klaffendes"] = { word = "Klaffendes", translation = "gaping", note = "" }
+WordHunterWoW_Dictionary_DE["klageliedhandschuhe"] = { word = "Klageliedhandschuhe", translation = "dirge Gloves", note = "" }
+WordHunterWoW_Dictionary_DE["klammerer"] = { word = "Klammerer", translation = "stapler", note = "" }
+WordHunterWoW_Dictionary_DE["klapperkordel"] = { word = "Klapperkordel", translation = "rattle cord", note = "" }
+WordHunterWoW_Dictionary_DE["klapperpanzers"] = { word = "Klapperpanzers", translation = "rattle tank", note = "" }
+WordHunterWoW_Dictionary_DE["kettenbeinrüstung"] = { word = "Kettenbeinrüstung", translation = "chain leg armor", note = "" }
+WordHunterWoW_Dictionary_DE["kettenbeinrüstungen"] = { word = "Kettenbeinrüstungen", translation = "chain leg armor", note = "" }
+WordHunterWoW_Dictionary_DE["kettenbrecher"] = { word = "Kettenbrecher", translation = "chain breaker", note = "" }
+WordHunterWoW_Dictionary_DE["kettenbrief"] = { word = "Kettenbrief", translation = "chain letter", note = "" }
+WordHunterWoW_Dictionary_DE["kettenbrillen"] = { word = "Kettenbrillen", translation = "chain goggles", note = "" }
+WordHunterWoW_Dictionary_DE["kettenbrustrüstung"] = { word = "Kettenbrustrüstung", translation = "mail chest armor", note = "kette = mail armor in WoW" }
+WordHunterWoW_Dictionary_DE["kettenbrustrüstungen"] = { word = "Kettenbrustrüstungen", translation = "chainmail armor", note = "" }
+WordHunterWoW_Dictionary_DE["kettenbrustschutz"] = { word = "Kettenbrustschutz", translation = "chain chest protector", note = "" }
+WordHunterWoW_Dictionary_DE["kettenfussschützer"] = { word = "Kettenfußschützer", translation = "chain foot guards", note = "" }
+WordHunterWoW_Dictionary_DE["kettengriff"] = { word = "Kettengriff", translation = "chain handle", note = "" }
+WordHunterWoW_Dictionary_DE["kettengurten"] = { word = "Kettengurten", translation = "chain straps", note = "" }
+WordHunterWoW_Dictionary_DE["kettenhandgelenkschutz"] = { word = "Kettenhandgelenkschutz", translation = "chain wrist guard", note = "" }
+WordHunterWoW_Dictionary_DE["kettenhandgelenksrüstung"] = { word = "Kettenhandgelenksrüstung", translation = "mail wrist armor", note = "" }
+WordHunterWoW_Dictionary_DE["kettenhandgelenksrüstungen"] = { word = "Kettenhandgelenksrüstungen", translation = "chain wrist armor", note = "" }
+WordHunterWoW_Dictionary_DE["kettenhandgelenksschutz"] = { word = "Kettenhandgelenksschutz", translation = "chain wrist guard", note = "" }
+WordHunterWoW_Dictionary_DE["kettenhandschuhen"] = { word = "Kettenhandschuhen", translation = "mail gloves", note = "" }
+WordHunterWoW_Dictionary_DE["kettenhauben"] = { word = "Kettenhauben", translation = "chain hoods", note = "" }
+WordHunterWoW_Dictionary_DE["kettenhelmkappe"] = { word = "Kettenhelmkappe", translation = "chain helmet cap", note = "" }
+WordHunterWoW_Dictionary_DE["kettenhosen"] = { word = "Kettenhosen", translation = "chain trousers", note = "" }
+WordHunterWoW_Dictionary_DE["kettenkapuze"] = { word = "Kettenkapuze", translation = "chain hood", note = "" }
+WordHunterWoW_Dictionary_DE["kettenkopfrüstung"] = { word = "Kettenkopfrüstung", translation = "chainhead armor", note = "" }
+WordHunterWoW_Dictionary_DE["kettenkopfstück"] = { word = "Kettenkopfstück", translation = "chain headpiece", note = "" }
+WordHunterWoW_Dictionary_DE["kettenpanzerarmschützer"] = { word = "Kettenpanzerarmschützer", translation = "chain mail armguards", note = "" }
+WordHunterWoW_Dictionary_DE["kettenpanzerbeinschützer"] = { word = "Kettenpanzerbeinschützer", translation = "chainmail legguards", note = "" }
+WordHunterWoW_Dictionary_DE["kettenpanzerbrustplatte"] = { word = "Kettenpanzerbrustplatte", translation = "chain mail breastplate", note = "" }
+WordHunterWoW_Dictionary_DE["kettenpanzergamaschen"] = { word = "Kettenpanzergamaschen", translation = "chain mail leggings", note = "" }
+WordHunterWoW_Dictionary_DE["kettenpanzergurt"] = { word = "Kettenpanzergurt", translation = "chain armor belt", note = "" }
+WordHunterWoW_Dictionary_DE["kettenpanzerhalsberge"] = { word = "Kettenpanzerhalsberge", translation = "chainmail hauberk", note = "" }
+WordHunterWoW_Dictionary_DE["kettenpanzerhandschutz"] = { word = "Kettenpanzerhandschutz", translation = "chain mail handguards", note = "" }
+WordHunterWoW_Dictionary_DE["kettenpanzerhelm"] = { word = "Kettenpanzerhelm", translation = "chain mail helmet", note = "" }
+WordHunterWoW_Dictionary_DE["klarblickgewehr"] = { word = "Klarblickgewehr", translation = "clear sight rifle", note = "" }
+WordHunterWoW_Dictionary_DE["klassenbasierten"] = { word = "klassenbasierten", translation = "class based", note = "" }
+WordHunterWoW_Dictionary_DE["klassenspezifische"] = { word = "klassenspezifische", translation = "class-specific", note = "" }
+WordHunterWoW_Dictionary_DE["klassenstufe"] = { word = "Klassenstufe", translation = "grade level", note = "" }
+WordHunterWoW_Dictionary_DE["klassentalentpunkte"] = { word = "Klassentalentpunkte", translation = "class Talent Points", note = "" }
+WordHunterWoW_Dictionary_DE["klassischere"] = { word = "klassischere", translation = "more classic", note = "" }
+WordHunterWoW_Dictionary_DE["klauenschnappen"] = { word = "Klauenschnappen", translation = "claw Snap", note = "" }
+WordHunterWoW_Dictionary_DE["klauenzorn"] = { word = "Klauenzorn", translation = "clawfury", note = "" }
+WordHunterWoW_Dictionary_DE["klaustrophobie"] = { word = "Klaustrophobie", translation = "claustrophobia", note = "" }
+WordHunterWoW_Dictionary_DE["klaustrophobischen"] = { word = "klaustrophobischen", translation = "claustrophobic", note = "" }
+WordHunterWoW_Dictionary_DE["klaxxischlinge"] = { word = "Klaxxischlinge", translation = "klaxxi snare", note = "" }
+WordHunterWoW_Dictionary_DE["klebeharz"] = { word = "Klebeharz", translation = "adhesive resin", note = "" }
+WordHunterWoW_Dictionary_DE["klein-frostschwinge"] = { word = "Klein-Frostschwinge", translation = "little Frostwing", note = "" }
+WordHunterWoW_Dictionary_DE["kleintier-ade"] = { word = "Kleintier-Ade", translation = "goodbye to small animals", note = "" }
+WordHunterWoW_Dictionary_DE["kleintierkämpfer"] = { word = "Kleintierkämpfer", translation = "small animal fighter", note = "" }
+WordHunterWoW_Dictionary_DE["kleintiertransportkorb"] = { word = "Kleintiertransportkorb", translation = "small animal transport basket", note = "" }
+WordHunterWoW_Dictionary_DE["kleintiertransportkorbs"] = { word = "Kleintiertransportkorbs", translation = "small animal transport basket", note = "" }
+WordHunterWoW_Dictionary_DE["kleintiertöter"] = { word = "Kleintiertöter", translation = "small animal killer", note = "" }
+WordHunterWoW_Dictionary_DE["kleinvieh"] = { word = "Kleinvieh", translation = "small livestock", note = "" }
+WordHunterWoW_Dictionary_DE["klemmknopfschutzbrille"] = { word = "Klemmknopfschutzbrille", translation = "clamp button safety glasses", note = "" }
+WordHunterWoW_Dictionary_DE["klerikerelixier"] = { word = "Klerikerelixier", translation = "cleric's elixir", note = "" }
+WordHunterWoW_Dictionary_DE["klinfrans"] = { word = "Klinfrans", translation = "Klinfran's", note = "genitive of Klinfran" }
+WordHunterWoW_Dictionary_DE["klingenbrecher"] = { word = "Klingenbrecher", translation = "bladebreaker", note = "" }
+WordHunterWoW_Dictionary_DE["klingenfluss"] = { word = "Klingenfluss", translation = "blade flow", note = "" }
+WordHunterWoW_Dictionary_DE["klingenflüsterers"] = { word = "Klingenflüsterers", translation = "blade Whisperers", note = "" }
+WordHunterWoW_Dictionary_DE["klingenfächer"] = { word = "Klingenfächer", translation = "blade fans", note = "" }
+WordHunterWoW_Dictionary_DE["klingengürtel"] = { word = "Klingengürtel", translation = "blade belt", note = "" }
+WordHunterWoW_Dictionary_DE["klingenhöhlen"] = { word = "Klingenhöhlen", translation = "blade Caves", note = "" }
+WordHunterWoW_Dictionary_DE["klingenorkan"] = { word = "Klingenorkan", translation = "blade hurricane", note = "" }
+WordHunterWoW_Dictionary_DE["klingenstahl"] = { word = "Klingenstahl", translation = "blade steel", note = "" }
+WordHunterWoW_Dictionary_DE["klingenstakkato"] = { word = "Klingenstakkato", translation = "blade staccato", note = "" }
+WordHunterWoW_Dictionary_DE["klingenstein"] = { word = "Klingenstein", translation = "blade stone", note = "klinge (blade) + stein (stone)" }
+WordHunterWoW_Dictionary_DE["klingenwaffenpläne"] = { word = "Klingenwaffenpläne", translation = "bladed weapon plans", note = "" }
+WordHunterWoW_Dictionary_DE["klingenwirbelsturm"] = { word = "Klingenwirbelsturm", translation = "blade Cyclone", note = "" }
+WordHunterWoW_Dictionary_DE["klippenbrechers"] = { word = "Klippenbrechers", translation = "cliff breaker", note = "" }
+WordHunterWoW_Dictionary_DE["klippeneberbalg"] = { word = "Klippeneberbalg", translation = "craghide", note = "" }
+WordHunterWoW_Dictionary_DE["klippengängers"] = { word = "Klippengängers", translation = "cliff walker", note = "" }
+WordHunterWoW_Dictionary_DE["klärendes"] = { word = "Klärendes", translation = "clarifying", note = "" }
+WordHunterWoW_Dictionary_DE["knabberbeutel"] = { word = "Knabberbeutel", translation = "snack bags", note = "" }
+WordHunterWoW_Dictionary_DE["knallpfiff"] = { word = "Knallpfiff", translation = "big whistle", note = "" }
+WordHunterWoW_Dictionary_DE["knappsack"] = { word = "Knappsack", translation = "knapsack", note = "" }
+WordHunterWoW_Dictionary_DE["knatzblick"] = { word = "Knatzblick", translation = "grumpy gaze", note = "" }
+WordHunterWoW_Dictionary_DE["kneifi"] = { word = "Kneifi", translation = "pinch", note = "" }
+WordHunterWoW_Dictionary_DE["knirschende"] = { word = "Knirschende", translation = "crunchy ends", note = "" }
+WordHunterWoW_Dictionary_DE["knisterndes"] = { word = "knisterndes", translation = "crackling", note = "" }
+WordHunterWoW_Dictionary_DE["knochenauswuchs"] = { word = "Knochenauswuchs", translation = "bone outgrowth", note = "" }
+WordHunterWoW_Dictionary_DE["knochenbau"] = { word = "Knochenbau", translation = "bone structure", note = "" }
+WordHunterWoW_Dictionary_DE["knochenbinders"] = { word = "Knochenbinders", translation = "bone binders", note = "" }
+WordHunterWoW_Dictionary_DE["knochenbumerang"] = { word = "Knochenbumerang", translation = "bone boomerang", note = "" }
+WordHunterWoW_Dictionary_DE["knochenhaufenblick"] = { word = "Knochenhaufenblick", translation = "bonepile look", note = "" }
+WordHunterWoW_Dictionary_DE["knochenritual"] = { word = "Knochenritual", translation = "bone ritual", note = "" }
+WordHunterWoW_Dictionary_DE["knochenrostgamaschen"] = { word = "Knochenrostgamaschen", translation = "bone Rust Leggings", note = "" }
+WordHunterWoW_Dictionary_DE["knochensalve"] = { word = "Knochensalve", translation = "bone volley", note = "" }
+WordHunterWoW_Dictionary_DE["knochenschlagring"] = { word = "Knochenschlagring", translation = "bone brass knuckles", note = "" }
+WordHunterWoW_Dictionary_DE["knochenschmetternder"] = { word = "Knochenschmetternder", translation = "bone-shattering", note = "" }
+WordHunterWoW_Dictionary_DE["knochenschnauze"] = { word = "Knochenschnauze", translation = "bone snout", note = "" }
+WordHunterWoW_Dictionary_DE["knochenschnauzes"] = { word = "Knochenschnauzes", translation = "bone snout", note = "" }
+WordHunterWoW_Dictionary_DE["knochenschnitter"] = { word = "Knochenschnitter", translation = "bone Reaper", note = "" }
+WordHunterWoW_Dictionary_DE["knochensturm"] = { word = "Knochensturm", translation = "bonestorm", note = "" }
+WordHunterWoW_Dictionary_DE["knochenstückchen"] = { word = "Knochenstückchen", translation = "bone pieces", note = "" }
+WordHunterWoW_Dictionary_DE["knochentrommlerbeschuss"] = { word = "Knochentrommlerbeschuss", translation = "bone drum shelling", note = "" }
+WordHunterWoW_Dictionary_DE["knochenverzierte"] = { word = "Knochenverzierte", translation = "bone decorated", note = "" }
+WordHunterWoW_Dictionary_DE["knopfdruck"] = { word = "Knopfdruck", translation = "press a button", note = "" }
+WordHunterWoW_Dictionary_DE["knorpelformer"] = { word = "Knorpelformer", translation = "cartilage shaper", note = "" }
+WordHunterWoW_Dictionary_DE["knorrenborkenstab"] = { word = "Knorrenborkenstab", translation = "knotbark staff", note = "" }
+WordHunterWoW_Dictionary_DE["knospender"] = { word = "Knospender", translation = "budding donor", note = "" }
+WordHunterWoW_Dictionary_DE["knurris"] = { word = "Knurris", translation = "gnarly", note = "" }
+WordHunterWoW_Dictionary_DE["knöchelgebundener"] = { word = "Knöchelgebundener", translation = "ankle bound", note = "" }
+WordHunterWoW_Dictionary_DE["knöchelknochenring"] = { word = "Knöchelknochenring", translation = "knuckle bone ring", note = "" }
+WordHunterWoW_Dictionary_DE["knöchelschlitzer"] = { word = "Knöchelschlitzer", translation = "ankle slasher", note = "" }
+WordHunterWoW_Dictionary_DE["knüppelt"] = { word = "Knüppelt", translation = "bludgeoned", note = "" }
+WordHunterWoW_Dictionary_DE["kobold-fährtenleseset"] = { word = "Kobold-Fährtenleseset", translation = "Goblin tracking set", note = "" }
+WordHunterWoW_Dictionary_DE["koboldfeuerteufel"] = { word = "Koboldfeuerteufel", translation = "kobold firestarter", note = "Feuerteufel = firebug/firestarter; Kobold = kobold, not goblin" }
+WordHunterWoW_Dictionary_DE["koboldgeomanten"] = { word = "Koboldgeomanten", translation = "Goblin Geomancers", note = "" }
+WordHunterWoW_Dictionary_DE["koboldspuren"] = { word = "Koboldspuren", translation = "Goblin tracks", note = "" }
+WordHunterWoW_Dictionary_DE["kochgeschwindigkeit"] = { word = "Kochgeschwindigkeit", translation = "cooking speed", note = "" }
+WordHunterWoW_Dictionary_DE["kochkunstausrüstung"] = { word = "Kochkunstausrüstung", translation = "culinary arts equipment", note = "" }
+WordHunterWoW_Dictionary_DE["kochkunstberufsausrüstung"] = { word = "Kochkunstberufsausrüstung", translation = "cooking profession equipment", note = "" }
+WordHunterWoW_Dictionary_DE["kochkunstrezept"] = { word = "Kochkunstrezept", translation = "culinary art recipe", note = "" }
+WordHunterWoW_Dictionary_DE["kochpreis"] = { word = "Kochpreis", translation = "cooking price", note = "" }
+WordHunterWoW_Dictionary_DE["kochschild"] = { word = "Kochschild", translation = "cooking sign", note = "" }
+WordHunterWoW_Dictionary_DE["kochwerkzeugen"] = { word = "Kochwerkzeugen", translation = "cooking tools", note = "" }
+WordHunterWoW_Dictionary_DE["kodizes"] = { word = "Kodizes", translation = "codices", note = "plural of Kodex (codex)" }
+WordHunterWoW_Dictionary_DE["kodobalgarmschienen"] = { word = "Kodobalgarmschienen", translation = "kodobalg bracers", note = "" }
+WordHunterWoW_Dictionary_DE["kodobalgarmschützer"] = { word = "Kodobalgarmschützer", translation = "kodohide Armguards", note = "" }
+WordHunterWoW_Dictionary_DE["kodobalgbrustharnisch"] = { word = "Kodobalgbrustharnisch", translation = "kodohide breastplate", note = "" }
+WordHunterWoW_Dictionary_DE["kodobalggamaschen"] = { word = "Kodobalggamaschen", translation = "kodohide leggings", note = "" }
+WordHunterWoW_Dictionary_DE["kodobalggürtelbund"] = { word = "Kodobalggürtelbund", translation = "kodo bellows belt waistband", note = "" }
+WordHunterWoW_Dictionary_DE["kodobalghalsberge"] = { word = "Kodobalghalsberge", translation = "kodohide hauberk", note = "" }
+WordHunterWoW_Dictionary_DE["kodobalgkopfschutz"] = { word = "Kodobalgkopfschutz", translation = "kodo bellows head protection", note = "" }
+WordHunterWoW_Dictionary_DE["kodobalgschulterklappen"] = { word = "Kodobalgschulterklappen", translation = "kodo bellows epaulettes", note = "" }
+WordHunterWoW_Dictionary_DE["kodobalgschultern"] = { word = "Kodobalgschultern", translation = "kodohide shoulders", note = "" }
+WordHunterWoW_Dictionary_DE["kodobalgstiefel"] = { word = "Kodobalgstiefel", translation = "kodohide boots", note = "" }
+WordHunterWoW_Dictionary_DE["kodobalgstulpen"] = { word = "Kodobalgstulpen", translation = "kodohide Gauntlets", note = "" }
+WordHunterWoW_Dictionary_DE["kodobalgtreter"] = { word = "Kodobalgtreter", translation = "kodohide Treads", note = "" }
+WordHunterWoW_Dictionary_DE["kodohauttasche"] = { word = "Kodohauttasche", translation = "kodo skin bag", note = "" }
+WordHunterWoW_Dictionary_DE["kohlebarts"] = { word = "Kohlebarts", translation = "kohlbarts", note = "" }
+WordHunterWoW_Dictionary_DE["kohleklumpen"] = { word = "Kohleklumpen", translation = "lump of coal", note = "" }
+WordHunterWoW_Dictionary_DE["kohleschuppensiegels"] = { word = "Kohleschuppensiegels", translation = "coal shed seal", note = "" }
+WordHunterWoW_Dictionary_DE["kojotenbalgwickel"] = { word = "Kojotenbalgwickel", translation = "coyote hide wrap", note = "" }
+WordHunterWoW_Dictionary_DE["kojotenpelz"] = { word = "Kojotenpelz", translation = "coyote fur", note = "" }
+WordHunterWoW_Dictionary_DE["kolonisierten"] = { word = "kolonisierten", translation = "colonized", note = "" }
+WordHunterWoW_Dictionary_DE["kolosshieb"] = { word = "Kolosshieb", translation = "colossus blow", note = "" }
+WordHunterWoW_Dictionary_DE["kombinationsangriff"] = { word = "Kombinationsangriff", translation = "combination attack", note = "" }
+WordHunterWoW_Dictionary_DE["kommentierter"] = { word = "kommentierter", translation = "more commented", note = "" }
+WordHunterWoW_Dictionary_DE["komplettist"] = { word = "Komplettist", translation = "completist", note = "" }
+WordHunterWoW_Dictionary_DE["komuks"] = { word = "Komuks", translation = "Komuk's", note = "genitive of Komuk" }
+WordHunterWoW_Dictionary_DE["kondensatorentladung"] = { word = "Kondensatorentladung", translation = "capacitor discharge", note = "" }
+WordHunterWoW_Dictionary_DE["kondenswasser"] = { word = "Kondenswasser", translation = "condensation", note = "" }
+WordHunterWoW_Dictionary_DE["kondorjunges"] = { word = "Kondorjunges", translation = "condor cub", note = "" }
+WordHunterWoW_Dictionary_DE["konfluxpylon"] = { word = "Konfluxpylon", translation = "conflux pylon", note = "" }
+WordHunterWoW_Dictionary_DE["konfrontationserfolg"] = { word = "Konfrontationserfolg", translation = "confrontational success", note = "" }
+WordHunterWoW_Dictionary_DE["konfrontationsschläger"] = { word = "Konfrontationsschläger", translation = "confrontation racket", note = "" }
+WordHunterWoW_Dictionary_DE["konjunktion"] = { word = "Konjunktion", translation = "conjunction", note = "" }
+WordHunterWoW_Dictionary_DE["konsolidiert"] = { word = "Konsolidiert", translation = "consolidated", note = "" }
+WordHunterWoW_Dictionary_DE["konstanter"] = { word = "konstanter", translation = "more constant", note = "" }
+WordHunterWoW_Dictionary_DE["konstruktionshammer"] = { word = "Konstruktionshammer", translation = "construction hammer", note = "" }
+WordHunterWoW_Dictionary_DE["konstruktumhang"] = { word = "Konstruktumhang", translation = "construct Cloak", note = "" }
+WordHunterWoW_Dictionary_DE["konsumiertes"] = { word = "konsumiertes", translation = "consumed", note = "" }
+WordHunterWoW_Dictionary_DE["kontinuum"] = { word = "Kontinuum", translation = "continuum", note = "" }
+WordHunterWoW_Dictionary_DE["kontrollverluste"] = { word = "Kontrollverluste", translation = "loss of control", note = "" }
+WordHunterWoW_Dictionary_DE["konvaleszenz"] = { word = "Konvaleszenz", translation = "convalescence", note = "" }
+WordHunterWoW_Dictionary_DE["konvergente"] = { word = "Konvergente", translation = "convergents", note = "" }
+WordHunterWoW_Dictionary_DE["konzentrationsfähigkeit"] = { word = "Konzentrationsfähigkeit", translation = "ability to concentrate", note = "" }
+WordHunterWoW_Dictionary_DE["konzentrationskosten"] = { word = "Konzentrationskosten", translation = "concentration costs", note = "" }
+WordHunterWoW_Dictionary_DE["konzentrische"] = { word = "Konzentrische", translation = "concentric", note = "" }
+WordHunterWoW_Dictionary_DE["kopferntearmbrust"] = { word = "Kopferntearmbrust", translation = "head harvesting crossbow", note = "" }
+WordHunterWoW_Dictionary_DE["kopfkratzergebiet"] = { word = "Kopfkratzergebiet", translation = "head-scratcher territory", note = "" }
+WordHunterWoW_Dictionary_DE["kopfkratzerköder"] = { word = "Kopfkratzerköder", translation = "headscratcher bait", note = "" }
+WordHunterWoW_Dictionary_DE["kopfkratzers"] = { word = "Kopfkratzers", translation = "head scratcher", note = "" }
+WordHunterWoW_Dictionary_DE["kopfmerkmale"] = { word = "Kopfmerkmale", translation = "head features", note = "" }
+WordHunterWoW_Dictionary_DE["kopfrüstung"] = { word = "Kopfrüstung", translation = "head armor", note = "" }
+WordHunterWoW_Dictionary_DE["kopfschrumpfers"] = { word = "Kopfschrumpfers", translation = "head shrinker", note = "" }
+WordHunterWoW_Dictionary_DE["kopfschrumpfersattelgurt"] = { word = "Kopfschrumpfersattelgurt", translation = "head shrinker saddle strap", note = "" }
+WordHunterWoW_Dictionary_DE["kopfsiegel"] = { word = "Kopfsiegel", translation = "head seal", note = "" }
+WordHunterWoW_Dictionary_DE["kopfwärmer"] = { word = "Kopfwärmer", translation = "head warmer", note = "" }
+WordHunterWoW_Dictionary_DE["kordel-schulterpolster"] = { word = "Kordel-Schulterpolster", translation = "cord shoulder pads", note = "" }
+WordHunterWoW_Dictionary_DE["kormoks"] = { word = "Kormoks", translation = "Kormok's", note = "genitive of Kormok" }
+WordHunterWoW_Dictionary_DE["koronaler"] = { word = "Koronaler", translation = "coronal", note = "" }
+WordHunterWoW_Dictionary_DE["korrosionsresistenten"] = { word = "korrosionsresistenten", translation = "corrosion-resistant", note = "" }
+WordHunterWoW_Dictionary_DE["kosmisch"] = { word = "kosmisch", translation = "cosmic", note = "" }
+WordHunterWoW_Dictionary_DE["kostümwechsel"] = { word = "Kostümwechsel", translation = "costume change", note = "" }
+WordHunterWoW_Dictionary_DE["kotflügeln"] = { word = "Kotflügeln", translation = "fenders", note = "" }
+WordHunterWoW_Dictionary_DE["kovorks"] = { word = "Kovorks", translation = "Kovork's", note = "genitive of Kovork" }
+WordHunterWoW_Dictionary_DE["kowabunga"] = { word = "Kowabunga", translation = "Kowabunga", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["krabbensaison"] = { word = "Krabbensaison", translation = "crab season", note = "" }
+WordHunterWoW_Dictionary_DE["krabbenschere"] = { word = "Krabbenschere", translation = "crab claws", note = "" }
+WordHunterWoW_Dictionary_DE["krabblerküchlein"] = { word = "Krabblerküchlein", translation = "crawler cakes", note = "" }
+WordHunterWoW_Dictionary_DE["krachbummbesatzung"] = { word = "Krachbummbesatzung", translation = "noise boom crew", note = "" }
+WordHunterWoW_Dictionary_DE["krachendes"] = { word = "Krachendes", translation = "crashing", note = "" }
+WordHunterWoW_Dictionary_DE["krafterfüllt"] = { word = "Krafterfüllt", translation = "powerful", note = "" }
+WordHunterWoW_Dictionary_DE["krakles"] = { word = "Krakles", translation = "Krakle's", note = "genitive of Krakle" }
+WordHunterWoW_Dictionary_DE["krallenhagel"] = { word = "Krallenhagel", translation = "hail of claws", note = "" }
+WordHunterWoW_Dictionary_DE["krallenhiebs"] = { word = "Krallenhiebs", translation = "claw slash", note = "" }
+WordHunterWoW_Dictionary_DE["kranialkanonen"] = { word = "Kranialkanonen", translation = "cranial cannons", note = "" }
+WordHunterWoW_Dictionary_DE["kranichschwarm"] = { word = "Kranichschwarm", translation = "flock of cranes", note = "" }
+WordHunterWoW_Dictionary_DE["kreatur-tempos"] = { word = "Kreatur-Tempos", translation = "creature tempos", note = "" }
+WordHunterWoW_Dictionary_DE["kreatur-trefferchance"] = { word = "Kreatur-Trefferchance", translation = "creature chance to hit", note = "" }
+WordHunterWoW_Dictionary_DE["kreatur-zaubertrefferchance"] = { word = "Kreatur-Zaubertrefferchance", translation = "creature spell hit chance", note = "" }
+WordHunterWoW_Dictionary_DE["kreaturenverhalten"] = { word = "Kreaturenverhalten", translation = "creature behavior", note = "" }
+WordHunterWoW_Dictionary_DE["kreaturtyp"] = { word = "Kreaturtyp", translation = "creature type", note = "" }
+WordHunterWoW_Dictionary_DE["krebses"] = { word = "Krebses", translation = "cancer", note = "" }
+WordHunterWoW_Dictionary_DE["kreegs"] = { word = "Kreegs", translation = "Kreeg's", note = "genitive of Kreeg" }
+WordHunterWoW_Dictionary_DE["kreischling"] = { word = "Kreischling", translation = "shrieker", note = "" }
+WordHunterWoW_Dictionary_DE["kreischlingmatriarchin"] = { word = "Kreischlingmatriarchin", translation = "shrieker Matriarch", note = "" }
+WordHunterWoW_Dictionary_DE["kreischlingpopulation"] = { word = "Kreischlingpopulation", translation = "shrieker population", note = "" }
+WordHunterWoW_Dictionary_DE["kreischlingsfeder"] = { word = "Kreischlingsfeder", translation = "screechling Feather", note = "" }
+WordHunterWoW_Dictionary_DE["kreischlingskralle"] = { word = "Kreischlingskralle", translation = "screechclaw", note = "" }
+WordHunterWoW_Dictionary_DE["kreischlingskrallen"] = { word = "Kreischlingskrallen", translation = "screechclaws", note = "" }
+WordHunterWoW_Dictionary_DE["krellacks"] = { word = "Krellacks", translation = "krell varnishes", note = "" }
+WordHunterWoW_Dictionary_DE["krellians"] = { word = "Krellians", translation = "Krellian's", note = "genitive of Krellian" }
+WordHunterWoW_Dictionary_DE["kreshs"] = { word = "Kreshs", translation = "Kresh's", note = "genitive of Kresh" }
+WordHunterWoW_Dictionary_DE["kreuzfahrer-mantel"] = { word = "Kreuzfahrer-Mantel", translation = "crusader coat", note = "" }
+WordHunterWoW_Dictionary_DE["kreuzfahrerstiefel"] = { word = "Kreuzfahrerstiefel", translation = "crusader boots", note = "" }
+WordHunterWoW_Dictionary_DE["kreuzhacke"] = { word = "Kreuzhacke", translation = "pickaxe", note = "" }
+WordHunterWoW_Dictionary_DE["kreuznahtkordel"] = { word = "Kreuznahtkordel", translation = "cross stitch cord", note = "" }
+WordHunterWoW_Dictionary_DE["kriecherklacker"] = { word = "Kriecherklacker", translation = "crawler clack", note = "" }
+WordHunterWoW_Dictionary_DE["kriecherspeichel"] = { word = "Kriecherspeichel", translation = "creep saliva", note = "" }
+WordHunterWoW_Dictionary_DE["kriegerschulterstücke"] = { word = "Kriegerschulterstücke", translation = "warrior pauldrons", note = "" }
+WordHunterWoW_Dictionary_DE["kriegervorfahren"] = { word = "Kriegervorfahren", translation = "warrior ancestors", note = "" }
+WordHunterWoW_Dictionary_DE["kriegsanführers"] = { word = "Kriegsanführers", translation = "war leader", note = "" }
+WordHunterWoW_Dictionary_DE["kriegsbemalte"] = { word = "Kriegsbemalte", translation = "war Painted", note = "" }
+WordHunterWoW_Dictionary_DE["kriegsbemalungsrolle"] = { word = "Kriegsbemalungsrolle", translation = "war paint roll", note = "" }
+WordHunterWoW_Dictionary_DE["kriegsbärenhelm"] = { word = "Kriegsbärenhelm", translation = "war bear helmet", note = "" }
+WordHunterWoW_Dictionary_DE["kriegsgott"] = { word = "Kriegsgott", translation = "god of war", note = "" }
+WordHunterWoW_Dictionary_DE["kriegshymnen"] = { word = "Kriegshymnen", translation = "war hymns", note = "" }
+WordHunterWoW_Dictionary_DE["kriegskette"] = { word = "Kriegskette", translation = "chain of war", note = "" }
+WordHunterWoW_Dictionary_DE["kriegsmagiers"] = { word = "Kriegsmagiers", translation = "war Mages", note = "" }
+WordHunterWoW_Dictionary_DE["kriegsmeutenmentor"] = { word = "Kriegsmeutenmentor", translation = "war Pack Mentor", note = "" }
+WordHunterWoW_Dictionary_DE["kriegsmeutenmentoren"] = { word = "Kriegsmeutenmentoren", translation = "war pack mentors", note = "" }
+WordHunterWoW_Dictionary_DE["kriegsplattenbeinplatten"] = { word = "Kriegsplattenbeinplatten", translation = "warplate Legplates", note = "" }
+WordHunterWoW_Dictionary_DE["kriegsplattenharnisch"] = { word = "Kriegsplattenharnisch", translation = "war plate armor", note = "" }
+WordHunterWoW_Dictionary_DE["kriegsplattenhelm"] = { word = "Kriegsplattenhelm", translation = "war plate helmet", note = "" }
+WordHunterWoW_Dictionary_DE["kriegsplattenschulterstücke"] = { word = "Kriegsplattenschulterstücke", translation = "warplate Pauldrons", note = "" }
+WordHunterWoW_Dictionary_DE["kriegsplattenstulpen"] = { word = "Kriegsplattenstulpen", translation = "warplate Gauntlets", note = "" }
+WordHunterWoW_Dictionary_DE["kriegsschiffs"] = { word = "Kriegsschiffs", translation = "warship", note = "" }
+WordHunterWoW_Dictionary_DE["kriegsskorpion"] = { word = "Kriegsskorpion", translation = "war Scorpion", note = "" }
+WordHunterWoW_Dictionary_DE["kriegstalbuks"] = { word = "Kriegstalbuks", translation = "war Talbuks", note = "" }
+WordHunterWoW_Dictionary_DE["kriegstreibend"] = { word = "Kriegstreibend", translation = "warmongering", note = "" }
+WordHunterWoW_Dictionary_DE["kriegstreibende"] = { word = "Kriegstreibende", translation = "warmongers", note = "" }
+WordHunterWoW_Dictionary_DE["kriegstreibender"] = { word = "Kriegstreibender", translation = "warmonger", note = "" }
+WordHunterWoW_Dictionary_DE["kriegsumhang"] = { word = "Kriegsumhang", translation = "war cloak", note = "" }
+WordHunterWoW_Dictionary_DE["kriegsvogel"] = { word = "Kriegsvogel", translation = "war bird", note = "" }
+WordHunterWoW_Dictionary_DE["kriegswärters"] = { word = "Kriegswärters", translation = "war guard", note = "" }
+WordHunterWoW_Dictionary_DE["kringel"] = { word = "Kringel", translation = "squiggle", note = "" }
+WordHunterWoW_Dictionary_DE["kristallauswahl"] = { word = "Kristallauswahl", translation = "crystal selection", note = "" }
+WordHunterWoW_Dictionary_DE["kristalldurchdrungene"] = { word = "Kristalldurchdrungene", translation = "crystal Imbued", note = "" }
+WordHunterWoW_Dictionary_DE["kristallentferner"] = { word = "Kristallentferner", translation = "crystal remover", note = "" }
+WordHunterWoW_Dictionary_DE["kristallerfülltes"] = { word = "Kristallerfülltes", translation = "crystal filled", note = "" }
+WordHunterWoW_Dictionary_DE["kristallfadenumhang"] = { word = "Kristallfadenumhang", translation = "crystal thread cape", note = "" }
+WordHunterWoW_Dictionary_DE["kristallfeuerentladung"] = { word = "Kristallfeuerentladung", translation = "crystal Fire Discharge", note = "" }
+WordHunterWoW_Dictionary_DE["kristallgesprenkelte"] = { word = "Kristallgesprenkelte", translation = "crystal speckled", note = "" }
+WordHunterWoW_Dictionary_DE["kristallgesprenkelter"] = { word = "Kristallgesprenkelter", translation = "crystal speckled", note = "" }
+WordHunterWoW_Dictionary_DE["kristallherz"] = { word = "Kristallherz", translation = "crystal heart", note = "" }
+WordHunterWoW_Dictionary_DE["kristallhochland"] = { word = "Kristallhochland", translation = "crystal Highlands", note = "" }
+WordHunterWoW_Dictionary_DE["kristallisierung"] = { word = "Kristallisierung", translation = "crystallization", note = "" }
+WordHunterWoW_Dictionary_DE["kristallkanalisierung"] = { word = "Kristallkanalisierung", translation = "crystal Channeling", note = "" }
+WordHunterWoW_Dictionary_DE["kristallkatalysator"] = { word = "Kristallkatalysator", translation = "crystal catalyst", note = "" }
+WordHunterWoW_Dictionary_DE["kristallkatzenstatuette"] = { word = "Kristallkatzenstatuette", translation = "crystal cat statuette", note = "" }
+WordHunterWoW_Dictionary_DE["kristallverstärkter"] = { word = "Kristallverstärkter", translation = "crystal enhanced", note = "" }
+WordHunterWoW_Dictionary_DE["kristofs"] = { word = "Kristofs", translation = "Kristof's", note = "genitive of Kristof" }
+WordHunterWoW_Dictionary_DE["krit-chance"] = { word = "Krit-Chance", translation = "crit chance", note = "" }
+WordHunterWoW_Dictionary_DE["kritzelei"] = { word = "Kritzelei", translation = "doodle", note = "" }
+WordHunterWoW_Dictionary_DE["krokiliskenhautgaloschen"] = { word = "Krokiliskenhautgaloschen", translation = "crocolisk skin galoshes", note = "" }
+WordHunterWoW_Dictionary_DE["krokodilhautwatstiefel"] = { word = "Krokodilhautwatstiefel", translation = "crocodile skin wading boots", note = "" }
+WordHunterWoW_Dictionary_DE["krokojagdmesser"] = { word = "Krokojagdmesser", translation = "crocodile hunting knife", note = "" }
+WordHunterWoW_Dictionary_DE["kronenschreibrustplatte"] = { word = "Kronenschreibrustplatte", translation = "crown writing rust plate", note = "" }
+WordHunterWoW_Dictionary_DE["kroogs"] = { word = "Kroogs", translation = "Kroog's", note = "genitive of Kroog" }
+WordHunterWoW_Dictionary_DE["krummer"] = { word = "Krummer", translation = "crooked; bent", note = "inflected form of krumm" }
+WordHunterWoW_Dictionary_DE["kräftigendes"] = { word = "Kräftigendes", translation = "strengthening", note = "" }
+WordHunterWoW_Dictionary_DE["krähenfedertunika"] = { word = "Krähenfedertunika", translation = "crow feather tunic", note = "" }
+WordHunterWoW_Dictionary_DE["krähensturm"] = { word = "Krähensturm", translation = "storm of Crows", note = "" }
+WordHunterWoW_Dictionary_DE["kräuter-erdpackung"] = { word = "Kräuter-Erdpackung", translation = "herbal earth pack", note = "" }
+WordHunterWoW_Dictionary_DE["kräuterkunderessourcen"] = { word = "Kräuterkunderessourcen", translation = "herbalism Resources", note = "" }
+WordHunterWoW_Dictionary_DE["kräutersamen"] = { word = "Kräutersamen", translation = "herb seeds", note = "" }
+WordHunterWoW_Dictionary_DE["krötenplage"] = { word = "Krötenplage", translation = "plague of toads", note = "" }
+WordHunterWoW_Dictionary_DE["kubilinring"] = { word = "Kubilinring", translation = "kubilin ring", note = "" }
+WordHunterWoW_Dictionary_DE["kugelfessel"] = { word = "Kugelfessel", translation = "ball restraint", note = "" }
+WordHunterWoW_Dictionary_DE["kugelflüsterer"] = { word = "Kugelflüsterer", translation = "bullet Whisperer", note = "" }
+WordHunterWoW_Dictionary_DE["kuhpuppe"] = { word = "Kuhpuppe", translation = "cow doll", note = "" }
+WordHunterWoW_Dictionary_DE["kulinarik"] = { word = "Kulinarik", translation = "culinary", note = "" }
+WordHunterWoW_Dictionary_DE["kultbastarde"] = { word = "Kultbastarde", translation = "cult bastards", note = "" }
+WordHunterWoW_Dictionary_DE["kultisten-störenfriede"] = { word = "Kultisten-Störenfriede", translation = "cultist troublemakers", note = "" }
+WordHunterWoW_Dictionary_DE["kultistenmanschetten"] = { word = "Kultistenmanschetten", translation = "cultist cuffs", note = "" }
+WordHunterWoW_Dictionary_DE["kultistenumhang"] = { word = "Kultistenumhang", translation = "cultist Cloak", note = "" }
+WordHunterWoW_Dictionary_DE["kultivierens"] = { word = "Kultivierens", translation = "cultivation", note = "" }
+WordHunterWoW_Dictionary_DE["kultivierungstechniken"] = { word = "Kultivierungstechniken", translation = "cultivation techniques", note = "" }
+WordHunterWoW_Dictionary_DE["kultjägerstiefel"] = { word = "Kultjägerstiefel", translation = "cult hunter boots", note = "" }
+WordHunterWoW_Dictionary_DE["kundendienst-hilfspaket"] = { word = "Kundendienst-Hilfspaket", translation = "customer Service Assistance Package", note = "" }
+WordHunterWoW_Dictionary_DE["kunstfertigen"] = { word = "kunstfertigen", translation = "craft", note = "" }
+WordHunterWoW_Dictionary_DE["kupferader"] = { word = "Kupferader", translation = "copper core", note = "" }
+WordHunterWoW_Dictionary_DE["kupferbeschichtetes"] = { word = "Kupferbeschichtetes", translation = "copper plated", note = "" }
+WordHunterWoW_Dictionary_DE["kupferblock"] = { word = "Kupferblock", translation = "copper block", note = "" }
+WordHunterWoW_Dictionary_DE["kupferdietrich"] = { word = "Kupferdietrich", translation = "copper lock pick", note = "" }
+WordHunterWoW_Dictionary_DE["kupferkeule"] = { word = "Kupferkeule", translation = "copper club", note = "" }
+WordHunterWoW_Dictionary_DE["kupferrohre"] = { word = "Kupferrohre", translation = "copper pipes", note = "" }
+WordHunterWoW_Dictionary_DE["kupferstiefel"] = { word = "Kupferstiefel", translation = "copper boots", note = "" }
+WordHunterWoW_Dictionary_DE["kuramaas"] = { word = "Kuramaas", translation = "Kuramaa's", note = "genitive of Kuramaa" }
+WordHunterWoW_Dictionary_DE["kuration"] = { word = "Kuration", translation = "curation", note = "" }
+WordHunterWoW_Dictionary_DE["kuriersendung"] = { word = "Kuriersendung", translation = "courier shipment", note = "" }
+WordHunterWoW_Dictionary_DE["kuriositätenverzierte"] = { word = "Kuriositätenverzierte", translation = "decorated with curiosities", note = "" }
+WordHunterWoW_Dictionary_DE["kurmokks"] = { word = "Kurmokks", translation = "Kurmokk's", note = "genitive of Kurmokk" }
+WordHunterWoW_Dictionary_DE["kuromas"] = { word = "Kuromas", translation = "Kuroma's", note = "genitive of Kuroma" }
+WordHunterWoW_Dictionary_DE["kurzzufassen"] = { word = "kurzzufassen", translation = "to be brief", note = "" }
+WordHunterWoW_Dictionary_DE["kuschelflossenmurloc-anzug"] = { word = "Kuschelflossenmurloc-Anzug", translation = "cuddlefin Murloc Suit", note = "" }
+WordHunterWoW_Dictionary_DE["kuscheligen"] = { word = "Kuscheligen", translation = "cuddly ones", note = "" }
+WordHunterWoW_Dictionary_DE["kvaldirkäfig"] = { word = "Kvaldirkäfig", translation = "kvaldir cage", note = "" }
+WordHunterWoW_Dictionary_DE["käfigbersters"] = { word = "Käfigbersters", translation = "cage busters", note = "" }
+WordHunterWoW_Dictionary_DE["käfigszene"] = { word = "Käfigszene", translation = "cage scene", note = "" }
+WordHunterWoW_Dictionary_DE["kältebringer-wirbelsäule"] = { word = "Kältebringer-Wirbelsäule", translation = "coldbringer Spine", note = "" }
+WordHunterWoW_Dictionary_DE["kälteresistent"] = { word = "kälteresistent", translation = "cold-resistant", note = "" }
+WordHunterWoW_Dictionary_DE["kältesturm"] = { word = "Kältesturm", translation = "cold storm", note = "" }
+WordHunterWoW_Dictionary_DE["käsekuchen"] = { word = "Käsekuchen", translation = "cheesecake", note = "" }
+WordHunterWoW_Dictionary_DE["käsemesser"] = { word = "Käsemesser", translation = "cheese knife", note = "" }
+WordHunterWoW_Dictionary_DE["köderballen"] = { word = "Köderballen", translation = "bait balls", note = "" }
+WordHunterWoW_Dictionary_DE["köderkerze"] = { word = "Köderkerze", translation = "bait candle", note = "" }
+WordHunterWoW_Dictionary_DE["königinnengarde"] = { word = "Königinnengarde", translation = "queen's Guard", note = "" }
+WordHunterWoW_Dictionary_DE["königsgasse"] = { word = "Königsgasse", translation = "King's Alley", note = "könig (king) + gasse (alley)" }
+WordHunterWoW_Dictionary_DE["königsplatz"] = { word = "Königsplatz", translation = "King's Square", note = "könig (king) + platz (square)" }
+WordHunterWoW_Dictionary_DE["künftiger"] = { word = "künftiger", translation = "future", note = "" }
+WordHunterWoW_Dictionary_DE["künstlerischen"] = { word = "künstlerischen", translation = "artistic", note = "" }
+WordHunterWoW_Dictionary_DE["kürbisatem"] = { word = "Kürbisatem", translation = "pumpkin breath", note = "" }
+WordHunterWoW_Dictionary_DE["kürschnereibedarf"] = { word = "Kürschnereibedarf", translation = "skinning supplies", note = "" }
+WordHunterWoW_Dictionary_DE["kürschnereiressourcen"] = { word = "Kürschnereiressourcen", translation = "skinning Resources", note = "" }
+WordHunterWoW_Dictionary_DE["küstenverteidigung"] = { word = "Küstenverteidigung", translation = "coastal defense", note = "" }
+WordHunterWoW_Dictionary_DE["küsters"] = { word = "Küsters", translation = "sexton", note = "" }
+WordHunterWoW_Dictionary_DE["labyrinthartiges"] = { word = "labyrinthartiges", translation = "labyrinth-like", note = "" }
+WordHunterWoW_Dictionary_DE["ladendieb"] = { word = "Ladendieb", translation = "shoplifter", note = "" }
+WordHunterWoW_Dictionary_DE["ladenschild"] = { word = "Ladenschild", translation = "shop sign", note = "" }
+WordHunterWoW_Dictionary_DE["laestritband"] = { word = "Laestritband", translation = "laestrite band", note = "" }
+WordHunterWoW_Dictionary_DE["laestrithalsreif"] = { word = "Laestrithalsreif", translation = "laestrite collar", note = "" }
+WordHunterWoW_Dictionary_DE["lagerboni"] = { word = "Lagerboni", translation = "storage bonuses", note = "" }
+WordHunterWoW_Dictionary_DE["lagerelemente"] = { word = "Lagerelemente", translation = "camp elements", note = "lager (camp) + elemente; not mechanical bearings" }
+WordHunterWoW_Dictionary_DE["lagerelementen"] = { word = "Lagerelementen", translation = "bearing elements", note = "" }
+WordHunterWoW_Dictionary_DE["lagerers"] = { word = "Lagerers", translation = "Lagerer's", note = "genitive of Lagerer" }
+WordHunterWoW_Dictionary_DE["lagerfeuereffekte"] = { word = "Lagerfeuereffekte", translation = "campfire effects", note = "" }
+WordHunterWoW_Dictionary_DE["lagerfeuergebiet"] = { word = "Lagerfeuergebiet", translation = "campfire area", note = "" }
+WordHunterWoW_Dictionary_DE["lagerfeuermarkierung"] = { word = "Lagerfeuermarkierung", translation = "campfire marker", note = "" }
+WordHunterWoW_Dictionary_DE["lagerfeuerset"] = { word = "Lagerfeuerset", translation = "campfire set", note = "" }
+WordHunterWoW_Dictionary_DE["lagerns"] = { word = "Lagerns", translation = "storage", note = "" }
+WordHunterWoW_Dictionary_DE["lagerobjekte"] = { word = "Lagerobjekte", translation = "storage objects", note = "" }
+WordHunterWoW_Dictionary_DE["lagerraumeingang"] = { word = "Lagerraumeingang", translation = "storage room entrance", note = "" }
+WordHunterWoW_Dictionary_DE["lagerschlüssel"] = { word = "Lagerschlüssel", translation = "storage key", note = "" }
+WordHunterWoW_Dictionary_DE["lagerstuhls"] = { word = "Lagerstuhls", translation = "storage chair", note = "" }
+WordHunterWoW_Dictionary_DE["lagervorteile"] = { word = "Lagervorteile", translation = "storage advantages", note = "" }
+WordHunterWoW_Dictionary_DE["lagerzelt"] = { word = "Lagerzelt", translation = "storage tent", note = "" }
+WordHunterWoW_Dictionary_DE["lagerzelten"] = { word = "Lagerzelten", translation = "camp tents", note = "" }
+WordHunterWoW_Dictionary_DE["lagerzeltes"] = { word = "Lagerzeltes", translation = "storage tent", note = "" }
+WordHunterWoW_Dictionary_DE["lagerzelts"] = { word = "Lagerzelts", translation = "storage tent", note = "" }
+WordHunterWoW_Dictionary_DE["lagraves"] = { word = "Lagraves", translation = "Lagrave's", note = "genitive of Lagrave" }
+WordHunterWoW_Dictionary_DE["lamellenarmsplinte"] = { word = "Lamellenarmsplinte", translation = "lamellar arm splints", note = "" }
+WordHunterWoW_Dictionary_DE["lamellensattelgurt"] = { word = "Lamellensattelgurt", translation = "slat saddle girth", note = "" }
+WordHunterWoW_Dictionary_DE["lamoras"] = { word = "Lamoras", translation = "Lamora's", note = "genitive of Lamora" }
+WordHunterWoW_Dictionary_DE["lampenzünder"] = { word = "Lampenzünder", translation = "lamp igniter", note = "" }
+WordHunterWoW_Dictionary_DE["landarbeiterholzstapel"] = { word = "Landarbeiterholzstapel", translation = "farm workers woodpile", note = "" }
+WordHunterWoW_Dictionary_DE["landguts"] = { word = "Landguts", translation = "country estate", note = "" }
+WordHunterWoW_Dictionary_DE["landsknecht"] = { word = "Landsknecht", translation = "mercenary pikeman; landsknecht", note = "historical German foot soldier" }
+WordHunterWoW_Dictionary_DE["landsmann"] = { word = "Landsmann", translation = "countryman", note = "" }
+WordHunterWoW_Dictionary_DE["langfingerhandschuhen"] = { word = "Langfingerhandschuhen", translation = "long finger gloves", note = "" }
+WordHunterWoW_Dictionary_DE["langgewehr"] = { word = "Langgewehr", translation = "long rifle", note = "" }
+WordHunterWoW_Dictionary_DE["langhammer"] = { word = "Langhammer", translation = "longhammer", note = "" }
+WordHunterWoW_Dictionary_DE["langkeule"] = { word = "Langkeule", translation = "long shank", note = "" }
+WordHunterWoW_Dictionary_DE["langläuferin"] = { word = "Langläuferin", translation = "cross-country skier", note = "" }
+WordHunterWoW_Dictionary_DE["langsamerer"] = { word = "Langsamerer", translation = "slower", note = "" }
+WordHunterWoW_Dictionary_DE["langschnauzenbalg"] = { word = "Langschnauzenbalg", translation = "long-snouted bellows", note = "" }
+WordHunterWoW_Dictionary_DE["langwährender"] = { word = "langwährender", translation = "more long-lasting", note = "" }
+WordHunterWoW_Dictionary_DE["lapidis"] = { word = "Lapidis", translation = "Lapidi's", note = "genitive of Lapidi" }
+WordHunterWoW_Dictionary_DE["lapis"] = { word = "Lapis", translation = "Lapi's", note = "genitive of Lapi" }
+WordHunterWoW_Dictionary_DE["laserschuss"] = { word = "Laserschuss", translation = "laser shot", note = "" }
+WordHunterWoW_Dictionary_DE["lastkodos"] = { word = "Lastkodos", translation = "Lastkodo's", note = "genitive of Lastkodo" }
+WordHunterWoW_Dictionary_DE["latthammer"] = { word = "Latthammer", translation = "lath hammer", note = "" }
+WordHunterWoW_Dictionary_DE["lauererbein"] = { word = "Lauererbein", translation = "lurker Legs", note = "" }
+WordHunterWoW_Dictionary_DE["lauerers"] = { word = "Lauerers", translation = "Lauerer's", note = "genitive of Lauerer" }
+WordHunterWoW_Dictionary_DE["lauerndes"] = { word = "Lauerndes", translation = "lurking", note = "" }
+WordHunterWoW_Dictionary_DE["lauffeuerstreubombe"] = { word = "Lauffeuerstreubombe", translation = "wildfire cluster bomb", note = "" }
+WordHunterWoW_Dictionary_DE["laugenschuppendreizack"] = { word = "Laugenschuppendreizack", translation = "lye scale trident", note = "" }
+WordHunterWoW_Dictionary_DE["lautlose"] = { word = "Lautlose", translation = "silent", note = "" }
+WordHunterWoW_Dictionary_DE["lavabeschuss"] = { word = "Lavabeschuss", translation = "lava bombardment", note = "" }
+WordHunterWoW_Dictionary_DE["lavafest"] = { word = "lavafest", translation = "lava-proof", note = "lava + fest (resistant/proof)" }
+WordHunterWoW_Dictionary_DE["lavageysir"] = { word = "Lavageysir", translation = "lava geyser", note = "" }
+WordHunterWoW_Dictionary_DE["lavakranz"] = { word = "Lavakranz", translation = "lava wreath", note = "" }
+WordHunterWoW_Dictionary_DE["lavaodem"] = { word = "Lavaodem", translation = "lava breath", note = "" }
+WordHunterWoW_Dictionary_DE["lavaregen"] = { word = "Lavaregen", translation = "lava rain", note = "" }
+WordHunterWoW_Dictionary_DE["lavaschlag"] = { word = "Lavaschlag", translation = "lava hit", note = "" }
+WordHunterWoW_Dictionary_DE["lavaschlange"] = { word = "Lavaschlange", translation = "lava snake", note = "" }
+WordHunterWoW_Dictionary_DE["lavaschwall"] = { word = "Lavaschwall", translation = "lava surge", note = "" }
+WordHunterWoW_Dictionary_DE["lavaschwalls"] = { word = "Lavaschwalls", translation = "lava flow", note = "" }
+WordHunterWoW_Dictionary_DE["lavatotems"] = { word = "Lavatotems", translation = "lava totems", note = "" }
+WordHunterWoW_Dictionary_DE["lavatropfen"] = { word = "Lavatropfen", translation = "lava drops", note = "" }
+WordHunterWoW_Dictionary_DE["lawinenschmettern"] = { word = "Lawinenschmettern", translation = "avalanche smash", note = "" }
+WordHunterWoW_Dictionary_DE["lebensfäden"] = { word = "Lebensfäden", translation = "threads of life", note = "" }
+WordHunterWoW_Dictionary_DE["lebenspakt"] = { word = "Lebenspakt", translation = "life pact", note = "" }
+WordHunterWoW_Dictionary_DE["lebensquell"] = { word = "Lebensquell", translation = "source of life", note = "" }
+WordHunterWoW_Dictionary_DE["lebensschutz"] = { word = "Lebensschutz", translation = "life protection", note = "" }
+WordHunterWoW_Dictionary_DE["lebensspleissung"] = { word = "Lebensspleißung", translation = "life splicing", note = "" }
+WordHunterWoW_Dictionary_DE["lebenssturm"] = { word = "Lebenssturm", translation = "storm of life", note = "" }
+WordHunterWoW_Dictionary_DE["lebhaftigkeitskarten"] = { word = "Lebhaftigkeitskarten", translation = "liveliness cards", note = "" }
+WordHunterWoW_Dictionary_DE["lebst"] = { word = "lebst", translation = "live", note = "" }
+WordHunterWoW_Dictionary_DE["lederabschnürbinde"] = { word = "Lederabschnürbinde", translation = "leather tie", note = "" }
+WordHunterWoW_Dictionary_DE["lederarmwickel"] = { word = "Lederarmwickel", translation = "leather arm wraps", note = "" }
+WordHunterWoW_Dictionary_DE["lederbeinen"] = { word = "Lederbeinen", translation = "leather legs", note = "" }
+WordHunterWoW_Dictionary_DE["lederbeinrüstung"] = { word = "Lederbeinrüstung", translation = "leather leg armor", note = "" }
+WordHunterWoW_Dictionary_DE["lederbeinrüstungen"] = { word = "Lederbeinrüstungen", translation = "leather leg armor", note = "" }
+WordHunterWoW_Dictionary_DE["lederbrillen"] = { word = "Lederbrillen", translation = "leather glasses", note = "" }
+WordHunterWoW_Dictionary_DE["lederbrustrüstung"] = { word = "Lederbrustrüstung", translation = "leather chest armor", note = "" }
+WordHunterWoW_Dictionary_DE["lederbrustrüstungen"] = { word = "Lederbrustrüstungen", translation = "leather chest armor", note = "" }
+WordHunterWoW_Dictionary_DE["lederfussschützer"] = { word = "Lederfußschützer", translation = "leather foot protectors", note = "" }
+WordHunterWoW_Dictionary_DE["ledergürteln"] = { word = "Ledergürteln", translation = "leather belts", note = "" }
+WordHunterWoW_Dictionary_DE["lederhandfesseln"] = { word = "Lederhandfesseln", translation = "leather handcuffs", note = "" }
+WordHunterWoW_Dictionary_DE["lederhandgelenksrüstung"] = { word = "Lederhandgelenksrüstung", translation = "leather wrist armor", note = "" }
+WordHunterWoW_Dictionary_DE["lederhandgelenksrüstungen"] = { word = "Lederhandgelenksrüstungen", translation = "leather wrist armor", note = "" }
+WordHunterWoW_Dictionary_DE["lederhandrüstung"] = { word = "Lederhandrüstung", translation = "leather hand armor", note = "" }
+WordHunterWoW_Dictionary_DE["lederhandschützer"] = { word = "Lederhandschützer", translation = "leather handguards", note = "" }
+WordHunterWoW_Dictionary_DE["lederhelmen"] = { word = "Lederhelmen", translation = "leather helmets", note = "" }
+WordHunterWoW_Dictionary_DE["lederhemd"] = { word = "Lederhemd", translation = "leather shirt", note = "" }
+WordHunterWoW_Dictionary_DE["lederjacke"] = { word = "Lederjacke", translation = "leather jacket", note = "" }
+WordHunterWoW_Dictionary_DE["lederkilt"] = { word = "Lederkilt", translation = "leather kilt", note = "" }
+WordHunterWoW_Dictionary_DE["lederkrone"] = { word = "Lederkrone", translation = "leather crown", note = "" }
+WordHunterWoW_Dictionary_DE["lederreagenzientasche"] = { word = "Lederreagenzientasche", translation = "leather reagent bag", note = "" }
+WordHunterWoW_Dictionary_DE["lederrüstungsmuster"] = { word = "Lederrüstungsmuster", translation = "leather armor pattern", note = "" }
+WordHunterWoW_Dictionary_DE["lederrüstungsschmied"] = { word = "Lederrüstungsschmied", translation = "leather Armorsmith", note = "" }
+WordHunterWoW_Dictionary_DE["lederrüstungsteilen"] = { word = "Lederrüstungsteilen", translation = "leather armor parts", note = "" }
+WordHunterWoW_Dictionary_DE["ledersattelgurt"] = { word = "Ledersattelgurt", translation = "leather saddle girth", note = "" }
+WordHunterWoW_Dictionary_DE["lederschulterklappen"] = { word = "Lederschulterklappen", translation = "leather shoulder boards", note = "" }
+WordHunterWoW_Dictionary_DE["lederschulterrüstung"] = { word = "Lederschulterrüstung", translation = "leather shoulder armor", note = "" }
+WordHunterWoW_Dictionary_DE["lederschulterrüstungen"] = { word = "Lederschulterrüstungen", translation = "leather shoulder armor", note = "" }
+WordHunterWoW_Dictionary_DE["lederschulterstücke"] = { word = "Lederschulterstücke", translation = "leather pauldrons", note = "" }
+WordHunterWoW_Dictionary_DE["lederschulterstücken"] = { word = "Lederschulterstücken", translation = "leather pauldrons", note = "" }
+WordHunterWoW_Dictionary_DE["lederspezialisierung"] = { word = "Lederspezialisierung", translation = "leather specialization", note = "" }
+WordHunterWoW_Dictionary_DE["lederverarbeitungsgrundlagen"] = { word = "Lederverarbeitungsgrundlagen", translation = "leatherworking Basics", note = "" }
+WordHunterWoW_Dictionary_DE["lederverarbeitungsmustern"] = { word = "Lederverarbeitungsmustern", translation = "leatherworking patterns", note = "" }
+WordHunterWoW_Dictionary_DE["lederverarbeitungsschild"] = { word = "Lederverarbeitungsschild", translation = "leatherworking shield", note = "" }
+WordHunterWoW_Dictionary_DE["lederverarbeitungswaren"] = { word = "Lederverarbeitungswaren", translation = "leatherworking goods", note = "" }
+WordHunterWoW_Dictionary_DE["leereeinschlag"] = { word = "Leereeinschlag", translation = "Void impact", note = "" }
+WordHunterWoW_Dictionary_DE["leerenansturm"] = { word = "Leerenansturm", translation = "Void Rush", note = "" }
+WordHunterWoW_Dictionary_DE["leerenatem"] = { word = "Leerenatem", translation = "Void Breath", note = "" }
+WordHunterWoW_Dictionary_DE["leerenauflösung"] = { word = "Leerenauflösung", translation = "Void resolution", note = "" }
+WordHunterWoW_Dictionary_DE["leerenblick"] = { word = "Leerenblick", translation = "Void stare", note = "" }
+WordHunterWoW_Dictionary_DE["leerenblitzsalve"] = { word = "Leerenblitzsalve", translation = "Void Lightning Volley", note = "" }
+WordHunterWoW_Dictionary_DE["leerendiffusion"] = { word = "Leerendiffusion", translation = "Void diffusion", note = "" }
+WordHunterWoW_Dictionary_DE["leerenelfe"] = { word = "Leerenelfe", translation = "Void Elf", note = "" }
+WordHunterWoW_Dictionary_DE["leerenernte"] = { word = "Leerenernte", translation = "Void Harvest", note = "" }
+WordHunterWoW_Dictionary_DE["leereneruptionen"] = { word = "Leereneruptionen", translation = "Void Eruptions", note = "" }
+WordHunterWoW_Dictionary_DE["leerenflucht"] = { word = "Leerenflucht", translation = "Void Escape", note = "" }
+WordHunterWoW_Dictionary_DE["leerenform"] = { word = "Leerenform", translation = "Void form", note = "" }
+WordHunterWoW_Dictionary_DE["leerenfraktur"] = { word = "Leerenfraktur", translation = "Void fracture", note = "" }
+WordHunterWoW_Dictionary_DE["leerengeborener"] = { word = "Leerengeborener", translation = "voidborn", note = "" }
+WordHunterWoW_Dictionary_DE["leerengebundenen"] = { word = "leerengebundenen", translation = "void-bound", note = "" }
+WordHunterWoW_Dictionary_DE["leerengefängnis"] = { word = "Leerengefängnis", translation = "Void Prison", note = "" }
+WordHunterWoW_Dictionary_DE["leerengriff"] = { word = "Leerengriff", translation = "Void Grip", note = "" }
+WordHunterWoW_Dictionary_DE["leerenheulen"] = { word = "Leerenheulen", translation = "Void Howl", note = "" }
+WordHunterWoW_Dictionary_DE["leerenhund"] = { word = "Leerenhund", translation = "voidhound", note = "" }
+WordHunterWoW_Dictionary_DE["leerenimpuls"] = { word = "Leerenimpuls", translation = "Void Impulse", note = "" }
+WordHunterWoW_Dictionary_DE["leereninfusion"] = { word = "Leereninfusion", translation = "Void Infusion", note = "" }
+WordHunterWoW_Dictionary_DE["leerenkanal"] = { word = "Leerenkanal", translation = "Void Channel", note = "" }
+WordHunterWoW_Dictionary_DE["leerenkanalisierung"] = { word = "Leerenkanalisierung", translation = "Void Channeling", note = "" }
+WordHunterWoW_Dictionary_DE["leerenkollaps"] = { word = "Leerenkollaps", translation = "Void collapse", note = "" }
+WordHunterWoW_Dictionary_DE["leerenkranz"] = { word = "Leerenkranz", translation = "Void wreath", note = "" }
+WordHunterWoW_Dictionary_DE["leerenkräften"] = { word = "Leerenkräften", translation = "Void powers", note = "" }
+WordHunterWoW_Dictionary_DE["leerenlichtwoge"] = { word = "Leerenlichtwoge", translation = "Void Light Wave", note = "" }
+WordHunterWoW_Dictionary_DE["leerenloch"] = { word = "Leerenloch", translation = "void hole", note = "" }
+WordHunterWoW_Dictionary_DE["leerennarbenauslöschung"] = { word = "Leerennarbenauslöschung", translation = "voidscar Annihilation", note = "" }
+WordHunterWoW_Dictionary_DE["leerenpeitsche"] = { word = "Leerenpeitsche", translation = "Void Whip", note = "" }
+WordHunterWoW_Dictionary_DE["leerenrissteleport"] = { word = "Leerenrissteleport", translation = "Void Rift Teleport", note = "" }
+WordHunterWoW_Dictionary_DE["leerenruptur"] = { word = "Leerenruptur", translation = "Void rupture", note = "" }
+WordHunterWoW_Dictionary_DE["leerenschattierer"] = { word = "Leerenschattierer", translation = "Void Shader", note = "" }
+WordHunterWoW_Dictionary_DE["leerenschlitzer"] = { word = "Leerenschlitzer", translation = "Void Slasher", note = "" }
+WordHunterWoW_Dictionary_DE["leerenschwarm"] = { word = "Leerenschwarm", translation = "Void Swarm", note = "" }
+WordHunterWoW_Dictionary_DE["leerensiegeln"] = { word = "Leerensiegeln", translation = "Void sealing", note = "" }
+WordHunterWoW_Dictionary_DE["leerenstachel"] = { word = "Leerenstachel", translation = "Void Spike", note = "" }
+WordHunterWoW_Dictionary_DE["leerenstoffamicia"] = { word = "Leerenstoffamicia", translation = "voidstoffamicia", note = "" }
+WordHunterWoW_Dictionary_DE["leerenstoffarmschienen"] = { word = "Leerenstoffarmschienen", translation = "voidcloth Bracers", note = "" }
+WordHunterWoW_Dictionary_DE["leerenstoffdiadem"] = { word = "Leerenstoffdiadem", translation = "Void cloth tiara", note = "" }
+WordHunterWoW_Dictionary_DE["leerenstoffgamaschen"] = { word = "Leerenstoffgamaschen", translation = "Void cloth leggings", note = "" }
+WordHunterWoW_Dictionary_DE["leerenstoffhandschuhe"] = { word = "Leerenstoffhandschuhe", translation = "voidcloth gloves", note = "" }
+WordHunterWoW_Dictionary_DE["leerenstoffhose"] = { word = "Leerenstoffhose", translation = "voidcloth pants", note = "" }
+WordHunterWoW_Dictionary_DE["leerenstoffkopfputz"] = { word = "Leerenstoffkopfputz", translation = "Void cloth headdress", note = "" }
+WordHunterWoW_Dictionary_DE["leerenstoffkordel"] = { word = "Leerenstoffkordel", translation = "Void cloth cord", note = "" }
+WordHunterWoW_Dictionary_DE["leerenstoffmanschetten"] = { word = "Leerenstoffmanschetten", translation = "Void cloth cuffs", note = "" }
+WordHunterWoW_Dictionary_DE["leerenstoffmantel"] = { word = "Leerenstoffmantel", translation = "Void Cloth Coat", note = "" }
+WordHunterWoW_Dictionary_DE["leerenstoffroben"] = { word = "Leerenstoffroben", translation = "voidcloth robes", note = "" }
+WordHunterWoW_Dictionary_DE["leerenstoffsandalen"] = { word = "Leerenstoffsandalen", translation = "Void cloth sandals", note = "" }
+WordHunterWoW_Dictionary_DE["leerenstoffschärpe"] = { word = "Leerenstoffschärpe", translation = "voidcloth sash", note = "" }
+WordHunterWoW_Dictionary_DE["leerenstoffstiefel"] = { word = "Leerenstoffstiefel", translation = "voidcloth boots", note = "" }
+WordHunterWoW_Dictionary_DE["leerenstofftracht"] = { word = "Leerenstofftracht", translation = "Void cloth costume", note = "" }
+WordHunterWoW_Dictionary_DE["leerentanz"] = { word = "Leerentanz", translation = "Void Dance", note = "" }
+WordHunterWoW_Dictionary_DE["leerentruppen"] = { word = "Leerentruppen", translation = "Void Troops", note = "" }
+WordHunterWoW_Dictionary_DE["leerentränke"] = { word = "Leerentränke", translation = "Void Potions", note = "" }
+WordHunterWoW_Dictionary_DE["leerentränken"] = { word = "Leerentränken", translation = "void potions", note = "dative plural of Leerentrank (not drinking)" }
+WordHunterWoW_Dictionary_DE["leerenverseuchter"] = { word = "leerenverseuchter", translation = "void-contaminated", note = "" }
+WordHunterWoW_Dictionary_DE["leerenverwunden"] = { word = "Leerenverwunden", translation = "Void Wounded", note = "" }
+WordHunterWoW_Dictionary_DE["leerenzustand"] = { word = "Leerenzustand", translation = "void state", note = "" }
+WordHunterWoW_Dictionary_DE["leerruf"] = { word = "Leerruf", translation = "idle call", note = "" }
+WordHunterWoW_Dictionary_DE["leerzuräumen"] = { word = "leerzuräumen", translation = "to clear out", note = "" }
+WordHunterWoW_Dictionary_DE["legionenschlächter"] = { word = "Legionenschlächter", translation = "legion Slayer", note = "" }
+WordHunterWoW_Dictionary_DE["legionit"] = { word = "Legionit", translation = "legionite", note = "" }
+WordHunterWoW_Dictionary_DE["legionitbarren"] = { word = "Legionitbarren", translation = "legionite bars", note = "" }
+WordHunterWoW_Dictionary_DE["legioniten"] = { word = "Legioniten", translation = "legionites", note = "" }
+WordHunterWoW_Dictionary_DE["legionsbombardierung"] = { word = "Legionsbombardierung", translation = "legion bombardment", note = "" }
+WordHunterWoW_Dictionary_DE["lehnstuhl"] = { word = "Lehnstuhl", translation = "armchair", note = "" }
+WordHunterWoW_Dictionary_DE["lehrlingsbergbau"] = { word = "Lehrlingsbergbau", translation = "apprentice mining", note = "" }
+WordHunterWoW_Dictionary_DE["lehrlingsbergbaurucksack"] = { word = "Lehrlingsbergbaurucksack", translation = "apprentice mining backpack", note = "" }
+WordHunterWoW_Dictionary_DE["lehrlingsgürtel"] = { word = "Lehrlingsgürtel", translation = "apprentice belt", note = "" }
+WordHunterWoW_Dictionary_DE["lehrlingskräuterbeutel"] = { word = "Lehrlingskräuterbeutel", translation = "apprentice herb bag", note = "" }
+WordHunterWoW_Dictionary_DE["lehrlingskräuterkunde"] = { word = "Lehrlingskräuterkunde", translation = "apprentice Herbology", note = "" }
+WordHunterWoW_Dictionary_DE["lehrlingskürschnersäckchen"] = { word = "Lehrlingskürschnersäckchen", translation = "apprentice furrier bag", note = "" }
+WordHunterWoW_Dictionary_DE["lehrlingsschneiderei"] = { word = "Lehrlingsschneiderei", translation = "apprentice tailoring", note = "" }
+WordHunterWoW_Dictionary_DE["lehrlingszauberstab"] = { word = "Lehrlingszauberstab", translation = "apprentice wand", note = "" }
+WordHunterWoW_Dictionary_DE["leibhaftiger"] = { word = "leibhaftiger", translation = "more physical", note = "" }
+WordHunterWoW_Dictionary_DE["leibwächterschrumpfer"] = { word = "Leibwächterschrumpfer", translation = "bodyguard shrinker", note = "" }
+WordHunterWoW_Dictionary_DE["leichenfledderer"] = { word = "Leichenfledderer", translation = "corpse-fedger", note = "" }
+WordHunterWoW_Dictionary_DE["leichenfresserpanzer"] = { word = "Leichenfresserpanzer", translation = "corpse Eater Tank", note = "" }
+WordHunterWoW_Dictionary_DE["leichenfressers"] = { word = "Leichenfressers", translation = "corpse eater", note = "" }
+WordHunterWoW_Dictionary_DE["leichenhacker"] = { word = "Leichenhacker", translation = "corpse hacker", note = "" }
+WordHunterWoW_Dictionary_DE["leichenschlangen"] = { word = "Leichenschlangen", translation = "corpse snakes", note = "" }
+WordHunterWoW_Dictionary_DE["leidenschaftlichen"] = { word = "leidenschaftlichen", translation = "passionate", note = "" }
+WordHunterWoW_Dictionary_DE["leinenreagenzientasche"] = { word = "Leinenreagenzientasche", translation = "linen reagent bag", note = "" }
+WordHunterWoW_Dictionary_DE["leinensack"] = { word = "Leinensack", translation = "linen bag", note = "" }
+WordHunterWoW_Dictionary_DE["leistungsverbessernde"] = { word = "Leistungsverbessernde", translation = "performance enhancers", note = "" }
+WordHunterWoW_Dictionary_DE["leistungswiederholung"] = { word = "Leistungswiederholung", translation = "performance repetition", note = "" }
+WordHunterWoW_Dictionary_DE["leopardenkopf"] = { word = "Leopardenkopf", translation = "leopard head", note = "" }
+WordHunterWoW_Dictionary_DE["leopardenpelz"] = { word = "Leopardenpelz", translation = "leopard fur", note = "" }
+WordHunterWoW_Dictionary_DE["lesbare"] = { word = "lesbare", translation = "readable", note = "" }
+WordHunterWoW_Dictionary_DE["lescovars"] = { word = "Lescovars", translation = "Lescovar's", note = "genitive of Lescovar" }
+WordHunterWoW_Dictionary_DE["leuchtrakete"] = { word = "Leuchtrakete", translation = "flare rocket", note = "" }
+WordHunterWoW_Dictionary_DE["leuchtsteingurt"] = { word = "Leuchtsteingurt", translation = "luminous stone belt", note = "" }
+WordHunterWoW_Dictionary_DE["levitationsgerät"] = { word = "Levitationsgerät", translation = "levitation device", note = "" }
+WordHunterWoW_Dictionary_DE["lexikon-bezogenen"] = { word = "Lexikon-bezogenen", translation = "lexicon-related", note = "" }
+WordHunterWoW_Dictionary_DE["lexikonbezogenen"] = { word = "lexikonbezogenen", translation = "lexicon-related", note = "" }
+WordHunterWoW_Dictionary_DE["leyberührte"] = { word = "Leyberührte", translation = "leytouched", note = "" }
+WordHunterWoW_Dictionary_DE["leydragoners"] = { word = "Leydragoners", translation = "Leydragoner's", note = "genitive of Leydragoner" }
+WordHunterWoW_Dictionary_DE["leyliniengespür"] = { word = "Leyliniengespür", translation = "ley line sense", note = "" }
+WordHunterWoW_Dictionary_DE["leylinienkonvergenz"] = { word = "Leylinienkonvergenz", translation = "ley line convergence", note = "" }
+WordHunterWoW_Dictionary_DE["leylinienmatrix"] = { word = "Leylinienmatrix", translation = "ley line matrix", note = "" }
+WordHunterWoW_Dictionary_DE["leylinienmeisterschaft"] = { word = "Leylinienmeisterschaft", translation = "leyline Championship", note = "" }
+WordHunterWoW_Dictionary_DE["leyportal"] = { word = "Leyportal", translation = "ley portal", note = "" }
+WordHunterWoW_Dictionary_DE["leysteinflöz"] = { word = "Leysteinflöz", translation = "leystein seam", note = "" }
+WordHunterWoW_Dictionary_DE["leysteinhelms"] = { word = "Leysteinhelms", translation = "Leysteinhelm's", note = "genitive of Leysteinhelm" }
+WordHunterWoW_Dictionary_DE["leysteinschlacke"] = { word = "Leysteinschlacke", translation = "leystone slag", note = "" }
+WordHunterWoW_Dictionary_DE["lichbann"] = { word = "Lichbann", translation = "lightbane", note = "" }
+WordHunterWoW_Dictionary_DE["lichtberührter"] = { word = "Lichtberührter", translation = "light-touched", note = "" }
+WordHunterWoW_Dictionary_DE["lichtbeschuss"] = { word = "Lichtbeschuss", translation = "light bombardment", note = "" }
+WordHunterWoW_Dictionary_DE["lichtbrechender"] = { word = "Lichtbrechender", translation = "more light-refracting", note = "" }
+WordHunterWoW_Dictionary_DE["lichteruption"] = { word = "Lichteruption", translation = "light flare", note = "" }
+WordHunterWoW_Dictionary_DE["lichtgezeichnete"] = { word = "Lichtgezeichnete", translation = "light-drawn", note = "" }
+WordHunterWoW_Dictionary_DE["lichtoriginator"] = { word = "Lichtoriginator", translation = "light originator", note = "" }
+WordHunterWoW_Dictionary_DE["lichtparameter"] = { word = "Lichtparameter", translation = "light parameters", note = "" }
+WordHunterWoW_Dictionary_DE["lichtrausch"] = { word = "Lichtrausch", translation = "rush of light", note = "" }
+WordHunterWoW_Dictionary_DE["lichtregen"] = { word = "Lichtregen", translation = "rain of light", note = "" }
+WordHunterWoW_Dictionary_DE["lichtschmiededolch"] = { word = "Lichtschmiededolch", translation = "lightforge dagger", note = "" }
+WordHunterWoW_Dictionary_DE["lichtschmiedehammer"] = { word = "Lichtschmiedehammer", translation = "lightsmith's hammer", note = "" }
+WordHunterWoW_Dictionary_DE["lichtschmiedestab"] = { word = "Lichtschmiedestab", translation = "lightforge staff", note = "" }
+WordHunterWoW_Dictionary_DE["lichtschwingendrachenfalke"] = { word = "Lichtschwingendrachenfalke", translation = "lightwing Kitehawk", note = "" }
+WordHunterWoW_Dictionary_DE["lichtsegen"] = { word = "Lichtsegen", translation = "blessing of light", note = "" }
+WordHunterWoW_Dictionary_DE["lichtspitze"] = { word = "Lichtspitze", translation = "light tip", note = "" }
+WordHunterWoW_Dictionary_DE["lichtsplitterstrahl"] = { word = "Lichtsplitterstrahl", translation = "light splitter beam", note = "" }
+WordHunterWoW_Dictionary_DE["lichtsturmschaden"] = { word = "Lichtsturmschaden", translation = "lightstorm damage", note = "" }
+WordHunterWoW_Dictionary_DE["lichtsturz"] = { word = "Lichtsturz", translation = "lightfall", note = "" }
+WordHunterWoW_Dictionary_DE["lichtsuchers"] = { word = "Lichtsuchers", translation = "light seeker", note = "" }
+WordHunterWoW_Dictionary_DE["lichttrinkerbindungen"] = { word = "Lichttrinkerbindungen", translation = "light Drinker Bonds", note = "" }
+WordHunterWoW_Dictionary_DE["lichttrinkergürtelbund"] = { word = "Lichttrinkergürtelbund", translation = "light drinker belt waistband", note = "" }
+WordHunterWoW_Dictionary_DE["lichttrinkerhandschuhe"] = { word = "Lichttrinkerhandschuhe", translation = "light drinking gloves", note = "" }
+WordHunterWoW_Dictionary_DE["lichttrinkerkapuze"] = { word = "Lichttrinkerkapuze", translation = "light drinker hood", note = "" }
+WordHunterWoW_Dictionary_DE["lichttrinkerkniehosen"] = { word = "Lichttrinkerkniehosen", translation = "light drinker breeches", note = "" }
+WordHunterWoW_Dictionary_DE["lichttrinkerschultern"] = { word = "Lichttrinkerschultern", translation = "light Drinker Shoulders", note = "" }
+WordHunterWoW_Dictionary_DE["lichttrinkerstiefel"] = { word = "Lichttrinkerstiefel", translation = "light Drinker Boots", note = "" }
+WordHunterWoW_Dictionary_DE["lichttrinkerwams"] = { word = "Lichttrinkerwams", translation = "light drinker jerkin", note = "" }
+WordHunterWoW_Dictionary_DE["lichttränke"] = { word = "Lichttränke", translation = "light potions", note = "" }
+WordHunterWoW_Dictionary_DE["lichttränken"] = { word = "Lichttränken", translation = "light potions", note = "" }
+WordHunterWoW_Dictionary_DE["lichtungsviperngift"] = { word = "Lichtungsviperngift", translation = "glade viper venom", note = "" }
+WordHunterWoW_Dictionary_DE["lichtwahn"] = { word = "Lichtwahn", translation = "light madness", note = "" }
+WordHunterWoW_Dictionary_DE["lichtwappenhammer"] = { word = "Lichtwappenhammer", translation = "light coat of arms hammer", note = "" }
+WordHunterWoW_Dictionary_DE["lieblingshut"] = { word = "Lieblingshut", translation = "favorite hat", note = "" }
+WordHunterWoW_Dictionary_DE["lieblingskampfhaustier"] = { word = "Lieblingskampfhaustier", translation = "favorite battle pet", note = "" }
+WordHunterWoW_Dictionary_DE["lieblingsreittiere"] = { word = "Lieblingsreittiere", translation = "favorite mounts", note = "" }
+WordHunterWoW_Dictionary_DE["lieferanweisungen"] = { word = "Lieferanweisungen", translation = "delivery instructions", note = "" }
+WordHunterWoW_Dictionary_DE["lieferbeleg"] = { word = "Lieferbeleg", translation = "delivery receipt", note = "" }
+WordHunterWoW_Dictionary_DE["lieferbot"] = { word = "Lieferbot", translation = "delivery bot", note = "" }
+WordHunterWoW_Dictionary_DE["lilalaunelauf"] = { word = "Lilalaunelauf", translation = "purple mood run", note = "" }
+WordHunterWoW_Dictionary_DE["lilanes"] = { word = "Lilanes", translation = "Lilane's", note = "genitive of Lilane" }
+WordHunterWoW_Dictionary_DE["lilliths"] = { word = "Lilliths", translation = "Lillith's", note = "genitive of Lillith" }
+WordHunterWoW_Dictionary_DE["linkuekämpferzeichen"] = { word = "Linkuekämpferzeichen", translation = "linkue fighter sign", note = "" }
+WordHunterWoW_Dictionary_DE["listigkeit"] = { word = "Listigkeit", translation = "cunning", note = "" }
+WordHunterWoW_Dictionary_DE["lithischer"] = { word = "Lithischer", translation = "more lithic", note = "" }
+WordHunterWoW_Dictionary_DE["loaformers"] = { word = "Loaformers", translation = "Loaformer's", note = "genitive of Loaformer" }
+WordHunterWoW_Dictionary_DE["loageweihter"] = { word = "Loageweihter", translation = "Loa consecrated", note = "" }
+WordHunterWoW_Dictionary_DE["loagötze"] = { word = "Loagötze", translation = "Loa idol", note = "" }
+WordHunterWoW_Dictionary_DE["loathebs"] = { word = "Loathebs", translation = "Loatheb's", note = "genitive of Loatheb" }
+WordHunterWoW_Dictionary_DE["loatotem"] = { word = "Loatotem", translation = "loa totem", note = "" }
+WordHunterWoW_Dictionary_DE["loawaffe"] = { word = "Loawaffe", translation = "Loa weapon", note = "" }
+WordHunterWoW_Dictionary_DE["lockpfeife"] = { word = "Lockpfeife", translation = "decoy whistle", note = "" }
+WordHunterWoW_Dictionary_DE["logikleitring"] = { word = "Logikleitring", translation = "logic guide ring", note = "" }
+WordHunterWoW_Dictionary_DE["lohenwindstoss"] = { word = "Lohenwindstoß", translation = "blazing gust of wind", note = "" }
+WordHunterWoW_Dictionary_DE["lols"] = { word = "LOLs", translation = "LOL's", note = "genitive of LOL" }
+WordHunterWoW_Dictionary_DE["lonetrees"] = { word = "Lonetrees", translation = "Lonetree's", note = "genitive of Lonetree" }
+WordHunterWoW_Dictionary_DE["longhorns"] = { word = "Longhorns", translation = "Longhorn's", note = "genitive of Longhorn" }
+WordHunterWoW_Dictionary_DE["lookies"] = { word = "Lookies", translation = "Lookie's", note = "genitive of Lookie" }
+WordHunterWoW_Dictionary_DE["lordaeronwache"] = { word = "Lordaeronwache", translation = "Lordaeron Guard", note = "" }
+WordHunterWoW_Dictionary_DE["lordmarschall"] = { word = "Lordmarschall", translation = "lord Marshal", note = "" }
+WordHunterWoW_Dictionary_DE["lorica"] = { word = "Lorica", translation = "lorica", note = "" }
+WordHunterWoW_Dictionary_DE["loszulösen"] = { word = "loszulösen", translation = "to detach", note = "" }
+WordHunterWoW_Dictionary_DE["lotusklaue"] = { word = "Lotusklaue", translation = "lotus Claw", note = "" }
+WordHunterWoW_Dictionary_DE["luchsauge"] = { word = "Luchsauge", translation = "lynx eye", note = "" }
+WordHunterWoW_Dictionary_DE["lucifrons"] = { word = "Lucifrons", translation = "Lucifron's", note = "genitive of Lucifron" }
+WordHunterWoW_Dictionary_DE["luft-crescendo"] = { word = "Luft-Crescendo", translation = "air crescendo", note = "" }
+WordHunterWoW_Dictionary_DE["luftabwehrgeschütz"] = { word = "Luftabwehrgeschütz", translation = "anti-aircraft gun", note = "" }
+WordHunterWoW_Dictionary_DE["luftabwehrrakete"] = { word = "Luftabwehrrakete", translation = "anti-aircraft missile", note = "" }
+WordHunterWoW_Dictionary_DE["luftakolythen"] = { word = "Luftakolythen", translation = "air Acolytes", note = "" }
+WordHunterWoW_Dictionary_DE["luftedelsteinen"] = { word = "Luftedelsteinen", translation = "air Gems", note = "" }
+WordHunterWoW_Dictionary_DE["luftelementarkern"] = { word = "Luftelementarkern", translation = "air elemental core", note = "" }
+WordHunterWoW_Dictionary_DE["luftelementars"] = { word = "Luftelementars", translation = "air Elemental", note = "" }
+WordHunterWoW_Dictionary_DE["luftgewehrpunkte"] = { word = "Luftgewehrpunkte", translation = "air rifle points", note = "" }
+WordHunterWoW_Dictionary_DE["luftgewehrspiel"] = { word = "Luftgewehrspiel", translation = "air rifle game", note = "" }
+WordHunterWoW_Dictionary_DE["luftgleiten"] = { word = "Luftgleiten", translation = "air gliding", note = "" }
+WordHunterWoW_Dictionary_DE["luftiges"] = { word = "Luftiges", translation = "airy", note = "" }
+WordHunterWoW_Dictionary_DE["luftklage"] = { word = "Luftklage", translation = "air lawsuit", note = "" }
+WordHunterWoW_Dictionary_DE["luftkonstruktkern"] = { word = "Luftkonstruktkern", translation = "air construct core", note = "" }
+WordHunterWoW_Dictionary_DE["luftsprung"] = { word = "Luftsprung", translation = "jump in the air", note = "" }
+WordHunterWoW_Dictionary_DE["lunarausstoss"] = { word = "Lunarausstoß", translation = "lunar Ejection", note = "" }
+WordHunterWoW_Dictionary_DE["lunardurchdringung"] = { word = "Lunardurchdringung", translation = "lunar penetration", note = "" }
+WordHunterWoW_Dictionary_DE["lunarentlüftung"] = { word = "Lunarentlüftung", translation = "luna vent", note = "" }
+WordHunterWoW_Dictionary_DE["lunarer"] = { word = "Lunarer", translation = "lunar", note = "" }
+WordHunterWoW_Dictionary_DE["lunarfeuer"] = { word = "Lunarfeuer", translation = "lunar Fire", note = "" }
+WordHunterWoW_Dictionary_DE["lunarmarkierung"] = { word = "Lunarmarkierung", translation = "lunar marking", note = "" }
+WordHunterWoW_Dictionary_DE["lunarmarkierungsschutz"] = { word = "Lunarmarkierungsschutz", translation = "lunar marker protection", note = "" }
+WordHunterWoW_Dictionary_DE["lunarruf"] = { word = "Lunarruf", translation = "lunar call", note = "" }
+WordHunterWoW_Dictionary_DE["lunarspur"] = { word = "Lunarspur", translation = "lunar trail", note = "" }
+WordHunterWoW_Dictionary_DE["lunarsättigung"] = { word = "Lunarsättigung", translation = "lunar saturation", note = "" }
+WordHunterWoW_Dictionary_DE["lunarverfall"] = { word = "Lunarverfall", translation = "lunar decay", note = "" }
+WordHunterWoW_Dictionary_DE["luxusurlaubsangebote"] = { word = "Luxusurlaubsangebote", translation = "luxury vacation deals", note = "" }
+WordHunterWoW_Dictionary_DE["luziden"] = { word = "luziden", translation = "lucid", note = "" }
+WordHunterWoW_Dictionary_DE["lycaras"] = { word = "Lycaras", translation = "Lycara's", note = "genitive of Lycara" }
+WordHunterWoW_Dictionary_DE["lärmbelastung"] = { word = "Lärmbelastung", translation = "noise pollution", note = "" }
+WordHunterWoW_Dictionary_DE["lärms"] = { word = "Lärms", translation = "noise", note = "" }
+WordHunterWoW_Dictionary_DE["läuferzug"] = { word = "Läuferzug", translation = "runner move", note = "" }
+WordHunterWoW_Dictionary_DE["löchrige"] = { word = "Löchrige", translation = "holy", note = "" }
+WordHunterWoW_Dictionary_DE["lötnähte"] = { word = "Lötnähte", translation = "soldered seams", note = "" }
+WordHunterWoW_Dictionary_DE["löwenfell"] = { word = "Löwenfell", translation = "lion skin", note = "" }
+WordHunterWoW_Dictionary_DE["löwenfelle"] = { word = "Löwenfelle", translation = "lion skins", note = "" }
+WordHunterWoW_Dictionary_DE["löwenherzrüstkammer"] = { word = "Löwenherzrüstkammer", translation = "lionheart Armory Chamber", note = "" }
+WordHunterWoW_Dictionary_DE["maatparms"] = { word = "Maatparms", translation = "Maatparm's", note = "genitive of Maatparm" }
+WordHunterWoW_Dictionary_DE["machtdemonstrationen"] = { word = "Machtdemonstrationen", translation = "shows of force", note = "" }
+WordHunterWoW_Dictionary_DE["machtentzug"] = { word = "Machtentzug", translation = "deprivation of power", note = "" }
+WordHunterWoW_Dictionary_DE["machtpotenzial"] = { word = "Machtpotenzial", translation = "power potential", note = "" }
+WordHunterWoW_Dictionary_DE["machtprobe"] = { word = "Machtprobe", translation = "test of strength", note = "" }
+WordHunterWoW_Dictionary_DE["machtraub"] = { word = "Machtraub", translation = "theft of power", note = "" }
+WordHunterWoW_Dictionary_DE["machtregulierung"] = { word = "Machtregulierung", translation = "power regulation", note = "" }
+WordHunterWoW_Dictionary_DE["machtschlag"] = { word = "Machtschlag", translation = "power Strike", note = "" }
+WordHunterWoW_Dictionary_DE["magentafarbener"] = { word = "Magentafarbener", translation = "magenta", note = "" }
+WordHunterWoW_Dictionary_DE["maggrans"] = { word = "Maggrans", translation = "Maggran's", note = "genitive of Maggran" }
+WordHunterWoW_Dictionary_DE["magicuskordel"] = { word = "Magicuskordel", translation = "magicus cord", note = "" }
+WordHunterWoW_Dictionary_DE["magieabsorbator"] = { word = "Magieabsorbator", translation = "magic absorber", note = "" }
+WordHunterWoW_Dictionary_DE["magiekämpfer"] = { word = "Magiekämpfer", translation = "magic Fighter", note = "" }
+WordHunterWoW_Dictionary_DE["magiepartikel"] = { word = "Magiepartikel", translation = "magic particles", note = "" }
+WordHunterWoW_Dictionary_DE["magiepartikeln"] = { word = "Magiepartikeln", translation = "magic particles", note = "" }
+WordHunterWoW_Dictionary_DE["magierblutelixier"] = { word = "Magierblutelixier", translation = "mageblood elixir", note = "" }
+WordHunterWoW_Dictionary_DE["magierblutelixirs"] = { word = "Magierblutelixirs", translation = "mage Blood Elixir", note = "" }
+WordHunterWoW_Dictionary_DE["magierjägers"] = { word = "Magierjägers", translation = "mage Hunters", note = "" }
+WordHunterWoW_Dictionary_DE["magierkonklave"] = { word = "Magierkonklave", translation = "mage Conclave", note = "" }
+WordHunterWoW_Dictionary_DE["magierringnetzwerk"] = { word = "Magierringnetzwerk", translation = "mage Ring Network", note = "" }
+WordHunterWoW_Dictionary_DE["magieschaden-absorption"] = { word = "Magieschaden-Absorption", translation = "magic Damage Absorption", note = "" }
+WordHunterWoW_Dictionary_DE["magiestoffreagenzientasche"] = { word = "Magiestoffreagenzientasche", translation = "magic Cloth Reagent Bag", note = "" }
+WordHunterWoW_Dictionary_DE["magietrennenden"] = { word = "magietrennenden", translation = "magic separating", note = "" }
+WordHunterWoW_Dictionary_DE["magistergugel"] = { word = "Magistergugel", translation = "magister's hood", note = "Gugel = medieval hood/cowl" }
+WordHunterWoW_Dictionary_DE["magmaball"] = { word = "Magmaball", translation = "magma ball", note = "" }
+WordHunterWoW_Dictionary_DE["magmabombe"] = { word = "Magmabombe", translation = "magma bomb", note = "" }
+WordHunterWoW_Dictionary_DE["magmaeruption"] = { word = "Magmaeruption", translation = "magma eruption", note = "" }
+WordHunterWoW_Dictionary_DE["magmafaust"] = { word = "Magmafaust", translation = "magma fist", note = "" }
+WordHunterWoW_Dictionary_DE["magmafluss"] = { word = "Magmafluss", translation = "magma flow", note = "" }
+WordHunterWoW_Dictionary_DE["magmahauers"] = { word = "Magmahauers", translation = "Magmahauer's", note = "genitive of Magmahauer" }
+WordHunterWoW_Dictionary_DE["magmastrahlen"] = { word = "Magmastrahlen", translation = "magma rays", note = "" }
+WordHunterWoW_Dictionary_DE["magmawurm"] = { word = "Magmawurm", translation = "magma worm", note = "" }
+WordHunterWoW_Dictionary_DE["magmaüberschuss"] = { word = "Magmaüberschuss", translation = "magma excess", note = "" }
+WordHunterWoW_Dictionary_DE["magramklans"] = { word = "Magramklans", translation = "magram clan", note = "" }
+WordHunterWoW_Dictionary_DE["magusamicia"] = { word = "Magusamicia", translation = "Magusamicia", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["magusbeinkleider"] = { word = "Magusbeinkleider", translation = "magus leggings", note = "" }
+WordHunterWoW_Dictionary_DE["magusfusslappen"] = { word = "Magusfußlappen", translation = "magus foot flap", note = "" }
+WordHunterWoW_Dictionary_DE["magusgewandung"] = { word = "Magusgewandung", translation = "magus garb", note = "" }
+WordHunterWoW_Dictionary_DE["magusgugel"] = { word = "Magusgugel", translation = "magus's hood", note = "Gugel = medieval hood/cowl" }
+WordHunterWoW_Dictionary_DE["magusgürtel"] = { word = "Magusgürtel", translation = "magus Belt", note = "" }
+WordHunterWoW_Dictionary_DE["magushandschuhe"] = { word = "Magushandschuhe", translation = "magus Gloves", note = "" }
+WordHunterWoW_Dictionary_DE["magushandschützer"] = { word = "Magushandschützer", translation = "magus Handguards", note = "" }
+WordHunterWoW_Dictionary_DE["magushose"] = { word = "Magushose", translation = "magus pants", note = "" }
+WordHunterWoW_Dictionary_DE["maguskapuze"] = { word = "Maguskapuze", translation = "magus Hood", note = "" }
+WordHunterWoW_Dictionary_DE["magusmanschetten"] = { word = "Magusmanschetten", translation = "magus cuffs", note = "" }
+WordHunterWoW_Dictionary_DE["magusmantel"] = { word = "Magusmantel", translation = "magus Mantle", note = "" }
+WordHunterWoW_Dictionary_DE["magusroben"] = { word = "Magusroben", translation = "magus robes", note = "" }
+WordHunterWoW_Dictionary_DE["magusschärpe"] = { word = "Magusschärpe", translation = "magus Sash", note = "" }
+WordHunterWoW_Dictionary_DE["magusstiefel"] = { word = "Magusstiefel", translation = "magus boots", note = "" }
+WordHunterWoW_Dictionary_DE["maharishi"] = { word = "Maharishi", translation = "maharishi", note = "" }
+WordHunterWoW_Dictionary_DE["mahltechniken"] = { word = "Mahltechniken", translation = "grinding techniques", note = "" }
+WordHunterWoW_Dictionary_DE["mahrblatt"] = { word = "Mahrblatt", translation = "nightmare leaf", note = "Mahr (nightmare spirit) + blatt (leaf)" }
+WordHunterWoW_Dictionary_DE["makroraketenmassaker"] = { word = "Makroraketenmassaker", translation = "macro rocket massacre", note = "" }
+WordHunterWoW_Dictionary_DE["malekis"] = { word = "Malekis", translation = "Maleki's", note = "genitive of Maleki" }
+WordHunterWoW_Dictionary_DE["malgens"] = { word = "Malgens", translation = "Malgen's", note = "genitive of Malgen" }
+WordHunterWoW_Dictionary_DE["malkoroks"] = { word = "Malkoroks", translation = "Malkorok's", note = "genitive of Malkorok" }
+WordHunterWoW_Dictionary_DE["malkors"] = { word = "Malkors", translation = "Malkor's", note = "genitive of Malkor" }
+WordHunterWoW_Dictionary_DE["malleus"] = { word = "Malleus", translation = "Malleu's", note = "genitive of Malleu" }
+WordHunterWoW_Dictionary_DE["malowns"] = { word = "Malowns", translation = "Malown's", note = "genitive of Malown" }
+WordHunterWoW_Dictionary_DE["mammuthaisteak"] = { word = "Mammuthaisteak", translation = "mammoth shark steak", note = "" }
+WordHunterWoW_Dictionary_DE["manabrunnen"] = { word = "Manabrunnen", translation = "mana fountain", note = "" }
+WordHunterWoW_Dictionary_DE["manabrunnens"] = { word = "Manabrunnens", translation = "mana fountain", note = "" }
+WordHunterWoW_Dictionary_DE["manabrötchen"] = { word = "Manabrötchen", translation = "mana buns", note = "" }
+WordHunterWoW_Dictionary_DE["manaentzugs"] = { word = "Manaentzugs", translation = "mana drain", note = "" }
+WordHunterWoW_Dictionary_DE["manaerfüllte"] = { word = "manaerfüllte", translation = "mana filled", note = "" }
+WordHunterWoW_Dictionary_DE["manaflammenhandschuhe"] = { word = "Manaflammenhandschuhe", translation = "mana Flame Gloves", note = "" }
+WordHunterWoW_Dictionary_DE["manaflammenhose"] = { word = "Manaflammenhose", translation = "mana Flame Pants", note = "" }
+WordHunterWoW_Dictionary_DE["manaflammenmantelung"] = { word = "Manaflammenmantelung", translation = "mana Flame Mantle", note = "" }
+WordHunterWoW_Dictionary_DE["manaflammenstiefel"] = { word = "Manaflammenstiefel", translation = "mana Flame Boots", note = "" }
+WordHunterWoW_Dictionary_DE["manajade"] = { word = "Manajade", translation = "maniad", note = "" }
+WordHunterWoW_Dictionary_DE["manajuwel-herbeizauberns"] = { word = "Manajuwel-Herbeizauberns", translation = "mana Gem Conjuring", note = "" }
+WordHunterWoW_Dictionary_DE["manaklinge"] = { word = "Manaklinge", translation = "mana Blade", note = "" }
+WordHunterWoW_Dictionary_DE["manakonzentration"] = { word = "Manakonzentration", translation = "mana concentration", note = "" }
+WordHunterWoW_Dictionary_DE["manakostenreduzierung"] = { word = "Manakostenreduzierung", translation = "mana cost reduction", note = "" }
+WordHunterWoW_Dictionary_DE["manaleck"] = { word = "Manaleck", translation = "mana leak", note = "" }
+WordHunterWoW_Dictionary_DE["manaling"] = { word = "Manaling", translation = "manaling", note = "" }
+WordHunterWoW_Dictionary_DE["manalüftung"] = { word = "Manalüftung", translation = "mana ventilation", note = "" }
+WordHunterWoW_Dictionary_DE["manamaximums"] = { word = "Manamaximums", translation = "mana maximums", note = "" }
+WordHunterWoW_Dictionary_DE["manamorpher"] = { word = "Manamorpher", translation = "mana morpher", note = "" }
+WordHunterWoW_Dictionary_DE["manaschuppentreter"] = { word = "Manaschuppentreter", translation = "manascale Treads", note = "" }
+WordHunterWoW_Dictionary_DE["manasieb"] = { word = "Manasieb", translation = "mana sieve", note = "" }
+WordHunterWoW_Dictionary_DE["manastrahl"] = { word = "Manastrahl", translation = "mana beam", note = "" }
+WordHunterWoW_Dictionary_DE["manavereinigung"] = { word = "Manavereinigung", translation = "mana union", note = "" }
+WordHunterWoW_Dictionary_DE["manaverformtes"] = { word = "Manaverformtes", translation = "mana warped", note = "" }
+WordHunterWoW_Dictionary_DE["manazelt"] = { word = "Manazelt", translation = "mana Tent", note = "" }
+WordHunterWoW_Dictionary_DE["manaölen"] = { word = "Manaölen", translation = "mana oils", note = "dative plural of Manaöl" }
+WordHunterWoW_Dictionary_DE["mangelhafte"] = { word = "Mangelhafte", translation = "defective", note = "" }
+WordHunterWoW_Dictionary_DE["mantisflügel"] = { word = "Mantisflügel", translation = "mantis wings", note = "" }
+WordHunterWoW_Dictionary_DE["mantispanzer"] = { word = "Mantispanzer", translation = "mantis armor", note = "" }
+WordHunterWoW_Dictionary_DE["maraads"] = { word = "Maraads", translation = "Maraad's", note = "genitive of Maraad" }
+WordHunterWoW_Dictionary_DE["marcels"] = { word = "Marcels", translation = "Marcel's", note = "genitive of Marcel" }
+WordHunterWoW_Dictionary_DE["mareks"] = { word = "Mareks", translation = "marks", note = "" }
+WordHunterWoW_Dictionary_DE["marinebelagerung"] = { word = "Marinebelagerung", translation = "naval siege", note = "" }
+WordHunterWoW_Dictionary_DE["marineboni"] = { word = "Marineboni", translation = "marine bonuses", note = "" }
+WordHunterWoW_Dictionary_DE["marinekampf"] = { word = "Marinekampf", translation = "naval combat", note = "" }
+WordHunterWoW_Dictionary_DE["marineschätze"] = { word = "Marineschätze", translation = "naval treasures", note = "" }
+WordHunterWoW_Dictionary_DE["marineübungen"] = { word = "Marineübungen", translation = "naval exercises", note = "" }
+WordHunterWoW_Dictionary_DE["marktstrasse"] = { word = "Marktstraße", translation = "market Street", note = "" }
+WordHunterWoW_Dictionary_DE["marns"] = { word = "Marns", translation = "Marn's", note = "genitive of Marn" }
+WordHunterWoW_Dictionary_DE["marschalle"] = { word = "Marschalle", translation = "marshals", note = "" }
+WordHunterWoW_Dictionary_DE["marschengas-phiole"] = { word = "Marschengas-Phiole", translation = "marsh gas vial", note = "" }
+WordHunterWoW_Dictionary_DE["marschenschlangenschuppe"] = { word = "Marschenschlangenschuppe", translation = "marsh snake scales", note = "" }
+WordHunterWoW_Dictionary_DE["maskiertes"] = { word = "Maskiertes", translation = "masked", note = "" }
+WordHunterWoW_Dictionary_DE["massenbindung"] = { word = "Massenbindung", translation = "mass binding", note = "" }
+WordHunterWoW_Dictionary_DE["massenteleport"] = { word = "Massenteleport", translation = "mass teleport", note = "" }
+WordHunterWoW_Dictionary_DE["massenvernichtung"] = { word = "Massenvernichtung", translation = "mass destruction", note = "" }
+WordHunterWoW_Dictionary_DE["massenwiederbelebung"] = { word = "Massenwiederbelebung", translation = "mass revival", note = "" }
+WordHunterWoW_Dictionary_DE["mastix"] = { word = "Mastix", translation = "mastic", note = "" }
+WordHunterWoW_Dictionary_DE["mastrogondes"] = { word = "Mastrogondes", translation = "Mastrogonde's", note = "genitive of Mastrogonde" }
+WordHunterWoW_Dictionary_DE["materialbot"] = { word = "Materialbot", translation = "material bot", note = "" }
+WordHunterWoW_Dictionary_DE["materialmanipulation"] = { word = "Materialmanipulation", translation = "material manipulation", note = "" }
+WordHunterWoW_Dictionary_DE["matschbeerenbrandy"] = { word = "Matschbeerenbrandy", translation = "mudberry brandy", note = "" }
+WordHunterWoW_Dictionary_DE["mauererschütterndes"] = { word = "Mauererschütterndes", translation = "wall-shattering things", note = "" }
+WordHunterWoW_Dictionary_DE["mausi"] = { word = "Mausi", translation = "little mouse", note = "affectionate diminutive of Maus" }
+WordHunterWoW_Dictionary_DE["maximums"] = { word = "Maximums", translation = "Maximum's", note = "genitive of Maximum" }
+WordHunterWoW_Dictionary_DE["mayes"] = { word = "Mayes", translation = "Maye's", note = "genitive of Maye" }
+WordHunterWoW_Dictionary_DE["mazzranaches"] = { word = "Mazzranaches", translation = "Mazzranache's", note = "genitive of Mazzranache" }
+WordHunterWoW_Dictionary_DE["mechagonische"] = { word = "Mechagonische", translation = "mechagonic", note = "" }
+WordHunterWoW_Dictionary_DE["mechanikkämpfer"] = { word = "Mechanikkämpfer", translation = "mechanic Fighter", note = "" }
+WordHunterWoW_Dictionary_DE["mechanoid"] = { word = "Mechanoid", translation = "mechanoid", note = "" }
+WordHunterWoW_Dictionary_DE["mechanoroderklinge"] = { word = "Mechanoroderklinge", translation = "mechanoroder blade", note = "" }
+WordHunterWoW_Dictionary_DE["mechanoroderschlüssel"] = { word = "Mechanoroderschlüssel", translation = "mechanor key", note = "" }
+WordHunterWoW_Dictionary_DE["mechasaurus-schnellbaukasten"] = { word = "Mechasaurus-Schnellbaukasten", translation = "mechasaurus quick build kit", note = "" }
+WordHunterWoW_Dictionary_DE["mechatitanische"] = { word = "mechatitanische", translation = "mechatitan", note = "" }
+WordHunterWoW_Dictionary_DE["meditationsabatons"] = { word = "Meditationsabatons", translation = "meditation batons", note = "" }
+WordHunterWoW_Dictionary_DE["meditationsauszeichnung"] = { word = "Meditationsauszeichnung", translation = "meditation Award", note = "" }
+WordHunterWoW_Dictionary_DE["meerbehandelte"] = { word = "Meerbehandelte", translation = "sea treated", note = "" }
+WordHunterWoW_Dictionary_DE["meeresblau"] = { word = "Meeresblau", translation = "sea blue", note = "" }
+WordHunterWoW_Dictionary_DE["meeresflut"] = { word = "Meeresflut", translation = "sea tide", note = "" }
+WordHunterWoW_Dictionary_DE["meeresfrüchteeintopf"] = { word = "Meeresfrüchteeintopf", translation = "seafood stew", note = "" }
+WordHunterWoW_Dictionary_DE["meerespirschers"] = { word = "Meerespirschers", translation = "sea ​​stalker", note = "" }
+WordHunterWoW_Dictionary_DE["meersalzlager"] = { word = "Meersalzlager", translation = "sea salt storage", note = "" }
+WordHunterWoW_Dictionary_DE["megafon"] = { word = "Megafon", translation = "megaphone", note = "" }
+WordHunterWoW_Dictionary_DE["megavolt"] = { word = "Megavolt", translation = "megavolts", note = "" }
+WordHunterWoW_Dictionary_DE["mehrfachbeschwörung"] = { word = "Mehrfachbeschwörung", translation = "multiple Summon", note = "" }
+WordHunterWoW_Dictionary_DE["meistbietenden"] = { word = "Meistbietenden", translation = "highest bidder", note = "" }
+WordHunterWoW_Dictionary_DE["meisterdruide"] = { word = "Meisterdruide", translation = "master Druid", note = "" }
+WordHunterWoW_Dictionary_DE["meisterhaftem"] = { word = "meisterhaftem", translation = "masterly", note = "" }
+WordHunterWoW_Dictionary_DE["meisterhammer"] = { word = "Meisterhammer", translation = "master hammer", note = "" }
+WordHunterWoW_Dictionary_DE["meisterhexenmeister"] = { word = "Meisterhexenmeister", translation = "master Warlock", note = "" }
+WordHunterWoW_Dictionary_DE["meisterkrieger"] = { word = "Meisterkrieger", translation = "master Warrior", note = "" }
+WordHunterWoW_Dictionary_DE["meisterpaladin"] = { word = "Meisterpaladin", translation = "master Paladin", note = "" }
+WordHunterWoW_Dictionary_DE["meisterpriest"] = { word = "Meisterpriest", translation = "master Priest", note = "" }
+WordHunterWoW_Dictionary_DE["meisterreliktjäger"] = { word = "Meisterreliktjäger", translation = "master Relic Hunter", note = "" }
+WordHunterWoW_Dictionary_DE["meistersammler"] = { word = "Meistersammler", translation = "master collector", note = "" }
+WordHunterWoW_Dictionary_DE["meisterschamane"] = { word = "Meisterschamane", translation = "master Shaman", note = "" }
+WordHunterWoW_Dictionary_DE["meisterschurke"] = { word = "Meisterschurke", translation = "master villain", note = "" }
+WordHunterWoW_Dictionary_DE["meisterschwimmer"] = { word = "Meisterschwimmer", translation = "master swimmer", note = "" }
+WordHunterWoW_Dictionary_DE["meisterschützen"] = { word = "Meisterschützen", translation = "master marksman", note = "" }
+WordHunterWoW_Dictionary_DE["mellositkristallstrahl"] = { word = "Mellositkristallstrahl", translation = "mellosite crystal beam", note = "" }
+WordHunterWoW_Dictionary_DE["melraches"] = { word = "Melraches", translation = "Melrache's", note = "genitive of Melrache" }
+WordHunterWoW_Dictionary_DE["menhirstudium"] = { word = "Menhirstudium", translation = "menhir study", note = "" }
+WordHunterWoW_Dictionary_DE["menschenfresser"] = { word = "Menschenfresser", translation = "man-eater", note = "" }
+WordHunterWoW_Dictionary_DE["mercutio-posten"] = { word = "Mercutio-Posten", translation = "mercutio post", note = "" }
+WordHunterWoW_Dictionary_DE["merricks"] = { word = "Merricks", translation = "Merrick's", note = "genitive of Merrick" }
+WordHunterWoW_Dictionary_DE["messerkrallen"] = { word = "Messerkrallen", translation = "knife claws", note = "" }
+WordHunterWoW_Dictionary_DE["messerpoliertuch"] = { word = "Messerpoliertuch", translation = "knife polishing cloth", note = "" }
+WordHunterWoW_Dictionary_DE["messerwürgerranken"] = { word = "Messerwürgerranken", translation = "knife shrike vines", note = "" }
+WordHunterWoW_Dictionary_DE["messingschulter"] = { word = "Messingschulter", translation = "brass shoulder", note = "" }
+WordHunterWoW_Dictionary_DE["messwert"] = { word = "Messwert", translation = "measured value", note = "" }
+WordHunterWoW_Dictionary_DE["metallklammer"] = { word = "Metallklammer", translation = "metal clip", note = "" }
+WordHunterWoW_Dictionary_DE["metallwirbel"] = { word = "Metallwirbel", translation = "metal swirl", note = "" }
+WordHunterWoW_Dictionary_DE["metanoia"] = { word = "Metanoia", translation = "metanoia", note = "" }
+WordHunterWoW_Dictionary_DE["meteorbrand"] = { word = "Meteorbrand", translation = "meteor burn", note = "" }
+WordHunterWoW_Dictionary_DE["meteoritensturm"] = { word = "Meteoritensturm", translation = "meteor storm", note = "" }
+WordHunterWoW_Dictionary_DE["meteorschwarm"] = { word = "Meteorschwarm", translation = "meteor swarm", note = "" }
+WordHunterWoW_Dictionary_DE["meteorsprung"] = { word = "Meteorsprung", translation = "meteor jump", note = "" }
+WordHunterWoW_Dictionary_DE["meteorstoss"] = { word = "Meteorstoß", translation = "meteor burst", note = "" }
+WordHunterWoW_Dictionary_DE["mets"] = { word = "Mets", translation = "Met's", note = "genitive of Met" }
+WordHunterWoW_Dictionary_DE["metzel"] = { word = "Metzel", translation = "slaughter; butchery", note = "related to metzeln (slaughter)" }
+WordHunterWoW_Dictionary_DE["metzels"] = { word = "Metzels", translation = "Metzel's", note = "genitive of Metzel" }
+WordHunterWoW_Dictionary_DE["meuterermanschetten"] = { word = "Meuterermanschetten", translation = "mutineer cuffs", note = "" }
+WordHunterWoW_Dictionary_DE["miasmas"] = { word = "Miasmas", translation = "Miasma's", note = "genitive of Miasma" }
+WordHunterWoW_Dictionary_DE["miblons"] = { word = "Miblons", translation = "Miblon's", note = "genitive of Miblon" }
+WordHunterWoW_Dictionary_DE["midnight-dungeon"] = { word = "Midnight-Dungeon", translation = "midnight Dungeon", note = "" }
+WordHunterWoW_Dictionary_DE["midnight-tiefenforscher"] = { word = "Midnight-Tiefenforscher", translation = "midnight Depth Explorer", note = "" }
+WordHunterWoW_Dictionary_DE["mief"] = { word = "Mief", translation = "stuffy", note = "" }
+WordHunterWoW_Dictionary_DE["migis"] = { word = "Migis", translation = "Migi's", note = "genitive of Migi" }
+WordHunterWoW_Dictionary_DE["militantenband"] = { word = "Militantenband", translation = "militant band", note = "" }
+WordHunterWoW_Dictionary_DE["milizbogen"] = { word = "Milizbogen", translation = "militia bow", note = "" }
+WordHunterWoW_Dictionary_DE["milizhandaxt"] = { word = "Milizhandaxt", translation = "militia hand axe", note = "" }
+WordHunterWoW_Dictionary_DE["milizkurzklinge"] = { word = "Milizkurzklinge", translation = "militia Shortblade", note = "" }
+WordHunterWoW_Dictionary_DE["milizschwert"] = { word = "Milizschwert", translation = "militia sword", note = "" }
+WordHunterWoW_Dictionary_DE["millionär"] = { word = "Millionär", translation = "millionaire", note = "" }
+WordHunterWoW_Dictionary_DE["mindestanzahl"] = { word = "Mindestanzahl", translation = "minimum number", note = "" }
+WordHunterWoW_Dictionary_DE["mindestmass"] = { word = "Mindestmaß", translation = "minimum size", note = "" }
+WordHunterWoW_Dictionary_DE["mindestmenge"] = { word = "Mindestmenge", translation = "minimum quantity", note = "" }
+WordHunterWoW_Dictionary_DE["minenkarte"] = { word = "Minenkarte", translation = "mine map", note = "" }
+WordHunterWoW_Dictionary_DE["minensprengladung"] = { word = "Minensprengladung", translation = "mine explosive charge", note = "" }
+WordHunterWoW_Dictionary_DE["minfernal"] = { word = "Minfernal", translation = "minfernal", note = "" }
+WordHunterWoW_Dictionary_DE["mini-maggz"] = { word = "Mini-Maggz", translation = "mini Maggz", note = "" }
+WordHunterWoW_Dictionary_DE["miniaturmimikryenkabulator"] = { word = "Miniaturmimikryenkabulator", translation = "miniature Mimicryabulator", note = "" }
+WordHunterWoW_Dictionary_DE["miniaturmimikryenkabulierung"] = { word = "Miniaturmimikryenkabulierung", translation = "miniature mimicry cabulation", note = "" }
+WordHunterWoW_Dictionary_DE["miniatursilberhammer"] = { word = "Miniatursilberhammer", translation = "miniature silver hammer", note = "" }
+WordHunterWoW_Dictionary_DE["minigob"] = { word = "Minigob", translation = "Minigob", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["minimuli"] = { word = "Minimuli", translation = "mini mule", note = "mini + Muli (mule)" }
+WordHunterWoW_Dictionary_DE["minimus"] = { word = "Minimus", translation = "Minimu's", note = "genitive of Minimu" }
+WordHunterWoW_Dictionary_DE["minizep-steuerung"] = { word = "MiniZep-Steuerung", translation = "MiniZep control", note = "" }
+WordHunterWoW_Dictionary_DE["minzigen"] = { word = "minzigen", translation = "minty", note = "" }
+WordHunterWoW_Dictionary_DE["mirahs"] = { word = "Mirahs", translation = "Mirah's", note = "genitive of Mirah" }
+WordHunterWoW_Dictionary_DE["mirkkrautsamenkapseln"] = { word = "Mirkkrautsamenkapseln", translation = "mirkwort seed capsules", note = "" }
+WordHunterWoW_Dictionary_DE["mishas"] = { word = "Mishas", translation = "misha", note = "" }
+WordHunterWoW_Dictionary_DE["missgeschicke"] = { word = "Missgeschicke", translation = "misadventures", note = "" }
+WordHunterWoW_Dictionary_DE["missglückter"] = { word = "Missglückter", translation = "failed", note = "" }
+WordHunterWoW_Dictionary_DE["missionarin"] = { word = "Missionarin", translation = "missionary", note = "" }
+WordHunterWoW_Dictionary_DE["mitgift"] = { word = "Mitgift", translation = "dowry", note = "" }
+WordHunterWoW_Dictionary_DE["mithrilader"] = { word = "Mithrilader", translation = "mithril vein", note = "mithril + ader (ore vein)" }
+WordHunterWoW_Dictionary_DE["mithrilclaymore"] = { word = "Mithrilclaymore", translation = "mythrilclaymore", note = "" }
+WordHunterWoW_Dictionary_DE["mithrilklauen"] = { word = "Mithrilklauen", translation = "mithril Claws", note = "" }
+WordHunterWoW_Dictionary_DE["mithrilkriegshammer"] = { word = "Mithrilkriegshammer", translation = "mythril warhammer", note = "" }
+WordHunterWoW_Dictionary_DE["mithrilkurzschwert"] = { word = "Mithrilkurzschwert", translation = "mithril short sword", note = "" }
+WordHunterWoW_Dictionary_DE["mithrilplattenarmschienen"] = { word = "Mithrilplattenarmschienen", translation = "mithril Plate Bracers", note = "" }
+WordHunterWoW_Dictionary_DE["mithrilplattenhandschuhe"] = { word = "Mithrilplattenhandschuhe", translation = "mithril Plate Gloves", note = "" }
+WordHunterWoW_Dictionary_DE["mithrilplattenhose"] = { word = "Mithrilplattenhose", translation = "mithril Plate Pants", note = "" }
+WordHunterWoW_Dictionary_DE["mithrilplattenschultern"] = { word = "Mithrilplattenschultern", translation = "mithril Plate Shoulders", note = "" }
+WordHunterWoW_Dictionary_DE["mithrilschmiedehammer"] = { word = "Mithrilschmiedehammer", translation = "mithril forging hammer", note = "" }
+WordHunterWoW_Dictionary_DE["mithrilschulterstücke"] = { word = "Mithrilschulterstücke", translation = "mithril pauldrons", note = "" }
+WordHunterWoW_Dictionary_DE["mithrilstilett"] = { word = "Mithrilstilett", translation = "mithril stiletto", note = "" }
+WordHunterWoW_Dictionary_DE["mithrilstreitaxt"] = { word = "Mithrilstreitaxt", translation = "mythril battle axe", note = "" }
+WordHunterWoW_Dictionary_DE["mitternachtsvorkommen"] = { word = "Mitternachtsvorkommen", translation = "midnight occurrences", note = "" }
+WordHunterWoW_Dictionary_DE["mitwirker"] = { word = "Mitwirker", translation = "contributors", note = "" }
+WordHunterWoW_Dictionary_DE["moderklaue"] = { word = "Moderklaue", translation = "mildewclaw", note = "" }
+WordHunterWoW_Dictionary_DE["modermiene"] = { word = "Modermiene", translation = "modern face", note = "" }
+WordHunterWoW_Dictionary_DE["modernem"] = { word = "modernem", translation = "modern", note = "" }
+WordHunterWoW_Dictionary_DE["modi"] = { word = "Modi", translation = "modes", note = "" }
+WordHunterWoW_Dictionary_DE["modifikatoren"] = { word = "Modifikatoren", translation = "modifiers", note = "" }
+WordHunterWoW_Dictionary_DE["moggle-spitze"] = { word = "Moggle-Spitze", translation = "moggle lace", note = "" }
+WordHunterWoW_Dictionary_DE["mogras"] = { word = "Mogras", translation = "Mogra's", note = "genitive of Mogra" }
+WordHunterWoW_Dictionary_DE["moguschattenritualist"] = { word = "Moguschattenritualist", translation = "mogu Shadow Ritualist", note = "" }
+WordHunterWoW_Dictionary_DE["mojobündel"] = { word = "Mojobündel", translation = "mojo bundle", note = "" }
+WordHunterWoW_Dictionary_DE["mojoeruption"] = { word = "Mojoeruption", translation = "mojo eruption", note = "" }
+WordHunterWoW_Dictionary_DE["moloks"] = { word = "Moloks", translation = "Molok's", note = "genitive of Molok" }
+WordHunterWoW_Dictionary_DE["momentum"] = { word = "Momentum", translation = "momentum", note = "" }
+WordHunterWoW_Dictionary_DE["monastisches"] = { word = "Monastisches", translation = "monastic", note = "" }
+WordHunterWoW_Dictionary_DE["mondbalgarmschienen"] = { word = "Mondbalgarmschienen", translation = "moonhide bracers", note = "" }
+WordHunterWoW_Dictionary_DE["mondbalgarmsplinte"] = { word = "Mondbalgarmsplinte", translation = "moon bellows split pins", note = "" }
+WordHunterWoW_Dictionary_DE["mondbalgbeinschützer"] = { word = "Mondbalgbeinschützer", translation = "moonhide Legguards", note = "" }
+WordHunterWoW_Dictionary_DE["mondbalgbrustplatte"] = { word = "Mondbalgbrustplatte", translation = "moonhide Breastplate", note = "" }
+WordHunterWoW_Dictionary_DE["mondbalgfusslappen"] = { word = "Mondbalgfußlappen", translation = "moonhide foot flaps", note = "" }
+WordHunterWoW_Dictionary_DE["mondbalggamaschen"] = { word = "Mondbalggamaschen", translation = "moonhide Leggings", note = "" }
+WordHunterWoW_Dictionary_DE["mondbalggurt"] = { word = "Mondbalggurt", translation = "moonhide Belt", note = "" }
+WordHunterWoW_Dictionary_DE["mondbalghandschuhe"] = { word = "Mondbalghandschuhe", translation = "moonhide Gloves", note = "" }
+WordHunterWoW_Dictionary_DE["mondbalghelm"] = { word = "Mondbalghelm", translation = "moonhide Helmet", note = "" }
+WordHunterWoW_Dictionary_DE["mondbalgkopfschutz"] = { word = "Mondbalgkopfschutz", translation = "moonhide Headguard", note = "" }
+WordHunterWoW_Dictionary_DE["mondbalgschiftung"] = { word = "Mondbalgschiftung", translation = "moonhide Spaulders", note = "" }
+WordHunterWoW_Dictionary_DE["mondbalgschultern"] = { word = "Mondbalgschultern", translation = "moonhide Shoulders", note = "" }
+WordHunterWoW_Dictionary_DE["mondbalgstiefel"] = { word = "Mondbalgstiefel", translation = "moonhide Boots", note = "" }
+WordHunterWoW_Dictionary_DE["mondbalgstulpen"] = { word = "Mondbalgstulpen", translation = "moonhide Gauntlets", note = "" }
+WordHunterWoW_Dictionary_DE["mondbalgtaillenschutz"] = { word = "Mondbalgtaillenschutz", translation = "moonhide waist protector", note = "" }
+WordHunterWoW_Dictionary_DE["mondbalgtunika"] = { word = "Mondbalgtunika", translation = "moonhide tunic", note = "" }
+WordHunterWoW_Dictionary_DE["mondbombardement"] = { word = "Mondbombardement", translation = "moon bombardment", note = "" }
+WordHunterWoW_Dictionary_DE["mondbrunnenüberreste"] = { word = "Mondbrunnenüberreste", translation = "moonwell remains", note = "" }
+WordHunterWoW_Dictionary_DE["mondfeiernden"] = { word = "Mondfeiernden", translation = "moon celebrants", note = "" }
+WordHunterWoW_Dictionary_DE["mondgewebe"] = { word = "Mondgewebe", translation = "moon tissue", note = "" }
+WordHunterWoW_Dictionary_DE["mondgewoben"] = { word = "Mondgewoben", translation = "moonwoven", note = "" }
+WordHunterWoW_Dictionary_DE["mondjägers"] = { word = "Mondjägers", translation = "moon hunters", note = "" }
+WordHunterWoW_Dictionary_DE["mondkaskade"] = { word = "Mondkaskade", translation = "moon cascade", note = "" }
+WordHunterWoW_Dictionary_DE["mondlaterne"] = { word = "Mondlaterne", translation = "moon lantern", note = "" }
+WordHunterWoW_Dictionary_DE["mondlichtrobe"] = { word = "Mondlichtrobe", translation = "moonlight Robe", note = "" }
+WordHunterWoW_Dictionary_DE["mondscheinstiefel"] = { word = "Mondscheinstiefel", translation = "moonlight boots", note = "" }
+WordHunterWoW_Dictionary_DE["mondschlag"] = { word = "Mondschlag", translation = "moonstroke", note = "" }
+WordHunterWoW_Dictionary_DE["mondschleiermoos"] = { word = "Mondschleiermoos", translation = "moon veil moss", note = "" }
+WordHunterWoW_Dictionary_DE["mondsichelhalskette"] = { word = "Mondsichelhalskette", translation = "crescent moon necklace", note = "" }
+WordHunterWoW_Dictionary_DE["mondsilberklinge"] = { word = "Mondsilberklinge", translation = "moonsilver Blade", note = "" }
+WordHunterWoW_Dictionary_DE["mondstoffarmschienen"] = { word = "Mondstoffarmschienen", translation = "mooncloth Bracers", note = "" }
+WordHunterWoW_Dictionary_DE["mondstoffhose"] = { word = "Mondstoffhose", translation = "mooncloth pants", note = "" }
+WordHunterWoW_Dictionary_DE["mondstoffkopfputz"] = { word = "Mondstoffkopfputz", translation = "mooncloth headdress", note = "" }
+WordHunterWoW_Dictionary_DE["mondstoffkordel"] = { word = "Mondstoffkordel", translation = "mooncloth cord", note = "" }
+WordHunterWoW_Dictionary_DE["mondstoffmanschetten"] = { word = "Mondstoffmanschetten", translation = "mooncloth cuffs", note = "" }
+WordHunterWoW_Dictionary_DE["mondstoffmantel"] = { word = "Mondstoffmantel", translation = "mooncloth cloak", note = "" }
+WordHunterWoW_Dictionary_DE["mondstoffreagenzientasche"] = { word = "Mondstoffreagenzientasche", translation = "mooncloth reagent bag", note = "" }
+WordHunterWoW_Dictionary_DE["mondstoffroben"] = { word = "Mondstoffroben", translation = "mooncloth robes", note = "" }
+WordHunterWoW_Dictionary_DE["mondstoffsandalen"] = { word = "Mondstoffsandalen", translation = "mooncloth sandals", note = "" }
+WordHunterWoW_Dictionary_DE["mondstoffschärpe"] = { word = "Mondstoffschärpe", translation = "mooncloth sash", note = "" }
+WordHunterWoW_Dictionary_DE["mondstofftracht"] = { word = "Mondstofftracht", translation = "mooncloth costume", note = "" }
+WordHunterWoW_Dictionary_DE["monolithtrümmer"] = { word = "Monolithtrümmer", translation = "monolith debris", note = "" }
+WordHunterWoW_Dictionary_DE["monomanie"] = { word = "Monomanie", translation = "monomania", note = "" }
+WordHunterWoW_Dictionary_DE["monsterwaffe"] = { word = "Monsterwaffe", translation = "monster weapon", note = "" }
+WordHunterWoW_Dictionary_DE["monstrositätenauge"] = { word = "Monstrositätenauge", translation = "abomination Eye", note = "" }
+WordHunterWoW_Dictionary_DE["monstrositätenhautreste"] = { word = "Monstrositätenhautreste", translation = "abomination skin remnants", note = "" }
+WordHunterWoW_Dictionary_DE["monstrositätenkette"] = { word = "Monstrositätenkette", translation = "monstrosity chain", note = "" }
+WordHunterWoW_Dictionary_DE["monstrositätenknochen"] = { word = "Monstrositätenknochen", translation = "abomination bones", note = "" }
+WordHunterWoW_Dictionary_DE["monsun"] = { word = "Monsun", translation = "monsoon", note = "" }
+WordHunterWoW_Dictionary_DE["moonkinsteins"] = { word = "Moonkinsteins", translation = "Moonkinstein's", note = "genitive of Moonkinstein" }
+WordHunterWoW_Dictionary_DE["moorbären-fangzahn"] = { word = "Moorbären-Fangzahn", translation = "moor bear fang", note = "" }
+WordHunterWoW_Dictionary_DE["mooshufbalg"] = { word = "Mooshufbalg", translation = "moss hoof skin", note = "" }
+WordHunterWoW_Dictionary_DE["mopsigen"] = { word = "mopsigen", translation = "chubby; plump", note = "inflected form of mopsig (plump/pug-like)" }
+WordHunterWoW_Dictionary_DE["mordreshs"] = { word = "Mordreshs", translation = "Mordresh's", note = "genitive of Mordresh" }
+WordHunterWoW_Dictionary_DE["morgengespinstballen"] = { word = "Morgengespinstballen", translation = "bolt of dawnweave", note = "morgen (dawn) + gespinst (weave) + ballen (bolt)" }
+WordHunterWoW_Dictionary_DE["morlunes"] = { word = "Morlunes", translation = "Morlune's", note = "genitive of Morlune" }
+WordHunterWoW_Dictionary_DE["morphologische"] = { word = "Morphologische", translation = "morphological", note = "" }
+WordHunterWoW_Dictionary_DE["morphologischer"] = { word = "Morphologischer", translation = "morphological", note = "" }
+WordHunterWoW_Dictionary_DE["mortwakes"] = { word = "Mortwakes", translation = "Mortwake's", note = "genitive of Mortwake" }
+WordHunterWoW_Dictionary_DE["mosch"] = { word = "Mosch", translation = "mosh", note = "" }
+WordHunterWoW_Dictionary_DE["moshpit"] = { word = "Moshpit", translation = "mosh pit", note = "" }
+WordHunterWoW_Dictionary_DE["mrrls"] = { word = "Mrrls", translation = "Mrrl's", note = "genitive of Mrrl" }
+WordHunterWoW_Dictionary_DE["muckrakes"] = { word = "Muckrakes", translation = "Muckrake's", note = "genitive of Muckrake" }
+WordHunterWoW_Dictionary_DE["muds"] = { word = "Muds", translation = "Mud's", note = "genitive of Mud" }
+WordHunterWoW_Dictionary_DE["muggs"] = { word = "Muggs", translation = "Mugg's", note = "genitive of Mugg" }
+WordHunterWoW_Dictionary_DE["muglashs"] = { word = "Muglashs", translation = "Muglash's", note = "genitive of Muglash" }
+WordHunterWoW_Dictionary_DE["mugthols"] = { word = "Mugthols", translation = "Mugthol's", note = "genitive of Mugthol" }
+WordHunterWoW_Dictionary_DE["mulche"] = { word = "Mulche", translation = "mulch", note = "" }
+WordHunterWoW_Dictionary_DE["multiplikatoren"] = { word = "Multiplikatoren", translation = "multipliers", note = "" }
+WordHunterWoW_Dictionary_DE["multiversums"] = { word = "Multiversums", translation = "multiverse", note = "" }
+WordHunterWoW_Dictionary_DE["murloc-köder"] = { word = "Murloc-Köder", translation = "Murloc bait", note = "" }
+WordHunterWoW_Dictionary_DE["murlochkiemen"] = { word = "Murlochkiemen", translation = "murloch gills", note = "" }
+WordHunterWoW_Dictionary_DE["murlockiemen"] = { word = "Murlockiemen", translation = "murlock gills", note = "" }
+WordHunterWoW_Dictionary_DE["murlockostüm"] = { word = "Murlockostüm", translation = "Murloc costume", note = "" }
+WordHunterWoW_Dictionary_DE["murloclager"] = { word = "Murloclager", translation = "Murloc camp", note = "" }
+WordHunterWoW_Dictionary_DE["murloclederhandschuhe"] = { word = "Murloclederhandschuhe", translation = "Murloc leather gloves", note = "" }
+WordHunterWoW_Dictionary_DE["murlocmonument"] = { word = "Murlocmonument", translation = "Murloc Monument", note = "" }
+WordHunterWoW_Dictionary_DE["murlocorakels"] = { word = "Murlocorakels", translation = "murlo oracles", note = "" }
+WordHunterWoW_Dictionary_DE["murlocprobleme"] = { word = "Murlocprobleme", translation = "Murloc problems", note = "" }
+WordHunterWoW_Dictionary_DE["murlocschuppenschuhe"] = { word = "Murlocschuppenschuhe", translation = "Murloc scale shoes", note = "" }
+WordHunterWoW_Dictionary_DE["murlocstampede"] = { word = "Murlocstampede", translation = "murloc stampede", note = "" }
+WordHunterWoW_Dictionary_DE["murlook"] = { word = "Murlook", translation = "Murlook", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["muschellinguine"] = { word = "Muschellinguine", translation = "mussel linguine", note = "" }
+WordHunterWoW_Dictionary_DE["muschelschalenstrand"] = { word = "Muschelschalenstrand", translation = "conch shell beach", note = "" }
+WordHunterWoW_Dictionary_DE["museumswächters"] = { word = "Museumswächters", translation = "museum guard", note = "" }
+WordHunterWoW_Dictionary_DE["mushgogs"] = { word = "Mushgogs", translation = "Mushgog's", note = "genitive of Mushgog" }
+WordHunterWoW_Dictionary_DE["musikalischer"] = { word = "Musikalischer", translation = "more musical", note = "" }
+WordHunterWoW_Dictionary_DE["musikkreis"] = { word = "Musikkreis", translation = "music circle", note = "" }
+WordHunterWoW_Dictionary_DE["musizierens"] = { word = "Musizierens", translation = "making music", note = "" }
+WordHunterWoW_Dictionary_DE["muskat"] = { word = "Muskat", translation = "nutmeg", note = "" }
+WordHunterWoW_Dictionary_DE["musternden"] = { word = "musternden", translation = "patterning", note = "" }
+WordHunterWoW_Dictionary_DE["mutagener"] = { word = "mutagener", translation = "mutagenic", note = "" }
+WordHunterWoW_Dictionary_DE["mutagenes"] = { word = "Mutagenes", translation = "mutagens", note = "" }
+WordHunterWoW_Dictionary_DE["mutterliebe"] = { word = "Mutterliebe", translation = "mother's love", note = "" }
+WordHunterWoW_Dictionary_DE["mykomanten"] = { word = "Mykomanten", translation = "mycomancers", note = "" }
+WordHunterWoW_Dictionary_DE["mysteriöserweise"] = { word = "mysteriöserweise", translation = "mysteriously", note = "" }
+WordHunterWoW_Dictionary_DE["mystikblütensamen"] = { word = "Mystikblütensamen", translation = "mysticism Flower Seeds", note = "" }
+WordHunterWoW_Dictionary_DE["märtyrerbeinplatten"] = { word = "Märtyrerbeinplatten", translation = "martyr's Legplates", note = "" }
+WordHunterWoW_Dictionary_DE["märtyrerrüstung"] = { word = "Märtyrerrüstung", translation = "martyr's armor", note = "" }
+WordHunterWoW_Dictionary_DE["mörserexplosion"] = { word = "Mörserexplosion", translation = "mortar explosion", note = "" }
+WordHunterWoW_Dictionary_DE["mörserplattenarmschienen"] = { word = "Mörserplattenarmschienen", translation = "mortar plate bracers", note = "" }
+WordHunterWoW_Dictionary_DE["mörserplattenarmschützer"] = { word = "Mörserplattenarmschützer", translation = "mortar plate arm guards", note = "" }
+WordHunterWoW_Dictionary_DE["mörserplattenbeinschützer"] = { word = "Mörserplattenbeinschützer", translation = "mortar plate legguards", note = "" }
+WordHunterWoW_Dictionary_DE["mörserplattengamaschen"] = { word = "Mörserplattengamaschen", translation = "mortar plate leggings", note = "" }
+WordHunterWoW_Dictionary_DE["mörserplattengurt"] = { word = "Mörserplattengurt", translation = "mortar plate belt", note = "" }
+WordHunterWoW_Dictionary_DE["mörserplattenhandschuhe"] = { word = "Mörserplattenhandschuhe", translation = "mortar plate gloves", note = "" }
+WordHunterWoW_Dictionary_DE["mörserplattenkopfschutz"] = { word = "Mörserplattenkopfschutz", translation = "mortar plate head protection", note = "" }
+WordHunterWoW_Dictionary_DE["mörserplattenkopfstück"] = { word = "Mörserplattenkopfstück", translation = "mortar plate head piece", note = "" }
+WordHunterWoW_Dictionary_DE["mörserplattenrüstung"] = { word = "Mörserplattenrüstung", translation = "mortar plate armor", note = "" }
+WordHunterWoW_Dictionary_DE["mörserplattenschultern"] = { word = "Mörserplattenschultern", translation = "mortar plate shoulders", note = "" }
+WordHunterWoW_Dictionary_DE["mörserplattenstiefel"] = { word = "Mörserplattenstiefel", translation = "mortar plate boots", note = "" }
+WordHunterWoW_Dictionary_DE["mörserplattenstulpen"] = { word = "Mörserplattenstulpen", translation = "mortar plate gauntlets", note = "" }
+WordHunterWoW_Dictionary_DE["mörsersalve"] = { word = "Mörsersalve", translation = "mortar volley", note = "" }
+WordHunterWoW_Dictionary_DE["müffelnd"] = { word = "Müffelnd", translation = "smelly", note = "" }
+WordHunterWoW_Dictionary_DE["müllgeruch"] = { word = "Müllgeruch", translation = "smell of garbage", note = "" }
+WordHunterWoW_Dictionary_DE["münzauszahlung"] = { word = "Münzauszahlung", translation = "coin payout", note = "" }
+WordHunterWoW_Dictionary_DE["münzbelohnung"] = { word = "Münzbelohnung", translation = "coin reward", note = "" }
+WordHunterWoW_Dictionary_DE["münzmagnet"] = { word = "Münzmagnet", translation = "coin magnet", note = "" }
+WordHunterWoW_Dictionary_DE["mütterlicher"] = { word = "Mütterlicher", translation = "maternal", note = "" }
+WordHunterWoW_Dictionary_DE["n-mal"] = { word = "N-mal", translation = "n times", note = "" }
+WordHunterWoW_Dictionary_DE["nachahmende"] = { word = "Nachahmende", translation = "imitative", note = "" }
+WordHunterWoW_Dictionary_DE["nachbarschaftsritualteam"] = { word = "Nachbarschaftsritualteam", translation = "neighborhood Ritual Team", note = "" }
+WordHunterWoW_Dictionary_DE["nachbarschaftsritualwache"] = { word = "Nachbarschaftsritualwache", translation = "neighborhood Ritual Watch", note = "" }
+WordHunterWoW_Dictionary_DE["nachbehandeln"] = { word = "Nachbehandeln", translation = "follow-up treatment", note = "" }
+WordHunterWoW_Dictionary_DE["nachdenkhut"] = { word = "Nachdenkhut", translation = "thinking hat", note = "" }
+WordHunterWoW_Dictionary_DE["nachladens"] = { word = "Nachladens", translation = "reloading", note = "" }
+WordHunterWoW_Dictionary_DE["nachteinbruch"] = { word = "Nachteinbruch", translation = "nightfall", note = "" }
+WordHunterWoW_Dictionary_DE["nachtelfenartefakt"] = { word = "Nachtelfenartefakt", translation = "Night elf artifact", note = "" }
+WordHunterWoW_Dictionary_DE["nachtelfengesellschaft"] = { word = "Nachtelfengesellschaft", translation = "Night elf society", note = "" }
+WordHunterWoW_Dictionary_DE["nachthaube"] = { word = "Nachthaube", translation = "Night cap", note = "" }
+WordHunterWoW_Dictionary_DE["nachthüters"] = { word = "Nachthüters", translation = "night watchman", note = "" }
+WordHunterWoW_Dictionary_DE["nachtklauenmantelung"] = { word = "Nachtklauenmantelung", translation = "nightclaw Mantle", note = "" }
+WordHunterWoW_Dictionary_DE["nachtlotus"] = { word = "Nachtlotus", translation = "Night Lotus", note = "" }
+WordHunterWoW_Dictionary_DE["nachtmagier-handgelenksschutz"] = { word = "Nachtmagier-Handgelenksschutz", translation = "Night Mage Wrist Guards", note = "" }
+WordHunterWoW_Dictionary_DE["nachtmahrbeschwörung"] = { word = "Nachtmahrbeschwörung", translation = "nightmare Summoning", note = "" }
+WordHunterWoW_Dictionary_DE["nachtmahrzaumzeug"] = { word = "Nachtmahrzaumzeug", translation = "nightmare harness", note = "" }
+WordHunterWoW_Dictionary_DE["nachtsaugerflügelmembran"] = { word = "Nachtsaugerflügelmembran", translation = "Night sucker wing membrane", note = "" }
+WordHunterWoW_Dictionary_DE["nachtschleicherring"] = { word = "Nachtschleicherring", translation = "Night Stalker Ring", note = "" }
+WordHunterWoW_Dictionary_DE["nachtstunden"] = { word = "Nachtstunden", translation = "Night hours", note = "" }
+WordHunterWoW_Dictionary_DE["nachtsäblergamaschen"] = { word = "Nachtsäblergamaschen", translation = "nightsaber Leggings", note = "" }
+WordHunterWoW_Dictionary_DE["nachtsäblerpelz"] = { word = "Nachtsäblerpelz", translation = "nightsaberfur", note = "" }
+WordHunterWoW_Dictionary_DE["nachtsäblerschenkel"] = { word = "Nachtsäblerschenkel", translation = "nightsaber Thighs", note = "" }
+WordHunterWoW_Dictionary_DE["nachttänzerin"] = { word = "Nachttänzerin", translation = "Night dancer", note = "" }
+WordHunterWoW_Dictionary_DE["nachtwoge"] = { word = "Nachtwoge", translation = "night wave", note = "" }
+WordHunterWoW_Dictionary_DE["nachverhandelter"] = { word = "Nachverhandelter", translation = "renegotiated", note = "" }
+WordHunterWoW_Dictionary_DE["nadelhaufen"] = { word = "Nadelhaufen", translation = "pile of needles", note = "" }
+WordHunterWoW_Dictionary_DE["nadelzahns"] = { word = "Nadelzahns", translation = "needle tooth", note = "" }
+WordHunterWoW_Dictionary_DE["nagamaid"] = { word = "Nagamaid", translation = "naga maiden", note = "naga + Maid (maiden)" }
+WordHunterWoW_Dictionary_DE["nagaschuppenschiftung"] = { word = "Nagaschuppenschiftung", translation = "nagascale Spaulders", note = "" }
+WordHunterWoW_Dictionary_DE["nagastachelflosse"] = { word = "Nagastachelflosse", translation = "naga spiny fin", note = "" }
+WordHunterWoW_Dictionary_DE["nagazauberwirkers"] = { word = "Nagazauberwirkers", translation = "naga spellcaster", note = "" }
+WordHunterWoW_Dictionary_DE["nagrandeur"] = { word = "Nagrandeur", translation = "Nagrandeur", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["nahangriffskraft"] = { word = "Nahangriffskraft", translation = "close attack power", note = "" }
+WordHunterWoW_Dictionary_DE["nahkampftreffers"] = { word = "Nahkampftreffers", translation = "melee hit", note = "" }
+WordHunterWoW_Dictionary_DE["nahkampftwaffe"] = { word = "Nahkampftwaffe", translation = "melee weapon", note = "" }
+WordHunterWoW_Dictionary_DE["nahkampfwaffenangriffe"] = { word = "Nahkampfwaffenangriffe", translation = "melee weapon attacks", note = "" }
+WordHunterWoW_Dictionary_DE["nahkampfwaffenschaden"] = { word = "Nahkampfwaffenschaden", translation = "melee weapon damage", note = "" }
+WordHunterWoW_Dictionary_DE["nahkampfwaffenschadens"] = { word = "Nahkampfwaffenschadens", translation = "melee weapon damage", note = "" }
+WordHunterWoW_Dictionary_DE["nahrungsmittelvergiftung"] = { word = "Nahrungsmittelvergiftung", translation = "food poisoning", note = "" }
+WordHunterWoW_Dictionary_DE["naigtalsporen"] = { word = "Naigtalsporen", translation = "naigtal spores", note = "" }
+WordHunterWoW_Dictionary_DE["naks"] = { word = "Naks", translation = "NAK's", note = "genitive of NAK" }
+WordHunterWoW_Dictionary_DE["namas"] = { word = "Namas", translation = "Nama's", note = "genitive of Nama" }
+WordHunterWoW_Dictionary_DE["namidas"] = { word = "Namidas", translation = "Namida's", note = "genitive of Namida" }
+WordHunterWoW_Dictionary_DE["nanayas"] = { word = "Nanayas", translation = "Nanaya's", note = "genitive of Nanaya" }
+WordHunterWoW_Dictionary_DE["nationen"] = { word = "Nationen", translation = "nations", note = "" }
+WordHunterWoW_Dictionary_DE["naturheilkunde"] = { word = "Naturheilkunde", translation = "naturopathy", note = "" }
+WordHunterWoW_Dictionary_DE["naturkanalisierung"] = { word = "Naturkanalisierung", translation = "natural canalization", note = "" }
+WordHunterWoW_Dictionary_DE["naturkraft"] = { word = "Naturkraft", translation = "natural power", note = "" }
+WordHunterWoW_Dictionary_DE["naturkreisläufe"] = { word = "Naturkreisläufe", translation = "natural cycles", note = "" }
+WordHunterWoW_Dictionary_DE["naturschadenszauber"] = { word = "Naturschadenszauber", translation = "nature damage spell", note = "" }
+WordHunterWoW_Dictionary_DE["naturwächters"] = { word = "Naturwächters", translation = "nature guardian", note = "" }
+WordHunterWoW_Dictionary_DE["naturzauberschaden"] = { word = "Naturzauberschaden", translation = "nature spell damage", note = "" }
+WordHunterWoW_Dictionary_DE["naxxramas-npcs"] = { word = "Naxxramas-NPCs", translation = "Naxxramas NPCs", note = "" }
+WordHunterWoW_Dictionary_DE["nazmirexpedition"] = { word = "Nazmirexpedition", translation = "nazmir Expedition", note = "" }
+WordHunterWoW_Dictionary_DE["nebelfäulnis"] = { word = "Nebelfäulnis", translation = "mist Rot", note = "" }
+WordHunterWoW_Dictionary_DE["nebelmähnenpelz"] = { word = "Nebelmähnenpelz", translation = "mistmane Fur", note = "" }
+WordHunterWoW_Dictionary_DE["nebelpirschers"] = { word = "Nebelpirschers", translation = "miststalkers", note = "" }
+WordHunterWoW_Dictionary_DE["nebelteiler"] = { word = "Nebelteiler", translation = "fog splitter", note = "" }
+WordHunterWoW_Dictionary_DE["nebeltänzerband"] = { word = "Nebeltänzerband", translation = "mist Dancer Band", note = "" }
+WordHunterWoW_Dictionary_DE["nebeltänzerbeinschützer"] = { word = "Nebeltänzerbeinschützer", translation = "mistdancer Legguards", note = "" }
+WordHunterWoW_Dictionary_DE["nebeltänzerfusspolster"] = { word = "Nebeltänzerfußpolster", translation = "mist Dancer Foot Pads", note = "" }
+WordHunterWoW_Dictionary_DE["nebeltänzergötze"] = { word = "Nebeltänzergötze", translation = "mist Dancer Idol", note = "" }
+WordHunterWoW_Dictionary_DE["nebeltänzerhandschützer"] = { word = "Nebeltänzerhandschützer", translation = "mistdancer Handguards", note = "" }
+WordHunterWoW_Dictionary_DE["nebeltänzerhelm"] = { word = "Nebeltänzerhelm", translation = "mist Dancer Helmet", note = "" }
+WordHunterWoW_Dictionary_DE["nebeltänzerkordel"] = { word = "Nebeltänzerkordel", translation = "mist dancer cord", note = "" }
+WordHunterWoW_Dictionary_DE["nebeltänzermanschetten"] = { word = "Nebeltänzermanschetten", translation = "mist Dancer Cuffs", note = "" }
+WordHunterWoW_Dictionary_DE["nebeltänzerring"] = { word = "Nebeltänzerring", translation = "mist Dancer Ring", note = "" }
+WordHunterWoW_Dictionary_DE["nebeltänzerschulterstücke"] = { word = "Nebeltänzerschulterstücke", translation = "mist Dancer Pauldrons", note = "" }
+WordHunterWoW_Dictionary_DE["nebeltänzerstein"] = { word = "Nebeltänzerstein", translation = "mist Dancer Stone", note = "" }
+WordHunterWoW_Dictionary_DE["nebeltänzerumhang"] = { word = "Nebeltänzerumhang", translation = "mist Dancer's Cloak", note = "" }
+WordHunterWoW_Dictionary_DE["nebeltänzerweste"] = { word = "Nebeltänzerweste", translation = "mist Dancer Vest", note = "" }
+WordHunterWoW_Dictionary_DE["nebelvergessenen"] = { word = "nebelvergessenen", translation = "forgotten by fog", note = "" }
+WordHunterWoW_Dictionary_DE["negieren"] = { word = "negieren", translation = "negate", note = "" }
+WordHunterWoW_Dictionary_DE["nekrofrost"] = { word = "Nekrofrost", translation = "necrofrost", note = "" }
+WordHunterWoW_Dictionary_DE["nekrokhans"] = { word = "Nekrokhans", translation = "necrokhans", note = "" }
+WordHunterWoW_Dictionary_DE["nelannas"] = { word = "Nelannas", translation = "Nelanna's", note = "genitive of Nelanna" }
+WordHunterWoW_Dictionary_DE["nemesisquests"] = { word = "Nemesisquests", translation = "nemesis quests", note = "" }
+WordHunterWoW_Dictionary_DE["neophytenzauberstab"] = { word = "Neophytenzauberstab", translation = "neophyte wand", note = "" }
+WordHunterWoW_Dictionary_DE["neruberpheromone"] = { word = "Neruberpheromone", translation = "nerve pheromones", note = "" }
+WordHunterWoW_Dictionary_DE["nervenzerreissender"] = { word = "Nervenzerreißender", translation = "more nerve wracking", note = "" }
+WordHunterWoW_Dictionary_DE["nervigste"] = { word = "nervigste", translation = "most annoying", note = "" }
+WordHunterWoW_Dictionary_DE["nesingwary-quests"] = { word = "Nesingwary-Quests", translation = "nesingwary quests", note = "" }
+WordHunterWoW_Dictionary_DE["nether-overlay-matrix"] = { word = "Nether-Overlay-Matrix", translation = "Nether Overlay Matrix", note = "" }
+WordHunterWoW_Dictionary_DE["netheratem"] = { word = "Netheratem", translation = "Nether breath", note = "" }
+WordHunterWoW_Dictionary_DE["netherblütenpollen"] = { word = "Netherblütenpollen", translation = "Nether flower pollen", note = "" }
+WordHunterWoW_Dictionary_DE["netherbrecher"] = { word = "Netherbrecher", translation = "netherbreaker", note = "" }
+WordHunterWoW_Dictionary_DE["netherentropischer"] = { word = "Netherentropischer", translation = "netherentropic", note = "" }
+WordHunterWoW_Dictionary_DE["netherflammenmanschetten"] = { word = "Netherflammenmanschetten", translation = "netherflame Cuffs", note = "" }
+WordHunterWoW_Dictionary_DE["netherflammenschulterstücke"] = { word = "Netherflammenschulterstücke", translation = "netherflame Pauldrons", note = "" }
+WordHunterWoW_Dictionary_DE["nethergeldmanschetten"] = { word = "Nethergeldmanschetten", translation = "Nether money cuffs", note = "" }
+WordHunterWoW_Dictionary_DE["nethergeldschulterstücke"] = { word = "Nethergeldschulterstücke", translation = "nethermoney Pauldrons", note = "" }
+WordHunterWoW_Dictionary_DE["nethergezeichnete"] = { word = "Nethergezeichnete", translation = "nethermarked", note = "" }
+WordHunterWoW_Dictionary_DE["netherglanzmanschetten"] = { word = "Netherglanzmanschetten", translation = "netherlust Cuffs", note = "" }
+WordHunterWoW_Dictionary_DE["netherglanzschulterstücke"] = { word = "Netherglanzschulterstücke", translation = "nethershine Pauldrons", note = "" }
+WordHunterWoW_Dictionary_DE["nethergriff"] = { word = "Nethergriff", translation = "nethergrip", note = "" }
+WordHunterWoW_Dictionary_DE["netherlichtmanschetten"] = { word = "Netherlichtmanschetten", translation = "netherlight Cuffs", note = "" }
+WordHunterWoW_Dictionary_DE["netherlichtschulterstücke"] = { word = "Netherlichtschulterstücke", translation = "netherlight Pauldrons", note = "" }
+WordHunterWoW_Dictionary_DE["netherlords"] = { word = "Netherlords", translation = "Netherlord's", note = "genitive of Netherlord" }
+WordHunterWoW_Dictionary_DE["netherperlenmanschetten"] = { word = "Netherperlenmanschetten", translation = "Nether pearl cuffs", note = "" }
+WordHunterWoW_Dictionary_DE["netherperlenschulterstücke"] = { word = "Netherperlenschulterstücke", translation = "Nether Pearl Pauldrons", note = "" }
+WordHunterWoW_Dictionary_DE["netherportals"] = { word = "Netherportals", translation = "Nether portals", note = "" }
+WordHunterWoW_Dictionary_DE["netherriss"] = { word = "Netherriss", translation = "Nether Rift", note = "" }
+WordHunterWoW_Dictionary_DE["netherschaummanschetten"] = { word = "Netherschaummanschetten", translation = "Nether foam cuffs", note = "" }
+WordHunterWoW_Dictionary_DE["netherschaumschulterstücke"] = { word = "Netherschaumschulterstücke", translation = "Nether foam pauldrons", note = "" }
+WordHunterWoW_Dictionary_DE["netherschritt"] = { word = "Netherschritt", translation = "netherstep", note = "" }
+WordHunterWoW_Dictionary_DE["netherspurt"] = { word = "Netherspurt", translation = "nether sprint", note = "nether + Spurt (sprint)" }
+WordHunterWoW_Dictionary_DE["netherstachel"] = { word = "Netherstachel", translation = "netherspine", note = "" }
+WordHunterWoW_Dictionary_DE["netherstrahl"] = { word = "Netherstrahl", translation = "Nether Ray", note = "" }
+WordHunterWoW_Dictionary_DE["netherverbindung"] = { word = "Netherverbindung", translation = "Nether connection", note = "" }
+WordHunterWoW_Dictionary_DE["netherzauberstab"] = { word = "Netherzauberstab", translation = "Nether wand", note = "" }
+WordHunterWoW_Dictionary_DE["netzabschuss"] = { word = "Netzabschuss", translation = "net shooting", note = "" }
+WordHunterWoW_Dictionary_DE["netzblitz"] = { word = "Netzblitz", translation = "net Flash", note = "" }
+WordHunterWoW_Dictionary_DE["netzklingen"] = { word = "Netzklingen", translation = "net blades", note = "" }
+WordHunterWoW_Dictionary_DE["neu-eldrenaar"] = { word = "Neu-Eldrenaar", translation = "new Eldrenaar", note = "" }
+WordHunterWoW_Dictionary_DE["neuere"] = { word = "neuere", translation = "newer", note = "" }
+WordHunterWoW_Dictionary_DE["neurale"] = { word = "neurale", translation = "neural", note = "" }
+WordHunterWoW_Dictionary_DE["neuraler"] = { word = "Neuraler", translation = "neural", note = "" }
+WordHunterWoW_Dictionary_DE["neuron"] = { word = "Neuron", translation = "neuron", note = "" }
+WordHunterWoW_Dictionary_DE["neutralisierende"] = { word = "neutralisierende", translation = "neutralizing", note = "" }
+WordHunterWoW_Dictionary_DE["neutralisierendes"] = { word = "Neutralisierendes", translation = "neutralizing", note = "" }
+WordHunterWoW_Dictionary_DE["neutralisierungspräparat"] = { word = "Neutralisierungspräparat", translation = "neutralizing preparation", note = "" }
+WordHunterWoW_Dictionary_DE["neutralisierungszauberschutz"] = { word = "Neutralisierungszauberschutz", translation = "neutralization Spell Ward", note = "" }
+WordHunterWoW_Dictionary_DE["nexusdolche"] = { word = "Nexusdolche", translation = "nexus Daggers", note = "" }
+WordHunterWoW_Dictionary_DE["nexuskern"] = { word = "Nexuskern", translation = "nexus core", note = "" }
+WordHunterWoW_Dictionary_DE["nichtangriffspakten"] = { word = "Nichtangriffspakten", translation = "non-aggression pacts", note = "" }
+WordHunterWoW_Dictionary_DE["nichtigkeit"] = { word = "Nichtigkeit", translation = "nullity", note = "" }
+WordHunterWoW_Dictionary_DE["niffendorf"] = { word = "Niffendorf", translation = "Niffen village", note = "Niffen + dorf (village)" }
+WordHunterWoW_Dictionary_DE["nimars"] = { word = "Nimars", translation = "Nimar's", note = "genitive of Nimar" }
+WordHunterWoW_Dictionary_DE["nokturne"] = { word = "Nokturne", translation = "nocturne", note = "" }
+WordHunterWoW_Dictionary_DE["nomadenschulterpolster"] = { word = "Nomadenschulterpolster", translation = "nomad shoulder pads", note = "" }
+WordHunterWoW_Dictionary_DE["noonshade-ruinen"] = { word = "Noonshade-Ruinen", translation = "noonshade Ruins", note = "" }
+WordHunterWoW_Dictionary_DE["nordend-gourmet"] = { word = "Nordend-Gourmet", translation = "north End Gourmet", note = "" }
+WordHunterWoW_Dictionary_DE["nordendwächter"] = { word = "Nordendwächter", translation = "Northrend Guardian", note = "" }
+WordHunterWoW_Dictionary_DE["nordhainhammer"] = { word = "Nordhainhammer", translation = "Northshire hammer", note = "Nordhain = Northshire" }
+WordHunterWoW_Dictionary_DE["nordlordaerons"] = { word = "Nordlordaerons", translation = "northern Lordaerons", note = "" }
+WordHunterWoW_Dictionary_DE["nordmark"] = { word = "Nordmark", translation = "Northmarch", note = "nord (north) + mark (march/borderland)" }
+WordHunterWoW_Dictionary_DE["noris"] = { word = "Noris", translation = "Nori's", note = "genitive of Nori" }
+WordHunterWoW_Dictionary_DE["notdienst"] = { word = "Notdienst", translation = "emergency service", note = "" }
+WordHunterWoW_Dictionary_DE["notfallfeldumhang"] = { word = "Notfallfeldumhang", translation = "emergency field cape", note = "" }
+WordHunterWoW_Dictionary_DE["notfallschwert"] = { word = "Notfallschwert", translation = "emergency sword", note = "" }
+WordHunterWoW_Dictionary_DE["notfallvorrat"] = { word = "Notfallvorrat", translation = "emergency supplies", note = "" }
+WordHunterWoW_Dictionary_DE["notierte"] = { word = "notierte", translation = "noted", note = "" }
+WordHunterWoW_Dictionary_DE["notreparatur"] = { word = "Notreparatur", translation = "emergency repair", note = "" }
+WordHunterWoW_Dictionary_DE["novizenarkanisten"] = { word = "Novizenarkanisten", translation = "novice arcanists", note = "" }
+WordHunterWoW_Dictionary_DE["novizengürtel"] = { word = "Novizengürtel", translation = "novice belt", note = "" }
+WordHunterWoW_Dictionary_DE["novizenstiefel"] = { word = "Novizenstiefel", translation = "novice boots", note = "" }
+WordHunterWoW_Dictionary_DE["noxxions"] = { word = "Noxxions", translation = "Noxxion's", note = "genitive of Noxxion" }
+WordHunterWoW_Dictionary_DE["nsc-champions"] = { word = "NSC-Champions", translation = "NPC Champions", note = "" }
+WordHunterWoW_Dictionary_DE["nullatem"] = { word = "Nullatem", translation = "zero breath", note = "" }
+WordHunterWoW_Dictionary_DE["nullgesteine"] = { word = "Nullgesteine", translation = "zero rocks", note = "" }
+WordHunterWoW_Dictionary_DE["nullifikationsfeld"] = { word = "Nullifikationsfeld", translation = "nullification field", note = "" }
+WordHunterWoW_Dictionary_DE["nulllotus"] = { word = "Nulllotus", translation = "zero Lotus", note = "" }
+WordHunterWoW_Dictionary_DE["nullschlag"] = { word = "Nullschlag", translation = "zero strike", note = "" }
+WordHunterWoW_Dictionary_DE["nullstrahl"] = { word = "Nullstrahl", translation = "zero beam", note = "" }
+WordHunterWoW_Dictionary_DE["nullwelle"] = { word = "Nullwelle", translation = "zero wave", note = "" }
+WordHunterWoW_Dictionary_DE["numma"] = { word = "Numma", translation = "number", note = "" }
+WordHunterWoW_Dictionary_DE["nutzholzbaumsamen"] = { word = "Nutzholzbaumsamen", translation = "timber tree seeds", note = "" }
+WordHunterWoW_Dictionary_DE["nutzloses"] = { word = "nutzloses", translation = "useless", note = "" }
+WordHunterWoW_Dictionary_DE["nähmaschine"] = { word = "Nähmaschine", translation = "sewing machine", note = "" }
+WordHunterWoW_Dictionary_DE["nährende"] = { word = "nährende", translation = "nourishing", note = "" }
+WordHunterWoW_Dictionary_DE["nährender"] = { word = "nährender", translation = "more nourishing", note = "" }
+WordHunterWoW_Dictionary_DE["obers"] = { word = "Obers", translation = "Ober's", note = "genitive of Ober" }
+WordHunterWoW_Dictionary_DE["obleronausdauer"] = { word = "Obleronausdauer", translation = "obleron Endurance", note = "" }
+WordHunterWoW_Dictionary_DE["obleronstacheln"] = { word = "Obleronstacheln", translation = "obleron spines", note = "" }
+WordHunterWoW_Dictionary_DE["oblerontoxin"] = { word = "Oblerontoxin", translation = "obleron toxin", note = "" }
+WordHunterWoW_Dictionary_DE["obleronwinde"] = { word = "Obleronwinde", translation = "obleron winds", note = "" }
+WordHunterWoW_Dictionary_DE["obsidianhaut"] = { word = "Obsidianhaut", translation = "obsidian skin", note = "" }
+WordHunterWoW_Dictionary_DE["obsidiankämpfer"] = { word = "Obsidiankämpfer", translation = "obsidian fighter", note = "" }
+WordHunterWoW_Dictionary_DE["obsidianstatue"] = { word = "Obsidianstatue", translation = "obsidian statue", note = "" }
+WordHunterWoW_Dictionary_DE["obsidianstein"] = { word = "Obsidianstein", translation = "obsidian stone", note = "" }
+WordHunterWoW_Dictionary_DE["obsidianwelpe"] = { word = "Obsidianwelpe", translation = "obsidian puppy", note = "" }
+WordHunterWoW_Dictionary_DE["obsidianzauberstab"] = { word = "Obsidianzauberstab", translation = "obsidian wand", note = "" }
+WordHunterWoW_Dictionary_DE["obskurität"] = { word = "Obskurität", translation = "obscurity", note = "" }
+WordHunterWoW_Dictionary_DE["obstplatte"] = { word = "Obstplatte", translation = "fruit platter", note = "" }
+WordHunterWoW_Dictionary_DE["ochsenhorns"] = { word = "Ochsenhorns", translation = "ox horns", note = "" }
+WordHunterWoW_Dictionary_DE["ochsenrekrut"] = { word = "Ochsenrekrut", translation = "ox recruit", note = "" }
+WordHunterWoW_Dictionary_DE["ockerfarben"] = { word = "Ockerfarben", translation = "ocher colored", note = "" }
+WordHunterWoW_Dictionary_DE["odos"] = { word = "Odos", translation = "Odo's", note = "genitive of Odo" }
+WordHunterWoW_Dictionary_DE["ofalos"] = { word = "Ofalos", translation = "Ofalo's", note = "genitive of Ofalo" }
+WordHunterWoW_Dictionary_DE["offenbarendes"] = { word = "Offenbarendes", translation = "revealing", note = "" }
+WordHunterWoW_Dictionary_DE["offiziersmesse"] = { word = "Offiziersmesse", translation = "officers' Mess", note = "" }
+WordHunterWoW_Dictionary_DE["ogerbräu"] = { word = "Ogerbräu", translation = "ogre brew", note = "oger (ogre) + bräu (brew)" }
+WordHunterWoW_Dictionary_DE["ogerdominanz"] = { word = "Ogerdominanz", translation = "Ogre dominance", note = "" }
+WordHunterWoW_Dictionary_DE["ogerfallen"] = { word = "Ogerfallen", translation = "Ogre traps", note = "" }
+WordHunterWoW_Dictionary_DE["ogerfäustlinge"] = { word = "Ogerfäustlinge", translation = "Ogre mittens", note = "" }
+WordHunterWoW_Dictionary_DE["ogerhandschutz"] = { word = "Ogerhandschutz", translation = "Ogre hand protection", note = "" }
+WordHunterWoW_Dictionary_DE["ogerhornring"] = { word = "Ogerhornring", translation = "Ogre horn ring", note = "" }
+WordHunterWoW_Dictionary_DE["ogerknochen"] = { word = "Ogerknochen", translation = "Ogre bones", note = "" }
+WordHunterWoW_Dictionary_DE["ogerring"] = { word = "Ogerring", translation = "Ogre ring", note = "" }
+WordHunterWoW_Dictionary_DE["ogerschlüssel"] = { word = "Ogerschlüssel", translation = "Ogre key", note = "" }
+WordHunterWoW_Dictionary_DE["ogerstauber"] = { word = "Ogerstauber", translation = "Ogre duster", note = "" }
+WordHunterWoW_Dictionary_DE["ogervollstrecker"] = { word = "Ogervollstrecker", translation = "Ogre enforcer", note = "" }
+WordHunterWoW_Dictionary_DE["ogerzahnreiniger"] = { word = "Ogerzahnreiniger", translation = "Ogre tooth cleaner", note = "" }
+WordHunterWoW_Dictionary_DE["ogerzauberergürtel"] = { word = "Ogerzauberergürtel", translation = "Ogre wizard belt", note = "" }
+WordHunterWoW_Dictionary_DE["ogerzauberers"] = { word = "Ogerzauberers", translation = "Ogre wizard", note = "" }
+WordHunterWoW_Dictionary_DE["ogerzivilisation"] = { word = "Ogerzivilisation", translation = "Ogre civilization", note = "" }
+WordHunterWoW_Dictionary_DE["ogronjägers"] = { word = "Ogronjägers", translation = "ogron Hunters", note = "" }
+WordHunterWoW_Dictionary_DE["ohgotts"] = { word = "ohgotts", translation = "oh god", note = "" }
+WordHunterWoW_Dictionary_DE["ohrenreizer"] = { word = "Ohrenreizer", translation = "ear irritant", note = "" }
+WordHunterWoW_Dictionary_DE["okularstrahl"] = { word = "Okularstrahl", translation = "eyepiece beam", note = "" }
+WordHunterWoW_Dictionary_DE["olgras"] = { word = "Olgras", translation = "Olgra's", note = "genitive of Olgra" }
+WordHunterWoW_Dictionary_DE["olveks"] = { word = "Olveks", translation = "Olvek's", note = "genitive of Olvek" }
+WordHunterWoW_Dictionary_DE["ombassas"] = { word = "Ombassas", translation = "Ombassa's", note = "genitive of Ombassa" }
+WordHunterWoW_Dictionary_DE["omegaglyphe"] = { word = "Omegaglyphe", translation = "omega glyph", note = "" }
+WordHunterWoW_Dictionary_DE["oneths"] = { word = "Oneths", translation = "Oneth's", note = "genitive of Oneth" }
+WordHunterWoW_Dictionary_DE["onyxen"] = { word = "Onyxen", translation = "onyxes", note = "" }
+WordHunterWoW_Dictionary_DE["onyxiawelpling"] = { word = "Onyxiawelpling", translation = "Onyxia Whelpling", note = "" }
+WordHunterWoW_Dictionary_DE["onyxpanthers"] = { word = "Onyxpanthers", translation = "onyx panthers", note = "" }
+WordHunterWoW_Dictionary_DE["opferfesseln"] = { word = "Opferfesseln", translation = "sacrificial shackles", note = "" }
+WordHunterWoW_Dictionary_DE["opferschwert"] = { word = "Opferschwert", translation = "sacrificial sword", note = "" }
+WordHunterWoW_Dictionary_DE["opferungskettenweste"] = { word = "Opferungskettenweste", translation = "sacrificial Chain Vest", note = "" }
+WordHunterWoW_Dictionary_DE["optimiertes"] = { word = "Optimiertes", translation = "optimized", note = "" }
+WordHunterWoW_Dictionary_DE["optionaler"] = { word = "optionaler", translation = "more optional", note = "" }
+WordHunterWoW_Dictionary_DE["orator"] = { word = "Orator", translation = "orator", note = "" }
+WordHunterWoW_Dictionary_DE["orbitales"] = { word = "Orbitales", translation = "orbitals", note = "" }
+WordHunterWoW_Dictionary_DE["orcakolytengürtel"] = { word = "Orcakolytengürtel", translation = "orca colyte belt", note = "" }
+WordHunterWoW_Dictionary_DE["orcakolytenhemd"] = { word = "Orcakolytenhemd", translation = "orca colyte shirt", note = "" }
+WordHunterWoW_Dictionary_DE["orcakolytenhose"] = { word = "Orcakolytenhose", translation = "orcacolyte pants", note = "" }
+WordHunterWoW_Dictionary_DE["orcakolytenstiefel"] = { word = "Orcakolytenstiefel", translation = "orca colyte boots", note = "" }
+WordHunterWoW_Dictionary_DE["orcbeschützer"] = { word = "Orcbeschützer", translation = "orc protector", note = "" }
+WordHunterWoW_Dictionary_DE["orcdolch"] = { word = "Orcdolch", translation = "orc dagger", note = "" }
+WordHunterWoW_Dictionary_DE["orcknochenbogen"] = { word = "Orcknochenbogen", translation = "orc bone bow", note = "" }
+WordHunterWoW_Dictionary_DE["orclehrlingsgürtel"] = { word = "Orclehrlingsgürtel", translation = "orc Apprentice Belt", note = "" }
+WordHunterWoW_Dictionary_DE["orclehrlingshemd"] = { word = "Orclehrlingshemd", translation = "orc apprentice shirt", note = "" }
+WordHunterWoW_Dictionary_DE["orclehrlingshose"] = { word = "Orclehrlingshose", translation = "orc apprentice trousers", note = "" }
+WordHunterWoW_Dictionary_DE["orclehrlingsstiefel"] = { word = "Orclehrlingsstiefel", translation = "orc Apprentice Boots", note = "" }
+WordHunterWoW_Dictionary_DE["orcpeon"] = { word = "Orcpeon", translation = "orc peon", note = "" }
+WordHunterWoW_Dictionary_DE["orden-gespräch"] = { word = "Orden-Gespräch", translation = "order conversation", note = "" }
+WordHunterWoW_Dictionary_DE["ordinariat"] = { word = "Ordinariat", translation = "ordinariate", note = "" }
+WordHunterWoW_Dictionary_DE["orgruls"] = { word = "Orgruls", translation = "Orgrul's", note = "genitive of Orgrul" }
+WordHunterWoW_Dictionary_DE["oribosteleport"] = { word = "Oribosteleport", translation = "oribo teleport", note = "" }
+WordHunterWoW_Dictionary_DE["orkanschlag"] = { word = "Orkanschlag", translation = "hurricane attack", note = "" }
+WordHunterWoW_Dictionary_DE["orkanzerfetzte"] = { word = "Orkanzerfetzte", translation = "hurricane shreds", note = "" }
+WordHunterWoW_Dictionary_DE["ortells"] = { word = "Ortells", translation = "Ortell's", note = "genitive of Ortell" }
+WordHunterWoW_Dictionary_DE["ortskontrolle"] = { word = "Ortskontrolle", translation = "location control", note = "" }
+WordHunterWoW_Dictionary_DE["oslows"] = { word = "Oslows", translation = "Oslow's", note = "genitive of Oslow" }
+WordHunterWoW_Dictionary_DE["ostsäule"] = { word = "Ostsäule", translation = "east column", note = "" }
+WordHunterWoW_Dictionary_DE["ostwinds"] = { word = "Ostwinds", translation = "east winds", note = "" }
+WordHunterWoW_Dictionary_DE["otts"] = { word = "Otts", translation = "Ott's", note = "genitive of Ott" }
+WordHunterWoW_Dictionary_DE["ouroborischer"] = { word = "Ouroborischer", translation = "ouroboric", note = "" }
+WordHunterWoW_Dictionary_DE["ouroborosring"] = { word = "Ouroborosring", translation = "ouroboros ring", note = "" }
+WordHunterWoW_Dictionary_DE["oversparks"] = { word = "Oversparks", translation = "Overspark's", note = "genitive of Overspark" }
+WordHunterWoW_Dictionary_DE["ozeanessenz"] = { word = "Ozeanessenz", translation = "ocean Essence", note = "" }
+WordHunterWoW_Dictionary_DE["pachimara"] = { word = "Pachimara", translation = "Pachimara", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["packender"] = { word = "Packender", translation = "more gripping", note = "" }
+WordHunterWoW_Dictionary_DE["packeselleckerli"] = { word = "Packeselleckerli", translation = "packet treats", note = "" }
+WordHunterWoW_Dictionary_DE["packhandschuhe"] = { word = "Packhandschuhe", translation = "packing gloves", note = "" }
+WordHunterWoW_Dictionary_DE["paeonias"] = { word = "Paeonias", translation = "Paeonia's", note = "genitive of Paeonia" }
+WordHunterWoW_Dictionary_DE["paktieren"] = { word = "paktieren", translation = "pact", note = "" }
+WordHunterWoW_Dictionary_DE["paktierte"] = { word = "paktierte", translation = "pact", note = "" }
+WordHunterWoW_Dictionary_DE["pakus"] = { word = "Pakus", translation = "Paku's", note = "genitive of Paku" }
+WordHunterWoW_Dictionary_DE["palomino-beschwörung"] = { word = "Palomino-Beschwörung", translation = "palomino summoning", note = "" }
+WordHunterWoW_Dictionary_DE["pandarengourmet"] = { word = "Pandarengourmet", translation = "pandaren gourmet", note = "" }
+WordHunterWoW_Dictionary_DE["pandarenschlächter"] = { word = "Pandarenschlächter", translation = "pandaren Slayer", note = "" }
+WordHunterWoW_Dictionary_DE["pandaria-schlachtzüglers"] = { word = "Pandaria-Schlachtzüglers", translation = "Pandaria Raider", note = "" }
+WordHunterWoW_Dictionary_DE["panikhände"] = { word = "Panikhände", translation = "panic hands", note = "" }
+WordHunterWoW_Dictionary_DE["panorama"] = { word = "Panorama", translation = "panorama", note = "" }
+WordHunterWoW_Dictionary_DE["pantherhaut"] = { word = "Pantherhaut", translation = "panther skin", note = "" }
+WordHunterWoW_Dictionary_DE["pantherklaue"] = { word = "Pantherklaue", translation = "panther Claw", note = "" }
+WordHunterWoW_Dictionary_DE["pantherschnurrhaar"] = { word = "Pantherschnurrhaar", translation = "panther whiskers", note = "" }
+WordHunterWoW_Dictionary_DE["pantherschwanz"] = { word = "Pantherschwanz", translation = "panther tail", note = "" }
+WordHunterWoW_Dictionary_DE["panzerausrüstung"] = { word = "Panzerausrüstung", translation = "tank equipment", note = "" }
+WordHunterWoW_Dictionary_DE["panzerskorpid"] = { word = "Panzerskorpid", translation = "panzerscorpid", note = "" }
+WordHunterWoW_Dictionary_DE["panzerwirbel"] = { word = "Panzerwirbel", translation = "armored vortex", note = "" }
+WordHunterWoW_Dictionary_DE["papageienmorph"] = { word = "Papageienmorph", translation = "parrot morph", note = "" }
+WordHunterWoW_Dictionary_DE["parakausales"] = { word = "Parakausales", translation = "paracausal", note = "" }
+WordHunterWoW_Dictionary_DE["parasitenausstoss"] = { word = "Parasitenausstoß", translation = "parasite expulsion", note = "" }
+WordHunterWoW_Dictionary_DE["parasitäres"] = { word = "Parasitäres", translation = "parasitic", note = "" }
+WordHunterWoW_Dictionary_DE["party-fieber"] = { word = "Party-Fieber", translation = "party fever", note = "" }
+WordHunterWoW_Dictionary_DE["patrouillenbefehle"] = { word = "Patrouillenbefehle", translation = "patrol orders", note = "" }
+WordHunterWoW_Dictionary_DE["patrouillenmissionen"] = { word = "Patrouillenmissionen", translation = "patrol missions", note = "" }
+WordHunterWoW_Dictionary_DE["pazifistische"] = { word = "Pazifistische", translation = "pacifist", note = "" }
+WordHunterWoW_Dictionary_DE["pechblende"] = { word = "Pechblende", translation = "pitchblende", note = "" }
+WordHunterWoW_Dictionary_DE["pechente"] = { word = "Pechente", translation = "pitch duck; tar duck", note = "pech (pitch/tar) + ente (duck)" }
+WordHunterWoW_Dictionary_DE["pegasus"] = { word = "Pegasus", translation = "Pegasu's", note = "genitive of Pegasu" }
+WordHunterWoW_Dictionary_DE["peins"] = { word = "Peins", translation = "pain", note = "" }
+WordHunterWoW_Dictionary_DE["peitschergenesis"] = { word = "Peitschergenesis", translation = "whiplash genesis", note = "" }
+WordHunterWoW_Dictionary_DE["peitscherwassersalbe"] = { word = "Peitscherwassersalbe", translation = "whip water ointment", note = "" }
+WordHunterWoW_Dictionary_DE["peitschlingknospe"] = { word = "Peitschlingknospe", translation = "whipling Bud", note = "" }
+WordHunterWoW_Dictionary_DE["pelzhose"] = { word = "Pelzhose", translation = "fur pants", note = "" }
+WordHunterWoW_Dictionary_DE["perenoldes"] = { word = "Perenoldes", translation = "Perenolde's", note = "genitive of Perenolde" }
+WordHunterWoW_Dictionary_DE["peridot"] = { word = "Peridot", translation = "peridot", note = "" }
+WordHunterWoW_Dictionary_DE["peridoten"] = { word = "Peridoten", translation = "peridots", note = "" }
+WordHunterWoW_Dictionary_DE["perlenbesetzte"] = { word = "perlenbesetzte", translation = "beaded", note = "" }
+WordHunterWoW_Dictionary_DE["perlengamaschen"] = { word = "Perlengamaschen", translation = "pearl leggings", note = "" }
+WordHunterWoW_Dictionary_DE["perlenreif"] = { word = "Perlenreif", translation = "pearl hoop", note = "" }
+WordHunterWoW_Dictionary_DE["perlenschärpe"] = { word = "Perlenschärpe", translation = "pearl sash", note = "" }
+WordHunterWoW_Dictionary_DE["perlenstiefel"] = { word = "Perlenstiefel", translation = "pearl boots", note = "" }
+WordHunterWoW_Dictionary_DE["permanenz"] = { word = "Permanenz", translation = "permanence", note = "" }
+WordHunterWoW_Dictionary_DE["pestfleckenpelz"] = { word = "Pestfleckenpelz", translation = "plaguefur", note = "" }
+WordHunterWoW_Dictionary_DE["pestilenter"] = { word = "Pestilenter", translation = "pestilent; plague-ridden", note = "" }
+WordHunterWoW_Dictionary_DE["petroleumpfütze"] = { word = "Petroleumpfütze", translation = "petroleum puddle", note = "" }
+WordHunterWoW_Dictionary_DE["pfadbahner"] = { word = "Pfadbahner", translation = "pathwayer", note = "" }
+WordHunterWoW_Dictionary_DE["pfadbahnerprototyp"] = { word = "Pfadbahnerprototyp", translation = "pathway prototype", note = "" }
+WordHunterWoW_Dictionary_DE["pfefferflanke"] = { word = "Pfefferflanke", translation = "pepper Flank", note = "" }
+WordHunterWoW_Dictionary_DE["pfeilfalle"] = { word = "Pfeilfalle", translation = "arrow trap", note = "" }
+WordHunterWoW_Dictionary_DE["pfeilfluges"] = { word = "Pfeilfluges", translation = "arrow flight", note = "" }
+WordHunterWoW_Dictionary_DE["pfeilschneller"] = { word = "Pfeilschneller", translation = "arrow Faster", note = "" }
+WordHunterWoW_Dictionary_DE["pfeilspitzengötze"] = { word = "Pfeilspitzengötze", translation = "arrowhead idol", note = "" }
+WordHunterWoW_Dictionary_DE["pferdebeschwörung"] = { word = "Pferdebeschwörung", translation = "horse summoning", note = "" }
+WordHunterWoW_Dictionary_DE["pferdschädel"] = { word = "Pferdschädel", translation = "horse skull", note = "" }
+WordHunterWoW_Dictionary_DE["pflanzenstängel"] = { word = "Pflanzenstängel", translation = "plant stems", note = "" }
+WordHunterWoW_Dictionary_DE["pflanzschaufel"] = { word = "Pflanzschaufel", translation = "planting shovel", note = "" }
+WordHunterWoW_Dictionary_DE["pflaumenfarben"] = { word = "Pflaumenfarben", translation = "plum colored", note = "" }
+WordHunterWoW_Dictionary_DE["pflichtgebundene"] = { word = "Pflichtgebundene", translation = "duty bound", note = "" }
+WordHunterWoW_Dictionary_DE["pfotenabdruck-pause"] = { word = "Pfotenabdruck-Pause", translation = "paw print break", note = "" }
+WordHunterWoW_Dictionary_DE["pfählen"] = { word = "Pfählen", translation = "piles", note = "" }
+WordHunterWoW_Dictionary_DE["pfählender"] = { word = "Pfählender", translation = "impaler", note = "" }
+WordHunterWoW_Dictionary_DE["phantasmatischer"] = { word = "Phantasmatischer", translation = "more phantasmatic", note = "" }
+WordHunterWoW_Dictionary_DE["phantomsprechermaske"] = { word = "Phantomsprechermaske", translation = "phantom speaker mask", note = "" }
+WordHunterWoW_Dictionary_DE["phasenanschluss"] = { word = "Phasenanschluss", translation = "phase connection", note = "" }
+WordHunterWoW_Dictionary_DE["phasenbild"] = { word = "Phasenbild", translation = "phase image", note = "" }
+WordHunterWoW_Dictionary_DE["phasenklingen"] = { word = "Phasenklingen", translation = "phase blades", note = "" }
+WordHunterWoW_Dictionary_DE["phasenkrümmung"] = { word = "Phasenkrümmung", translation = "phase curvature", note = "" }
+WordHunterWoW_Dictionary_DE["phasenkugeln"] = { word = "Phasenkugeln", translation = "phase balls", note = "" }
+WordHunterWoW_Dictionary_DE["phasentauchens"] = { word = "Phasentauchens", translation = "phase diving", note = "" }
+WordHunterWoW_Dictionary_DE["phasenvorbereitung"] = { word = "Phasenvorbereitung", translation = "phase preparation", note = "" }
+WordHunterWoW_Dictionary_DE["phasenwechselvorbereitung"] = { word = "Phasenwechselvorbereitung", translation = "phase change preparation", note = "" }
+WordHunterWoW_Dictionary_DE["philantropen"] = { word = "Philantropen", translation = "philanthropists", note = "" }
+WordHunterWoW_Dictionary_DE["phioleneffekten"] = { word = "Phioleneffekten", translation = "vial effects", note = "" }
+WordHunterWoW_Dictionary_DE["phiolenrezepten"] = { word = "Phiolenrezepten", translation = "vial recipes", note = "" }
+WordHunterWoW_Dictionary_DE["phönixfenster"] = { word = "Phönixfenster", translation = "phoenix window", note = "" }
+WordHunterWoW_Dictionary_DE["phönixstoss"] = { word = "Phönixstoß", translation = "phoenix Strike", note = "" }
+WordHunterWoW_Dictionary_DE["pidos"] = { word = "Pidos", translation = "Pido's", note = "genitive of Pido" }
+WordHunterWoW_Dictionary_DE["pilgerbedrohung"] = { word = "Pilgerbedrohung", translation = "pilgrim threat", note = "" }
+WordHunterWoW_Dictionary_DE["pilgerfortschritt"] = { word = "Pilgerfortschritt", translation = "pilgrim progress", note = "" }
+WordHunterWoW_Dictionary_DE["pilgerwampe"] = { word = "Pilgerwampe", translation = "pilgrim's belly", note = "" }
+WordHunterWoW_Dictionary_DE["pilzschwarm"] = { word = "Pilzschwarm", translation = "mushroom swarm", note = "" }
+WordHunterWoW_Dictionary_DE["pilzsprungplattform"] = { word = "Pilzsprungplattform", translation = "mushroom jumping platform", note = "" }
+WordHunterWoW_Dictionary_DE["pimgibs"] = { word = "Pimgibs", translation = "Pimgib's", note = "genitive of Pimgib" }
+WordHunterWoW_Dictionary_DE["pirscherdickicht"] = { word = "Pirscherdickicht", translation = "stalker thicket", note = "" }
+WordHunterWoW_Dictionary_DE["pirscherdrüse"] = { word = "Pirscherdrüse", translation = "stalker gland", note = "" }
+WordHunterWoW_Dictionary_DE["pistolensperrfeuer"] = { word = "Pistolensperrfeuer", translation = "pistol barrage", note = "" }
+WordHunterWoW_Dictionary_DE["plattenausrüstung"] = { word = "Plattenausrüstung", translation = "plate equipment", note = "" }
+WordHunterWoW_Dictionary_DE["plattenbeinrüstung"] = { word = "Plattenbeinrüstung", translation = "plate leg armor", note = "" }
+WordHunterWoW_Dictionary_DE["plattenbrillen"] = { word = "Plattenbrillen", translation = "plate glasses", note = "" }
+WordHunterWoW_Dictionary_DE["plattenbrustrüstung"] = { word = "Plattenbrustrüstung", translation = "plate chest armor", note = "" }
+WordHunterWoW_Dictionary_DE["plattenfussrüstung"] = { word = "Plattenfußrüstung", translation = "plate foot armor", note = "" }
+WordHunterWoW_Dictionary_DE["plattenhandgelenksrüstung"] = { word = "Plattenhandgelenksrüstung", translation = "plate Wrist Armor", note = "" }
+WordHunterWoW_Dictionary_DE["plattenhandrüstung"] = { word = "Plattenhandrüstung", translation = "plate hand armor", note = "" }
+WordHunterWoW_Dictionary_DE["plattenhandschutz"] = { word = "Plattenhandschutz", translation = "plate handguard", note = "" }
+WordHunterWoW_Dictionary_DE["plattenhaut"] = { word = "Plattenhaut", translation = "plate skin", note = "" }
+WordHunterWoW_Dictionary_DE["plattenhüftrüstung"] = { word = "Plattenhüftrüstung", translation = "plate hip armor", note = "" }
+WordHunterWoW_Dictionary_DE["plattenkopfbedeckung"] = { word = "Plattenkopfbedeckung", translation = "plate headgear", note = "" }
+WordHunterWoW_Dictionary_DE["plattenkopfrüstung"] = { word = "Plattenkopfrüstung", translation = "plate head armor", note = "" }
+WordHunterWoW_Dictionary_DE["plattenrüstungspläne"] = { word = "Plattenrüstungspläne", translation = "plate armor plans", note = "" }
+WordHunterWoW_Dictionary_DE["plattenrüstungsteile"] = { word = "Plattenrüstungsteile", translation = "plate armor parts", note = "" }
+WordHunterWoW_Dictionary_DE["plattenschulterrüstung"] = { word = "Plattenschulterrüstung", translation = "plate shoulder armor", note = "" }
+WordHunterWoW_Dictionary_DE["plattenschulterschützer"] = { word = "Plattenschulterschützer", translation = "plate shoulder guards", note = "" }
+WordHunterWoW_Dictionary_DE["plattenset"] = { word = "Plattenset", translation = "record set", note = "" }
+WordHunterWoW_Dictionary_DE["plattensignet"] = { word = "Plattensignet", translation = "plate signet", note = "" }
+WordHunterWoW_Dictionary_DE["plattenspezialisierung"] = { word = "Plattenspezialisierung", translation = "plate specialization", note = "" }
+WordHunterWoW_Dictionary_DE["plattenvisier"] = { word = "Plattenvisier", translation = "plate sight", note = "" }
+WordHunterWoW_Dictionary_DE["platzender"] = { word = "Platzender", translation = "bursting", note = "" }
+WordHunterWoW_Dictionary_DE["platzendes"] = { word = "platzendes", translation = "bursting", note = "" }
+WordHunterWoW_Dictionary_DE["plecoflossenköder"] = { word = "Plecoflossenköder", translation = "plecofin bait", note = "" }
+WordHunterWoW_Dictionary_DE["plätter"] = { word = "Plätter", translation = "platter", note = "" }
+WordHunterWoW_Dictionary_DE["plünderang"] = { word = "Plünderang", translation = "plunderang", note = "" }
+WordHunterWoW_Dictionary_DE["poliertem"] = { word = "poliertem", translation = "polished", note = "" }
+WordHunterWoW_Dictionary_DE["poliertüchern"] = { word = "Poliertüchern", translation = "polishing cloths", note = "" }
+WordHunterWoW_Dictionary_DE["popcornexplosion"] = { word = "Popcornexplosion", translation = "popcorn explosion", note = "" }
+WordHunterWoW_Dictionary_DE["porta"] = { word = "Porta", translation = "Porta", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["portalkollaps"] = { word = "Portalkollaps", translation = "portal collapse", note = "" }
+WordHunterWoW_Dictionary_DE["portalspringer"] = { word = "Portalspringer", translation = "portal jumper", note = "" }
+WordHunterWoW_Dictionary_DE["portalteleport"] = { word = "Portalteleport", translation = "portal teleport", note = "" }
+WordHunterWoW_Dictionary_DE["portiporter"] = { word = "Portiporter", translation = "Portiporter", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["porung"] = { word = "Porung", translation = "Porung", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["porzellanklingenspitze"] = { word = "Porzellanklingenspitze", translation = "porcelain blade tip", note = "" }
+WordHunterWoW_Dictionary_DE["porzellanladen"] = { word = "Porzellanladen", translation = "China shop", note = "" }
+WordHunterWoW_Dictionary_DE["postbeutel"] = { word = "Postbeutel", translation = "mailbag", note = "" }
+WordHunterWoW_Dictionary_DE["postklammer"] = { word = "Postklammer", translation = "post clip", note = "" }
+WordHunterWoW_Dictionary_DE["postsendung"] = { word = "Postsendung", translation = "mailing", note = "" }
+WordHunterWoW_Dictionary_DE["potenzielles"] = { word = "potenzielles", translation = "potential", note = "" }
+WordHunterWoW_Dictionary_DE["prachtkrallen-tierhautschützer"] = { word = "Prachtkrallen-Tierhautschützer", translation = "magnificent Claw Hide Protector", note = "" }
+WordHunterWoW_Dictionary_DE["prachtkrallenpelz"] = { word = "Prachtkrallenpelz", translation = "magnificentclaw Fur", note = "" }
+WordHunterWoW_Dictionary_DE["prangen"] = { word = "prangen", translation = "emblazoned", note = "" }
+WordHunterWoW_Dictionary_DE["prasselnde"] = { word = "Prasselnde", translation = "crackling", note = "" }
+WordHunterWoW_Dictionary_DE["prasselnder"] = { word = "Prasselnder", translation = "more crackling", note = "" }
+WordHunterWoW_Dictionary_DE["premos"] = { word = "Premos", translation = "Premo's", note = "genitive of Premo" }
+WordHunterWoW_Dictionary_DE["primärberuf"] = { word = "Primärberuf", translation = "primary occupation", note = "" }
+WordHunterWoW_Dictionary_DE["prinzessinnen"] = { word = "Prinzessinnen", translation = "princesses", note = "" }
+WordHunterWoW_Dictionary_DE["priorats"] = { word = "Priorats", translation = "priory", note = "" }
+WordHunterWoW_Dictionary_DE["produktionsprozess"] = { word = "Produktionsprozess", translation = "production process", note = "" }
+WordHunterWoW_Dictionary_DE["profaner"] = { word = "Profaner", translation = "more profane", note = "" }
+WordHunterWoW_Dictionary_DE["programmierer-insel"] = { word = "Programmierer-Insel", translation = "programmer Island", note = "" }
+WordHunterWoW_Dictionary_DE["projektilumleiter"] = { word = "Projektilumleiter", translation = "projectile diverter", note = "" }
+WordHunterWoW_Dictionary_DE["propellerblatt"] = { word = "Propellerblatt", translation = "propeller blade", note = "" }
+WordHunterWoW_Dictionary_DE["propellersturm"] = { word = "Propellersturm", translation = "propeller storm", note = "" }
+WordHunterWoW_Dictionary_DE["prophezeihung"] = { word = "Prophezeihung", translation = "prophecy", note = "" }
+WordHunterWoW_Dictionary_DE["protestierten"] = { word = "protestierten", translation = "protested", note = "" }
+WordHunterWoW_Dictionary_DE["protowidders"] = { word = "Protowidders", translation = "Protowidder's", note = "genitive of Protowidder" }
+WordHunterWoW_Dictionary_DE["prozentanteils"] = { word = "Prozentanteils", translation = "percentage", note = "" }
+WordHunterWoW_Dictionary_DE["prächtigste"] = { word = "prächtigste", translation = "most magnificent", note = "" }
+WordHunterWoW_Dictionary_DE["präfekten"] = { word = "Präfekten", translation = "prefects", note = "" }
+WordHunterWoW_Dictionary_DE["prähistorischer"] = { word = "prähistorischer", translation = "more prehistoric", note = "" }
+WordHunterWoW_Dictionary_DE["präriewolfswelpentransportkorb"] = { word = "Präriewolfswelpentransportkorb", translation = "prairie wolf pup transport basket", note = "" }
+WordHunterWoW_Dictionary_DE["präriewolfwelpen"] = { word = "Präriewolfwelpen", translation = "prairie wolf pups", note = "" }
+WordHunterWoW_Dictionary_DE["präsentationsständer"] = { word = "Präsentationsständer", translation = "display stand", note = "" }
+WordHunterWoW_Dictionary_DE["präzessions-autokognitions-einheit"] = { word = "Präzessions-Autokognitions-Einheit", translation = "precession autocognition unit", note = "" }
+WordHunterWoW_Dictionary_DE["psss"] = { word = "Psss", translation = "pssss", note = "" }
+WordHunterWoW_Dictionary_DE["pterodaktylus"] = { word = "Pterodaktylus", translation = "pterodactyl", note = "" }
+WordHunterWoW_Dictionary_DE["pterrordaxfleisch"] = { word = "Pterrordaxfleisch", translation = "pterrordax meat", note = "" }
+WordHunterWoW_Dictionary_DE["pterrordaxzähmen"] = { word = "Pterrordaxzähmen", translation = "taming Pterrordax", note = "" }
+WordHunterWoW_Dictionary_DE["puks"] = { word = "Puks", translation = "Puk's", note = "genitive of Puk" }
+WordHunterWoW_Dictionary_DE["pulverisierende"] = { word = "Pulverisierende", translation = "pulverizing", note = "" }
+WordHunterWoW_Dictionary_DE["pulverisierender"] = { word = "Pulverisierender", translation = "pulverizing", note = "" }
+WordHunterWoW_Dictionary_DE["pulverisierendes"] = { word = "Pulverisierendes", translation = "pulverizing", note = "" }
+WordHunterWoW_Dictionary_DE["pulvers"] = { word = "Pulvers", translation = "powder", note = "" }
+WordHunterWoW_Dictionary_DE["pumakopfkappe"] = { word = "Pumakopfkappe", translation = "cougar head cap", note = "" }
+WordHunterWoW_Dictionary_DE["punktlandung"] = { word = "Punktlandung", translation = "precision landing", note = "" }
+WordHunterWoW_Dictionary_DE["purpurschuppe"] = { word = "Purpurschuppe", translation = "purplescale", note = "" }
+WordHunterWoW_Dictionary_DE["pustelbersten"] = { word = "Pustelbersten", translation = "pustule bursts", note = "" }
+WordHunterWoW_Dictionary_DE["puzzlebox"] = { word = "Puzzlebox", translation = "puzzle box", note = "" }
+WordHunterWoW_Dictionary_DE["pvp-belohnungen"] = { word = "PvP-Belohnungen", translation = "PvP rewards", note = "" }
+WordHunterWoW_Dictionary_DE["pvp-ehresystem"] = { word = "PvP-Ehresystem", translation = "PvP honor system", note = "" }
+WordHunterWoW_Dictionary_DE["pvp-expedition"] = { word = "PvP-Expedition", translation = "PvP expedition", note = "" }
+WordHunterWoW_Dictionary_DE["pvp-gebiet"] = { word = "PvP-Gebiet", translation = "PvP area", note = "" }
+WordHunterWoW_Dictionary_DE["pvp-gegenstand"] = { word = "PvP-Gegenstand", translation = "PvP item", note = "" }
+WordHunterWoW_Dictionary_DE["pvp-haustierkämpfe"] = { word = "PvP-Haustierkämpfe", translation = "PvP pet battles", note = "" }
+WordHunterWoW_Dictionary_DE["pvp-inselexpeditionen"] = { word = "PvP-Inselexpeditionen", translation = "PvP Island Expeditions", note = "" }
+WordHunterWoW_Dictionary_DE["pvp-kanone"] = { word = "PvP-Kanone", translation = "PvP cannon", note = "" }
+WordHunterWoW_Dictionary_DE["pvp-matches"] = { word = "PvP-Matches", translation = "PvP matches", note = "" }
+WordHunterWoW_Dictionary_DE["pvp-quests"] = { word = "PvP-Quests", translation = "PvP quests", note = "" }
+WordHunterWoW_Dictionary_DE["pvp-rangpunkte"] = { word = "PvP-Rangpunkte", translation = "PvP Rank Points", note = "" }
+WordHunterWoW_Dictionary_DE["pvp-saison"] = { word = "PvP-Saison", translation = "PvP season", note = "" }
+WordHunterWoW_Dictionary_DE["pvp-schlachtfeldern"] = { word = "PvP-Schlachtfeldern", translation = "PvP battlefields", note = "" }
+WordHunterWoW_Dictionary_DE["pvp-sparte"] = { word = "PvP-Sparte", translation = "PvP division", note = "" }
+WordHunterWoW_Dictionary_DE["pvp-talente"] = { word = "PvP-Talente", translation = "PvP talents", note = "" }
+WordHunterWoW_Dictionary_DE["pvp-turm"] = { word = "PvP-Turm", translation = "PvP tower", note = "" }
+WordHunterWoW_Dictionary_DE["pvp-umgebungen"] = { word = "PvP-Umgebungen", translation = "PvP environments", note = "" }
+WordHunterWoW_Dictionary_DE["pvp-ziel"] = { word = "PvP-Ziel", translation = "PvP objective", note = "" }
+WordHunterWoW_Dictionary_DE["pylonenbeschützer"] = { word = "Pylonenbeschützer", translation = "pylon Protector", note = "" }
+WordHunterWoW_Dictionary_DE["pylonenschutzradius"] = { word = "Pylonenschutzradius", translation = "pylon protection radius", note = "" }
+WordHunterWoW_Dictionary_DE["pylonenstocher"] = { word = "Pylonenstocher", translation = "pylon poker", note = "" }
+WordHunterWoW_Dictionary_DE["pylonfragment"] = { word = "Pylonfragment", translation = "pylon fragment", note = "" }
+WordHunterWoW_Dictionary_DE["pylonmacht"] = { word = "Pylonmacht", translation = "pylon power", note = "" }
+WordHunterWoW_Dictionary_DE["pylonsplitter"] = { word = "Pylonsplitter", translation = "pylon fragments", note = "" }
+WordHunterWoW_Dictionary_DE["pylonteilehaufen"] = { word = "Pylonteilehaufen", translation = "pile of pylon parts", note = "" }
+WordHunterWoW_Dictionary_DE["pyrogenik"] = { word = "Pyrogenik", translation = "pyrogenics", note = "" }
+WordHunterWoW_Dictionary_DE["pyroklastischer"] = { word = "Pyroklastischer", translation = "pyroclastic", note = "" }
+WordHunterWoW_Dictionary_DE["pysans"] = { word = "Pysans", translation = "Pysan's", note = "genitive of Pysan" }
+WordHunterWoW_Dictionary_DE["qilenchen"] = { word = "Qilenchen", translation = "little quilen", note = "quilen + diminutive -chen" }
+WordHunterWoW_Dictionary_DE["qilenstatue"] = { word = "Qilenstatue", translation = "qilen statue", note = "" }
+WordHunterWoW_Dictionary_DE["qirajiinsigne"] = { word = "Qirajiinsigne", translation = "qirajiinsignia", note = "" }
+WordHunterWoW_Dictionary_DE["quakis"] = { word = "Quakis", translation = "Quaki's", note = "genitive of Quaki" }
+WordHunterWoW_Dictionary_DE["qualgeschoss"] = { word = "Qualgeschoss", translation = "torment bullet", note = "" }
+WordHunterWoW_Dictionary_DE["qualitätswerkzeugen"] = { word = "Qualitätswerkzeugen", translation = "quality tools", note = "" }
+WordHunterWoW_Dictionary_DE["quartett"] = { word = "Quartett", translation = "quartet", note = "" }
+WordHunterWoW_Dictionary_DE["quarzedelstein"] = { word = "Quarzedelstein", translation = "quartz gemstone", note = "" }
+WordHunterWoW_Dictionary_DE["quecksilbrigen"] = { word = "quecksilbrigen", translation = "mercury", note = "" }
+WordHunterWoW_Dictionary_DE["querschläger"] = { word = "Querschläger", translation = "ricochet", note = "" }
+WordHunterWoW_Dictionary_DE["quest-gebrauch"] = { word = "Quest-Gebrauch", translation = "quest use", note = "" }
+WordHunterWoW_Dictionary_DE["questboss"] = { word = "Questboss", translation = "quest boss", note = "" }
+WordHunterWoW_Dictionary_DE["questlog"] = { word = "Questlog", translation = "quest log", note = "" }
+WordHunterWoW_Dictionary_DE["queststart"] = { word = "Queststart", translation = "quest start", note = "" }
+WordHunterWoW_Dictionary_DE["quikswitchs"] = { word = "Quikswitchs", translation = "quikswitches", note = "" }
+WordHunterWoW_Dictionary_DE["quirl"] = { word = "Quirl", translation = "whirl", note = "" }
+WordHunterWoW_Dictionary_DE["raanis"] = { word = "Raanis", translation = "Raani's", note = "genitive of Raani" }
+WordHunterWoW_Dictionary_DE["raans"] = { word = "Raans", translation = "Raan's", note = "genitive of Raan" }
+WordHunterWoW_Dictionary_DE["rabenlocke"] = { word = "Rabenlocke", translation = "ravenlock", note = "" }
+WordHunterWoW_Dictionary_DE["rachgierig"] = { word = "Rachgierig", translation = "vindictive", note = "" }
+WordHunterWoW_Dictionary_DE["rachgieriger"] = { word = "Rachgieriger", translation = "more vindictive", note = "" }
+WordHunterWoW_Dictionary_DE["radikalen"] = { word = "radikalen", translation = "radicals", note = "" }
+WordHunterWoW_Dictionary_DE["rageroars"] = { word = "Rageroars", translation = "Rageroar's", note = "genitive of Rageroar" }
+WordHunterWoW_Dictionary_DE["raketenangriff"] = { word = "Raketenangriff", translation = "missile attack", note = "" }
+WordHunterWoW_Dictionary_DE["raketenbeschuss"] = { word = "Raketenbeschuss", translation = "rocket fire", note = "" }
+WordHunterWoW_Dictionary_DE["raketenpiloten"] = { word = "Raketenpiloten", translation = "rocket pilots", note = "" }
+WordHunterWoW_Dictionary_DE["raketenrenners"] = { word = "Raketenrenners", translation = "rocket racer", note = "" }
+WordHunterWoW_Dictionary_DE["raketenschwarm"] = { word = "Raketenschwarm", translation = "missile swarm", note = "" }
+WordHunterWoW_Dictionary_DE["raketenstart"] = { word = "Raketenstart", translation = "rocket launch", note = "" }
+WordHunterWoW_Dictionary_DE["randleuchten"] = { word = "Randleuchten", translation = "edge lights", note = "" }
+WordHunterWoW_Dictionary_DE["ranghöchsten"] = { word = "ranghöchsten", translation = "highest ranking", note = "" }
+WordHunterWoW_Dictionary_DE["rangpunkte"] = { word = "Rangpunkte", translation = "rank points", note = "" }
+WordHunterWoW_Dictionary_DE["rankengriff"] = { word = "Rankengriff", translation = "tendril grip", note = "" }
+WordHunterWoW_Dictionary_DE["rankenumschlungene"] = { word = "Rankenumschlungene", translation = "entwined tendrils", note = "" }
+WordHunterWoW_Dictionary_DE["rankenwuchs"] = { word = "Rankenwuchs", translation = "tendril growth", note = "" }
+WordHunterWoW_Dictionary_DE["ranshallas"] = { word = "Ranshallas", translation = "Ranshalla's", note = "genitive of Ranshalla" }
+WordHunterWoW_Dictionary_DE["raptorbalgumhang"] = { word = "Raptorbalgumhang", translation = "raptorhide Cloak", note = "" }
+WordHunterWoW_Dictionary_DE["raptorenblick"] = { word = "Raptorenblick", translation = "raptor gaze", note = "" }
+WordHunterWoW_Dictionary_DE["raptorenhappen"] = { word = "Raptorenhappen", translation = "raptor bites", note = "" }
+WordHunterWoW_Dictionary_DE["raptorenkrallenbeinschützer"] = { word = "Raptorenkrallenbeinschützer", translation = "raptor Claw Legguards", note = "" }
+WordHunterWoW_Dictionary_DE["raptorenzahn"] = { word = "Raptorenzahn", translation = "raptor tooth", note = "" }
+WordHunterWoW_Dictionary_DE["raptorkammarmschienen"] = { word = "Raptorkammarmschienen", translation = "raptor Crest Bracers", note = "" }
+WordHunterWoW_Dictionary_DE["raptorkrallenschultern"] = { word = "Raptorkrallenschultern", translation = "raptor Claw Shoulders", note = "" }
+WordHunterWoW_Dictionary_DE["raptorrouladen"] = { word = "Raptorrouladen", translation = "raptor rolls", note = "" }
+WordHunterWoW_Dictionary_DE["raptorscheibe"] = { word = "Raptorscheibe", translation = "raptor disk", note = "" }
+WordHunterWoW_Dictionary_DE["raptorschuppenbollwerk"] = { word = "Raptorschuppenbollwerk", translation = "raptorscale Bulwark", note = "" }
+WordHunterWoW_Dictionary_DE["raptorschuppenhose"] = { word = "Raptorschuppenhose", translation = "raptor scale pants", note = "" }
+WordHunterWoW_Dictionary_DE["raschelnde"] = { word = "Raschelnde", translation = "rustling", note = "" }
+WordHunterWoW_Dictionary_DE["rasiermesserartige"] = { word = "rasiermesserartige", translation = "razor-like", note = "" }
+WordHunterWoW_Dictionary_DE["rasur"] = { word = "Rasur", translation = "shave", note = "" }
+WordHunterWoW_Dictionary_DE["rathirils"] = { word = "Rathirils", translation = "Rathiril's", note = "genitive of Rathiril" }
+WordHunterWoW_Dictionary_DE["rathorians"] = { word = "Rathorians", translation = "Rathorian's", note = "genitive of Rathorian" }
+WordHunterWoW_Dictionary_DE["rattenfamiliar"] = { word = "Rattenfamiliar", translation = "rat family", note = "" }
+WordHunterWoW_Dictionary_DE["rattenvertrauten"] = { word = "Rattenvertrauten", translation = "rat familiars", note = "" }
+WordHunterWoW_Dictionary_DE["raubenden"] = { word = "raubenden", translation = "robbing", note = "" }
+WordHunterWoW_Dictionary_DE["raubtierhafter"] = { word = "Raubtierhafter", translation = "more predatory", note = "" }
+WordHunterWoW_Dictionary_DE["raubtierinstinkte"] = { word = "Raubtierinstinkte", translation = "predatory instincts", note = "" }
+WordHunterWoW_Dictionary_DE["rauchpumpe"] = { word = "Rauchpumpe", translation = "smoke pump", note = "" }
+WordHunterWoW_Dictionary_DE["rauchwarenbeutel"] = { word = "Rauchwarenbeutel", translation = "smoking pouches", note = "" }
+WordHunterWoW_Dictionary_DE["raufers"] = { word = "Raufers", translation = "Raufer's", note = "genitive of Raufer" }
+WordHunterWoW_Dictionary_DE["raumkrümmende"] = { word = "Raumkrümmende", translation = "space-bending ends", note = "" }
+WordHunterWoW_Dictionary_DE["raumriss"] = { word = "Raumriss", translation = "space plan", note = "" }
+WordHunterWoW_Dictionary_DE["raureifausbruch"] = { word = "Raureifausbruch", translation = "rime outbreak", note = "" }
+WordHunterWoW_Dictionary_DE["raureifpfeil"] = { word = "Raureifpfeil", translation = "hoarfrost arrow", note = "" }
+WordHunterWoW_Dictionary_DE["rauschendes"] = { word = "Rauschendes", translation = "rushing", note = "" }
+WordHunterWoW_Dictionary_DE["rauswurf"] = { word = "Rauswurf", translation = "expulsion", note = "" }
+WordHunterWoW_Dictionary_DE["ravasaurushaut"] = { word = "Ravasaurushaut", translation = "ravasaurus skin", note = "" }
+WordHunterWoW_Dictionary_DE["razzas"] = { word = "Razzas", translation = "Razza's", note = "genitive of Razza" }
+WordHunterWoW_Dictionary_DE["reagenzieneffizienz"] = { word = "Reagenzieneffizienz", translation = "reagent efficiency", note = "" }
+WordHunterWoW_Dictionary_DE["reagenzwirtschaft"] = { word = "Reagenzwirtschaft", translation = "reagent economy", note = "" }
+WordHunterWoW_Dictionary_DE["reaktionsträge"] = { word = "reaktionsträge", translation = "slow to react", note = "" }
+WordHunterWoW_Dictionary_DE["realitätsfraktur"] = { word = "Realitätsfraktur", translation = "reality fracture", note = "" }
+WordHunterWoW_Dictionary_DE["realitätsrisses"] = { word = "Realitätsrisses", translation = "reality crack", note = "" }
+WordHunterWoW_Dictionary_DE["rebellenbrustplatte"] = { word = "Rebellenbrustplatte", translation = "rebel breastplate", note = "" }
+WordHunterWoW_Dictionary_DE["rebenschneiders"] = { word = "Rebenschneiders", translation = "Rebenschneider's", note = "genitive of Rebenschneider" }
+WordHunterWoW_Dictionary_DE["redbeards"] = { word = "Redbeards", translation = "Redbeard's", note = "genitive of Redbeard" }
+WordHunterWoW_Dictionary_DE["redhorn"] = { word = "Redhorn", translation = "Redhorn", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["refinanzierung"] = { word = "Refinanzierung", translation = "refinance", note = "" }
+WordHunterWoW_Dictionary_DE["regails"] = { word = "Regails", translation = "Regail's", note = "genitive of Regail" }
+WordHunterWoW_Dictionary_DE["regelsatz"] = { word = "Regelsatz", translation = "rule set", note = "" }
+WordHunterWoW_Dictionary_DE["regenbogenfarbener"] = { word = "Regenbogenfarbener", translation = "rainbow colored one", note = "" }
+WordHunterWoW_Dictionary_DE["regenerationsessenz"] = { word = "Regenerationsessenz", translation = "regenerating Essence", note = "" }
+WordHunterWoW_Dictionary_DE["regenflut"] = { word = "Regenflut", translation = "flood of rain", note = "" }
+WordHunterWoW_Dictionary_DE["regentanz"] = { word = "Regentanz", translation = "rain dance", note = "" }
+WordHunterWoW_Dictionary_DE["regierungsgewalt"] = { word = "Regierungsgewalt", translation = "government power", note = "" }
+WordHunterWoW_Dictionary_DE["regungslose"] = { word = "Regungslose", translation = "motionless", note = "" }
+WordHunterWoW_Dictionary_DE["reifverkrustete"] = { word = "Reifverkrustete", translation = "frost crusted ones", note = "" }
+WordHunterWoW_Dictionary_DE["reinkarniert"] = { word = "reinkarniert", translation = "reincarnated", note = "" }
+WordHunterWoW_Dictionary_DE["reinkupferblock"] = { word = "Reinkupferblock", translation = "pure copper block", note = "" }
+WordHunterWoW_Dictionary_DE["reiserouten"] = { word = "Reiserouten", translation = "travel routes", note = "" }
+WordHunterWoW_Dictionary_DE["reissendes"] = { word = "Reißendes", translation = "tearing", note = "" }
+WordHunterWoW_Dictionary_DE["reiterarmschützer"] = { word = "Reiterarmschützer", translation = "rider arm guards", note = "" }
+WordHunterWoW_Dictionary_DE["reiterarmsplinte"] = { word = "Reiterarmsplinte", translation = "rider arm splints", note = "" }
+WordHunterWoW_Dictionary_DE["reiterbeinplatten"] = { word = "Reiterbeinplatten", translation = "rider legplates", note = "" }
+WordHunterWoW_Dictionary_DE["reiterbrustplatte"] = { word = "Reiterbrustplatte", translation = "rider breastplate", note = "" }
+WordHunterWoW_Dictionary_DE["reitergamaschen"] = { word = "Reitergamaschen", translation = "riding leggings", note = "" }
+WordHunterWoW_Dictionary_DE["reitergesichtsschutz"] = { word = "Reitergesichtsschutz", translation = "rider face protection", note = "" }
+WordHunterWoW_Dictionary_DE["reitergürtel"] = { word = "Reitergürtel", translation = "equestrian belt", note = "" }
+WordHunterWoW_Dictionary_DE["reiterhandschuhe"] = { word = "Reiterhandschuhe", translation = "riding gloves", note = "" }
+WordHunterWoW_Dictionary_DE["reiterkopfschutz"] = { word = "Reiterkopfschutz", translation = "rider head protection", note = "" }
+WordHunterWoW_Dictionary_DE["reitersabatons"] = { word = "Reitersabatons", translation = "equestrian batons", note = "" }
+WordHunterWoW_Dictionary_DE["reitersattelgurt"] = { word = "Reitersattelgurt", translation = "rider saddle girth", note = "" }
+WordHunterWoW_Dictionary_DE["reiterschultern"] = { word = "Reiterschultern", translation = "rider shoulders", note = "" }
+WordHunterWoW_Dictionary_DE["reiterschulterstücke"] = { word = "Reiterschulterstücke", translation = "rider pauldrons", note = "" }
+WordHunterWoW_Dictionary_DE["reiterstiefel"] = { word = "Reiterstiefel", translation = "riding boots", note = "" }
+WordHunterWoW_Dictionary_DE["reiterstulpen"] = { word = "Reiterstulpen", translation = "rider gauntlets", note = "" }
+WordHunterWoW_Dictionary_DE["reitgeschwindigkeitsboni"] = { word = "Reitgeschwindigkeitsboni", translation = "riding speed bonuses", note = "" }
+WordHunterWoW_Dictionary_DE["reitsäbler"] = { word = "Reitsäbler", translation = "riding Saber", note = "" }
+WordHunterWoW_Dictionary_DE["reittalbuks"] = { word = "Reittalbuks", translation = "riding Talbuks", note = "" }
+WordHunterWoW_Dictionary_DE["reittieraufmarsch"] = { word = "Reittieraufmarsch", translation = "mount parade", note = "" }
+WordHunterWoW_Dictionary_DE["reittiergeschwindigkeitsmod"] = { word = "Reittiergeschwindigkeitsmod", translation = "mount speed mod", note = "" }
+WordHunterWoW_Dictionary_DE["reittierruhm"] = { word = "Reittierruhm", translation = "mount glory", note = "" }
+WordHunterWoW_Dictionary_DE["reitzauber"] = { word = "Reitzauber", translation = "riding magic", note = "" }
+WordHunterWoW_Dictionary_DE["reizung"] = { word = "Reizung", translation = "irritation", note = "" }
+WordHunterWoW_Dictionary_DE["reizvollen"] = { word = "reizvollen", translation = "attractive", note = "" }
+WordHunterWoW_Dictionary_DE["rekalibrators"] = { word = "Rekalibrators", translation = "recalibrator", note = "" }
+WordHunterWoW_Dictionary_DE["rekalibrierte"] = { word = "Rekalibrierte", translation = "recalibrated", note = "" }
+WordHunterWoW_Dictionary_DE["rekonfigurationsemitter"] = { word = "Rekonfigurationsemitter", translation = "reconfiguration emitters", note = "" }
+WordHunterWoW_Dictionary_DE["rekrutengürtel"] = { word = "Rekrutengürtel", translation = "recruit belt", note = "" }
+WordHunterWoW_Dictionary_DE["religiöse"] = { word = "religiöse", translation = "religious", note = "" }
+WordHunterWoW_Dictionary_DE["reliktblut"] = { word = "Reliktblut", translation = "relic blood", note = "" }
+WordHunterWoW_Dictionary_DE["reliktpaket"] = { word = "Reliktpaket", translation = "relic Pack", note = "" }
+WordHunterWoW_Dictionary_DE["reliktschornstein"] = { word = "Reliktschornstein", translation = "relic chimney", note = "" }
+WordHunterWoW_Dictionary_DE["reliktwiederherstellung"] = { word = "Reliktwiederherstellung", translation = "relic Restoration", note = "" }
+WordHunterWoW_Dictionary_DE["reliquiarmantelung"] = { word = "Reliquiarmantelung", translation = "reliquary casing", note = "" }
+WordHunterWoW_Dictionary_DE["renalards"] = { word = "Renalards", translation = "Renalard's", note = "genitive of Renalard" }
+WordHunterWoW_Dictionary_DE["renn-minizep"] = { word = "Renn-MiniZep", translation = "racing MiniZep", note = "" }
+WordHunterWoW_Dictionary_DE["rennenkomplettist"] = { word = "Rennenkomplettist", translation = "race completist", note = "" }
+WordHunterWoW_Dictionary_DE["rennherausforderungskomplettist"] = { word = "Rennherausforderungskomplettist", translation = "race challenge completist", note = "" }
+WordHunterWoW_Dictionary_DE["rennkomplettist"] = { word = "Rennkomplettist", translation = "race completist", note = "" }
+WordHunterWoW_Dictionary_DE["rennstart"] = { word = "Rennstart", translation = "race start", note = "" }
+WordHunterWoW_Dictionary_DE["reparaturwerkzeug"] = { word = "Reparaturwerkzeug", translation = "repair tool", note = "" }
+WordHunterWoW_Dictionary_DE["repetiergewehr"] = { word = "Repetiergewehr", translation = "repeating rifle", note = "" }
+WordHunterWoW_Dictionary_DE["requisitenjagd"] = { word = "Requisitenjagd", translation = "prop hunting", note = "" }
+WordHunterWoW_Dictionary_DE["resaans"] = { word = "Resaans", translation = "Resaan's", note = "genitive of Resaan" }
+WordHunterWoW_Dictionary_DE["residenzstadt"] = { word = "Residenzstadt", translation = "residence city", note = "" }
+WordHunterWoW_Dictionary_DE["resonierendes"] = { word = "Resonierendes", translation = "resonant", note = "" }
+WordHunterWoW_Dictionary_DE["ressourcenwettlauf"] = { word = "Ressourcenwettlauf", translation = "resource race", note = "" }
+WordHunterWoW_Dictionary_DE["reumütigen"] = { word = "Reumütigen", translation = "repentant", note = "" }
+WordHunterWoW_Dictionary_DE["reveloshs"] = { word = "Reveloshs", translation = "Revelosh's", note = "genitive of Revelosh" }
+WordHunterWoW_Dictionary_DE["revitalisierung"] = { word = "Revitalisierung", translation = "revitalization", note = "" }
+WordHunterWoW_Dictionary_DE["rezlaks"] = { word = "Rezlaks", translation = "Rezlak's", note = "genitive of Rezlak" }
+WordHunterWoW_Dictionary_DE["rhabarber"] = { word = "Rhabarber", translation = "rhubarb", note = "" }
+WordHunterWoW_Dictionary_DE["rhinags"] = { word = "Rhinags", translation = "Rhinag's", note = "genitive of Rhinag" }
+WordHunterWoW_Dictionary_DE["richtungsloser"] = { word = "richtungsloser", translation = "directionless", note = "" }
+WordHunterWoW_Dictionary_DE["richturteilen"] = { word = "Richturteilen", translation = "judgments", note = "" }
+WordHunterWoW_Dictionary_DE["riesenbrecherspeer"] = { word = "Riesenbrecherspeer", translation = "giant Breaker Spear", note = "" }
+WordHunterWoW_Dictionary_DE["riesenstampfer"] = { word = "Riesenstampfer", translation = "giant stomper", note = "" }
+WordHunterWoW_Dictionary_DE["riesensteinmedallion"] = { word = "Riesensteinmedallion", translation = "giant stone medallion", note = "" }
+WordHunterWoW_Dictionary_DE["riesenwanstgürtel"] = { word = "Riesenwanstgürtel", translation = "giant belly belt", note = "" }
+WordHunterWoW_Dictionary_DE["rigobertos"] = { word = "Rigobertos", translation = "Rigoberto's", note = "genitive of Rigoberto" }
+WordHunterWoW_Dictionary_DE["rindengewirkter"] = { word = "Rindengewirkter", translation = "bark knitted", note = "" }
+WordHunterWoW_Dictionary_DE["rindenrisswacht"] = { word = "Rindenrisswacht", translation = "bark crack watch", note = "" }
+WordHunterWoW_Dictionary_DE["ringpanzerarmschienen"] = { word = "Ringpanzerarmschienen", translation = "ringmail bracers", note = "" }
+WordHunterWoW_Dictionary_DE["ringpanzerbrustharnisch"] = { word = "Ringpanzerbrustharnisch", translation = "ringmail breastplate", note = "" }
+WordHunterWoW_Dictionary_DE["ringpanzergurt"] = { word = "Ringpanzergurt", translation = "ring armor belt", note = "" }
+WordHunterWoW_Dictionary_DE["ringpanzergürtelbund"] = { word = "Ringpanzergürtelbund", translation = "ring armor belt waistband", note = "" }
+WordHunterWoW_Dictionary_DE["ringpanzerhandgelenksschutz"] = { word = "Ringpanzerhandgelenksschutz", translation = "ring mail wrist protection", note = "" }
+WordHunterWoW_Dictionary_DE["ringpanzerklemmen"] = { word = "Ringpanzerklemmen", translation = "ring armored terminals", note = "" }
+WordHunterWoW_Dictionary_DE["ringpanzerlaufschuhe"] = { word = "Ringpanzerlaufschuhe", translation = "ring armor running shoes", note = "" }
+WordHunterWoW_Dictionary_DE["ringpanzerschulterstücke"] = { word = "Ringpanzerschulterstücke", translation = "ringmail pauldrons", note = "" }
+WordHunterWoW_Dictionary_DE["ringpanzertaillenschutz"] = { word = "Ringpanzertaillenschutz", translation = "ring armor waist protection", note = "" }
+WordHunterWoW_Dictionary_DE["ringwurf"] = { word = "Ringwurf", translation = "ring toss", note = "" }
+WordHunterWoW_Dictionary_DE["rissbiss"] = { word = "Rissbiss", translation = "crack bite", note = "" }
+WordHunterWoW_Dictionary_DE["rissschlag"] = { word = "Rissschlag", translation = "crack strike", note = "" }
+WordHunterWoW_Dictionary_DE["rissschläge"] = { word = "Rissschläge", translation = "crack strokes", note = "" }
+WordHunterWoW_Dictionary_DE["rissschuppige"] = { word = "Rissschuppige", translation = "crack-flaky", note = "" }
+WordHunterWoW_Dictionary_DE["rissteleport"] = { word = "Rissteleport", translation = "rift teleport", note = "" }
+WordHunterWoW_Dictionary_DE["rissvernarbte"] = { word = "Rissvernarbte", translation = "crack-scarred", note = "" }
+WordHunterWoW_Dictionary_DE["risswahn"] = { word = "Risswahn", translation = "rip madness", note = "" }
+WordHunterWoW_Dictionary_DE["risswanderung"] = { word = "Risswanderung", translation = "crack migration", note = "" }
+WordHunterWoW_Dictionary_DE["risswunden"] = { word = "Risswunden", translation = "lacerations", note = "" }
+WordHunterWoW_Dictionary_DE["rissöffnung"] = { word = "Rissöffnung", translation = "crack opening", note = "" }
+WordHunterWoW_Dictionary_DE["ritssyns"] = { word = "Ritssyns", translation = "Ritssyn's", note = "genitive of Ritssyn" }
+WordHunterWoW_Dictionary_DE["ritterlanze"] = { word = "Ritterlanze", translation = "knight's lance", note = "" }
+WordHunterWoW_Dictionary_DE["ritualarbeit"] = { word = "Ritualarbeit", translation = "ritual work", note = "" }
+WordHunterWoW_Dictionary_DE["ritualbeute"] = { word = "Ritualbeute", translation = "ritual loot", note = "" }
+WordHunterWoW_Dictionary_DE["ritualbinderhandschuhe"] = { word = "Ritualbinderhandschuhe", translation = "ritual binding gloves", note = "" }
+WordHunterWoW_Dictionary_DE["ritualbrand"] = { word = "Ritualbrand", translation = "ritual firing", note = "" }
+WordHunterWoW_Dictionary_DE["ritualgamaschen"] = { word = "Ritualgamaschen", translation = "ritual leggings", note = "" }
+WordHunterWoW_Dictionary_DE["ritualistenkris"] = { word = "Ritualistenkris", translation = "ritualist crisis", note = "" }
+WordHunterWoW_Dictionary_DE["ritualistenverwandlung"] = { word = "Ritualistenverwandlung", translation = "ritualist transformation", note = "" }
+WordHunterWoW_Dictionary_DE["ritualkapuze"] = { word = "Ritualkapuze", translation = "ritual hood", note = "" }
+WordHunterWoW_Dictionary_DE["ritualkris"] = { word = "Ritualkris", translation = "ritual crisis", note = "" }
+WordHunterWoW_Dictionary_DE["ritualring"] = { word = "Ritualring", translation = "ritual ring", note = "" }
+WordHunterWoW_Dictionary_DE["ritualrippe"] = { word = "Ritualrippe", translation = "ritual rib", note = "" }
+WordHunterWoW_Dictionary_DE["ritualstättenherausforderung"] = { word = "Ritualstättenherausforderung", translation = "ritual Site Challenge", note = "" }
+WordHunterWoW_Dictionary_DE["ritualstättenmeisterschaft"] = { word = "Ritualstättenmeisterschaft", translation = "ritual Site Mastery", note = "" }
+WordHunterWoW_Dictionary_DE["ritualstättenschurke"] = { word = "Ritualstättenschurke", translation = "ritual site villain", note = "" }
+WordHunterWoW_Dictionary_DE["rituell"] = { word = "rituell", translation = "ritual", note = "" }
+WordHunterWoW_Dictionary_DE["rivalisierende"] = { word = "rivalisierende", translation = "rival", note = "" }
+WordHunterWoW_Dictionary_DE["robbies"] = { word = "Robbies", translation = "Robbie's", note = "" }
+WordHunterWoW_Dictionary_DE["roccors"] = { word = "Roccors", translation = "Roccor's", note = "genitive of Roccor" }
+WordHunterWoW_Dictionary_DE["rohrkolben"] = { word = "Rohrkolben", translation = "cattails", note = "" }
+WordHunterWoW_Dictionary_DE["rohrpfeife"] = { word = "Rohrpfeife", translation = "pipe pipe", note = "" }
+WordHunterWoW_Dictionary_DE["rollbraten"] = { word = "Rollbraten", translation = "roll roast", note = "" }
+WordHunterWoW_Dictionary_DE["rollfederring"] = { word = "Rollfederring", translation = "roll spring ring", note = "" }
+WordHunterWoW_Dictionary_DE["romuuls"] = { word = "Romuuls", translation = "Romuul's", note = "genitive of Romuul" }
+WordHunterWoW_Dictionary_DE["roogugs"] = { word = "Roogugs", translation = "Roogug's", note = "genitive of Roogug" }
+WordHunterWoW_Dictionary_DE["rosenkappe"] = { word = "Rosenkappe", translation = "rose cap", note = "" }
+WordHunterWoW_Dictionary_DE["rosenkranz"] = { word = "Rosenkranz", translation = "rosary", note = "" }
+WordHunterWoW_Dictionary_DE["rossfutter"] = { word = "Rossfutter", translation = "horse feed", note = "" }
+WordHunterWoW_Dictionary_DE["rostheulers"] = { word = "Rostheulers", translation = "rust Howlers", note = "" }
+WordHunterWoW_Dictionary_DE["rostlaubfuchses"] = { word = "Rostlaubfuchses", translation = "rusty Leaf Fox", note = "" }
+WordHunterWoW_Dictionary_DE["rostschicht"] = { word = "Rostschicht", translation = "rust layer", note = "" }
+WordHunterWoW_Dictionary_DE["rothaken"] = { word = "Rothaken", translation = "red Hook", note = "" }
+WordHunterWoW_Dictionary_DE["rotsteinbasiliskenschuppe"] = { word = "Rotsteinbasiliskenschuppe", translation = "redstone basilisk scale", note = "" }
+WordHunterWoW_Dictionary_DE["rotsteinstiefel"] = { word = "Rotsteinstiefel", translation = "redstone boots", note = "" }
+WordHunterWoW_Dictionary_DE["rottenmeister"] = { word = "Rottenmeister", translation = "packmaster; gang master", note = "rotte (pack/band) + meister (master)" }
+WordHunterWoW_Dictionary_DE["rotweinglas"] = { word = "Rotweinglas", translation = "red wine glass", note = "" }
+WordHunterWoW_Dictionary_DE["rotwolfbeschwörung"] = { word = "Rotwolfbeschwörung", translation = "red Wolf Summoning", note = "" }
+WordHunterWoW_Dictionary_DE["rotzahns"] = { word = "Rotzahns", translation = "Rotzahn's", note = "genitive of Rotzahn" }
+WordHunterWoW_Dictionary_DE["rowans"] = { word = "Rowans", translation = "Rowan's", note = "genitive of Rowan" }
+WordHunterWoW_Dictionary_DE["rubingeschmückte"] = { word = "Rubingeschmückte", translation = "ruby-adorned", note = "" }
+WordHunterWoW_Dictionary_DE["rubinquell"] = { word = "Rubinquell", translation = "ruby Spring", note = "" }
+WordHunterWoW_Dictionary_DE["rudelkralle"] = { word = "Rudelkralle", translation = "packclaw", note = "" }
+WordHunterWoW_Dictionary_DE["rudelkrallen"] = { word = "Rudelkrallen", translation = "packclaws", note = "" }
+WordHunterWoW_Dictionary_DE["rudelkrallenpelze"] = { word = "Rudelkrallenpelze", translation = "packclaw Pelts", note = "" }
+WordHunterWoW_Dictionary_DE["rufendes"] = { word = "Rufendes", translation = "calling", note = "" }
+WordHunterWoW_Dictionary_DE["rufzeit"] = { word = "Rufzeit", translation = "call time", note = "" }
+WordHunterWoW_Dictionary_DE["rugas"] = { word = "Rugas", translation = "Ruga's", note = "genitive of Ruga" }
+WordHunterWoW_Dictionary_DE["ruhespore"] = { word = "Ruhespore", translation = "resting spore", note = "" }
+WordHunterWoW_Dictionary_DE["ruhesteinen"] = { word = "Ruhesteinen", translation = "hearthstones", note = "" }
+WordHunterWoW_Dictionary_DE["ruhetee"] = { word = "Ruhetee", translation = "calm tea", note = "" }
+WordHunterWoW_Dictionary_DE["ruhezeiten"] = { word = "Ruhezeiten", translation = "rest periods", note = "" }
+WordHunterWoW_Dictionary_DE["ruhmeshalle"] = { word = "Ruhmeshalle", translation = "Hall of Fame", note = "" }
+WordHunterWoW_Dictionary_DE["ruinierter"] = { word = "Ruinierter", translation = "ruined", note = "" }
+WordHunterWoW_Dictionary_DE["ruinöses"] = { word = "Ruinöses", translation = "ruinous", note = "" }
+WordHunterWoW_Dictionary_DE["rumblekäfig"] = { word = "Rumblekäfig", translation = "rumble cage", note = "" }
+WordHunterWoW_Dictionary_DE["rumpfentwürfe"] = { word = "Rumpfentwürfe", translation = "hull designs", note = "" }
+WordHunterWoW_Dictionary_DE["rundet"] = { word = "rundet", translation = "rounds", note = "" }
+WordHunterWoW_Dictionary_DE["rundumschlag"] = { word = "Rundumschlag", translation = "all-round blow", note = "" }
+WordHunterWoW_Dictionary_DE["runenbindungswaren"] = { word = "Runenbindungswaren", translation = "rune binding goods", note = "" }
+WordHunterWoW_Dictionary_DE["runenbrandmal"] = { word = "Runenbrandmal", translation = "runic brand", note = "" }
+WordHunterWoW_Dictionary_DE["runenentferner"] = { word = "Runenentferner", translation = "rune Remover", note = "" }
+WordHunterWoW_Dictionary_DE["runenforschung"] = { word = "Runenforschung", translation = "rune research", note = "" }
+WordHunterWoW_Dictionary_DE["runenfürsten"] = { word = "Runenfürsten", translation = "runelords", note = "" }
+WordHunterWoW_Dictionary_DE["runengeätzte"] = { word = "Runengeätzte", translation = "rune Etched", note = "" }
+WordHunterWoW_Dictionary_DE["runenheilers"] = { word = "Runenheilers", translation = "rune healer", note = "" }
+WordHunterWoW_Dictionary_DE["runenkanalisierung"] = { word = "Runenkanalisierung", translation = "rune Channeling", note = "" }
+WordHunterWoW_Dictionary_DE["runenmal"] = { word = "Runenmal", translation = "runic mark", note = "" }
+WordHunterWoW_Dictionary_DE["runenpuzzle"] = { word = "Runenpuzzle", translation = "rune puzzle", note = "" }
+WordHunterWoW_Dictionary_DE["runenschlag"] = { word = "Runenschlag", translation = "rune Strike", note = "" }
+WordHunterWoW_Dictionary_DE["runenschloss"] = { word = "Runenschloss", translation = "rune castle", note = "" }
+WordHunterWoW_Dictionary_DE["runenschriftrolle"] = { word = "Runenschriftrolle", translation = "rune scroll", note = "" }
+WordHunterWoW_Dictionary_DE["runenschriftwaren"] = { word = "Runenschriftwaren", translation = "runic writings", note = "" }
+WordHunterWoW_Dictionary_DE["runensplitter"] = { word = "Runensplitter", translation = "rune Shards", note = "" }
+WordHunterWoW_Dictionary_DE["runenstoffmanschetten"] = { word = "Runenstoffmanschetten", translation = "runecloth cuffs", note = "" }
+WordHunterWoW_Dictionary_DE["runenstoffreagenzientasche"] = { word = "Runenstoffreagenzientasche", translation = "runecloth reagent bag", note = "" }
+WordHunterWoW_Dictionary_DE["runentätowierungen"] = { word = "Runentätowierungen", translation = "rune tattoos", note = "" }
+WordHunterWoW_Dictionary_DE["runenwaldbrosche"] = { word = "Runenwaldbrosche", translation = "rune forest brooch", note = "" }
+WordHunterWoW_Dictionary_DE["runterzuwerfen"] = { word = "runterzuwerfen", translation = "to throw down", note = "" }
+WordHunterWoW_Dictionary_DE["russpelzfell"] = { word = "Rußpelzfell", translation = "cinderfur", note = "" }
+WordHunterWoW_Dictionary_DE["rutaks"] = { word = "Rutaks", translation = "Rutak's", note = "genitive of Rutak" }
+WordHunterWoW_Dictionary_DE["rutschfeste"] = { word = "Rutschfeste", translation = "non-slip", note = "" }
+WordHunterWoW_Dictionary_DE["rutschiges"] = { word = "Rutschiges", translation = "slippery", note = "" }
+WordHunterWoW_Dictionary_DE["ruuls"] = { word = "Ruuls", translation = "Ruul's", note = "genitive of Ruul" }
+WordHunterWoW_Dictionary_DE["ruzzgots"] = { word = "Ruzzgots", translation = "Ruzzgot's", note = "genitive of Ruzzgot" }
+WordHunterWoW_Dictionary_DE["rächerschultern"] = { word = "Rächerschultern", translation = "avenger Shoulders", note = "" }
+WordHunterWoW_Dictionary_DE["rätselmeister"] = { word = "Rätselmeister", translation = "puzzle master", note = "" }
+WordHunterWoW_Dictionary_DE["rätselmeisters"] = { word = "Rätselmeisters", translation = "puzzle master", note = "" }
+WordHunterWoW_Dictionary_DE["räuberbogen"] = { word = "Räuberbogen", translation = "robber bow", note = "" }
+WordHunterWoW_Dictionary_DE["räuberfäden"] = { word = "Räuberfäden", translation = "robber threads", note = "" }
+WordHunterWoW_Dictionary_DE["räuberhandlappen"] = { word = "Räuberhandlappen", translation = "robber hand rags", note = "" }
+WordHunterWoW_Dictionary_DE["räuberhandschuhe"] = { word = "Räuberhandschuhe", translation = "robber gloves", note = "" }
+WordHunterWoW_Dictionary_DE["räuberhandschützer"] = { word = "Räuberhandschützer", translation = "robber handguards", note = "" }
+WordHunterWoW_Dictionary_DE["räuberschild"] = { word = "Räuberschild", translation = "robber shield", note = "" }
+WordHunterWoW_Dictionary_DE["räubersiegel"] = { word = "Räubersiegel", translation = "robber seal", note = "" }
+WordHunterWoW_Dictionary_DE["räuberstreitaxt"] = { word = "Räuberstreitaxt", translation = "robber battle axe", note = "" }
+WordHunterWoW_Dictionary_DE["räuberstulpen"] = { word = "Räuberstulpen", translation = "robber gauntlets", note = "" }
+WordHunterWoW_Dictionary_DE["röhrentransfer"] = { word = "Röhrentransfer", translation = "tube transfer", note = "" }
+WordHunterWoW_Dictionary_DE["rückblende"] = { word = "Rückblende", translation = "flashback", note = "" }
+WordHunterWoW_Dictionary_DE["rückentwickelte"] = { word = "rückentwickelte", translation = "reverse engineered", note = "" }
+WordHunterWoW_Dictionary_DE["rückenwindleiter"] = { word = "Rückenwindleiter", translation = "tailwind ladder", note = "" }
+WordHunterWoW_Dictionary_DE["rückerstatteter"] = { word = "Rückerstatteter", translation = "refunded", note = "" }
+WordHunterWoW_Dictionary_DE["rückgewinners"] = { word = "Rückgewinners", translation = "recoverer", note = "" }
+WordHunterWoW_Dictionary_DE["rückrufkristall"] = { word = "Rückrufkristall", translation = "recall Crystal", note = "" }
+WordHunterWoW_Dictionary_DE["rückwandlung"] = { word = "Rückwandlung", translation = "reconversion", note = "" }
+WordHunterWoW_Dictionary_DE["rührei"] = { word = "Rührei", translation = "scrambled eggs", note = "" }
+WordHunterWoW_Dictionary_DE["rülpsen"] = { word = "rülpsen", translation = "burp", note = "" }
+WordHunterWoW_Dictionary_DE["rüssler"] = { word = "Rüssler", translation = "weevil", note = "" }
+WordHunterWoW_Dictionary_DE["rüstungsart"] = { word = "Rüstungsart", translation = "armor type", note = "" }
+WordHunterWoW_Dictionary_DE["rüstungsfertigkeiten"] = { word = "Rüstungsfertigkeiten", translation = "armor skills", note = "" }
+WordHunterWoW_Dictionary_DE["rüstungsmustern"] = { word = "Rüstungsmustern", translation = "armor patterns", note = "" }
+WordHunterWoW_Dictionary_DE["rüstungspläne"] = { word = "Rüstungspläne", translation = "armament plans", note = "" }
+WordHunterWoW_Dictionary_DE["rüstungssachverstand"] = { word = "Rüstungssachverstand", translation = "armament expertise", note = "" }
+WordHunterWoW_Dictionary_DE["rüstungsschmiederezept"] = { word = "Rüstungsschmiederezept", translation = "armorsmith recipe", note = "" }
+WordHunterWoW_Dictionary_DE["rüstungszwecken"] = { word = "Rüstungszwecken", translation = "armor purposes", note = "dative plural; rüstung (armor) + zweck (purpose)" }
+WordHunterWoW_Dictionary_DE["saatenkreuzer"] = { word = "Saatenkreuzer", translation = "seed cruiser", note = "" }
+WordHunterWoW_Dictionary_DE["saatzüchter"] = { word = "Saatzüchter", translation = "seed breeder", note = "" }
+WordHunterWoW_Dictionary_DE["sabelliantransformation"] = { word = "Sabelliantransformation", translation = "sabellian transformation", note = "" }
+WordHunterWoW_Dictionary_DE["sadistisches"] = { word = "Sadistisches", translation = "sadistic", note = "" }
+WordHunterWoW_Dictionary_DE["saf-feldtransporter"] = { word = "SAF-Feldtransporter", translation = "SAF field transporter", note = "" }
+WordHunterWoW_Dictionary_DE["saf-tig"] = { word = "SAF-Tig", translation = "juicy", note = "" }
+WordHunterWoW_Dictionary_DE["saf-tige"] = { word = "SAF-Tige", translation = "SAF Tiger", note = "" }
+WordHunterWoW_Dictionary_DE["sagenumwoben"] = { word = "sagenumwoben", translation = "legendary", note = "" }
+WordHunterWoW_Dictionary_DE["sairs"] = { word = "Sairs", translation = "Sair's", note = "genitive of Sair" }
+WordHunterWoW_Dictionary_DE["saisonalem"] = { word = "saisonalem", translation = "seasonal", note = "" }
+WordHunterWoW_Dictionary_DE["saisonmitte"] = { word = "Saisonmitte", translation = "mid-season", note = "" }
+WordHunterWoW_Dictionary_DE["salem"] = { word = "Salem", translation = "Salem", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["salmas"] = { word = "Salmas", translation = "Salma's", note = "genitive of Salma" }
+WordHunterWoW_Dictionary_DE["salut"] = { word = "Salut", translation = "salute", note = "" }
+WordHunterWoW_Dictionary_DE["salzbauchgamaschen"] = { word = "Salzbauchgamaschen", translation = "salt belly leggings", note = "" }
+WordHunterWoW_Dictionary_DE["salzschaum"] = { word = "Salzschaum", translation = "salt foam", note = "" }
+WordHunterWoW_Dictionary_DE["salzschuppengurt"] = { word = "Salzschuppengurt", translation = "salt scale belt", note = "" }
+WordHunterWoW_Dictionary_DE["salzsehers"] = { word = "Salzsehers", translation = "salt Seer", note = "" }
+WordHunterWoW_Dictionary_DE["salzwasser-murlocauge"] = { word = "Salzwasser-Murlocauge", translation = "saltwater Murloc Eye", note = "" }
+WordHunterWoW_Dictionary_DE["salzwasserschal"] = { word = "Salzwasserschal", translation = "saltwater scarf", note = "" }
+WordHunterWoW_Dictionary_DE["sammelberuf"] = { word = "Sammelberuf", translation = "collecting profession", note = "" }
+WordHunterWoW_Dictionary_DE["sammelkorb"] = { word = "Sammelkorb", translation = "collection basket", note = "" }
+WordHunterWoW_Dictionary_DE["sammelruf"] = { word = "Sammelruf", translation = "rally call", note = "" }
+WordHunterWoW_Dictionary_DE["sandbedeckte"] = { word = "Sandbedeckte", translation = "sand covered ones", note = "" }
+WordHunterWoW_Dictionary_DE["sandkriecherfleisch"] = { word = "Sandkriecherfleisch", translation = "sandcrawler meat", note = "" }
+WordHunterWoW_Dictionary_DE["sandpapier"] = { word = "Sandpapier", translation = "sandpaper", note = "" }
+WordHunterWoW_Dictionary_DE["sandsturmschutz"] = { word = "Sandsturmschutz", translation = "sandstorm protection", note = "" }
+WordHunterWoW_Dictionary_DE["sandsturmstab"] = { word = "Sandsturmstab", translation = "sandstorm staff", note = "" }
+WordHunterWoW_Dictionary_DE["sandwirkers"] = { word = "Sandwirkers", translation = "sandcaster", note = "" }
+WordHunterWoW_Dictionary_DE["sanktuario-schachspiels"] = { word = "Sanktuario-Schachspiels", translation = "sanctuary chess set", note = "" }
+WordHunterWoW_Dictionary_DE["saphirblau"] = { word = "Saphirblau", translation = "sapphire blue", note = "" }
+WordHunterWoW_Dictionary_DE["saphiren"] = { word = "Saphiren", translation = "sapphires", note = "" }
+WordHunterWoW_Dictionary_DE["sardine"] = { word = "Sardine", translation = "sardine", note = "" }
+WordHunterWoW_Dictionary_DE["sardonyx"] = { word = "Sardonyx", translation = "sardonyx", note = "" }
+WordHunterWoW_Dictionary_DE["sarias"] = { word = "Sarias", translation = "Saria's", note = "genitive of Saria" }
+WordHunterWoW_Dictionary_DE["sarkoths"] = { word = "Sarkoths", translation = "Sarkoth's", note = "genitive of Sarkoth" }
+WordHunterWoW_Dictionary_DE["sarlatans"] = { word = "Sarlatans", translation = "Sarlatan's", note = "genitive of Sarlatan" }
+WordHunterWoW_Dictionary_DE["sarsaparilla"] = { word = "Sarsaparilla", translation = "sarsaparilla", note = "" }
+WordHunterWoW_Dictionary_DE["satinsattelgurt"] = { word = "Satinsattelgurt", translation = "satin saddle girth", note = "" }
+WordHunterWoW_Dictionary_DE["satyrfellarmschienen"] = { word = "Satyrfellarmschienen", translation = "satyrhide bracers", note = "" }
+WordHunterWoW_Dictionary_DE["satyrnhaut-umhang"] = { word = "Satyrnhaut-Umhang", translation = "satyr Skin Cloak", note = "" }
+WordHunterWoW_Dictionary_DE["satyrnschlitzer"] = { word = "Satyrnschlitzer", translation = "satyr Slasher", note = "" }
+WordHunterWoW_Dictionary_DE["saumagen"] = { word = "Saumagen", translation = "pig stomach", note = "" }
+WordHunterWoW_Dictionary_DE["sauroksprung"] = { word = "Sauroksprung", translation = "saurok Leap", note = "" }
+WordHunterWoW_Dictionary_DE["sausendes"] = { word = "Sausendes", translation = "sausage", note = "" }
+WordHunterWoW_Dictionary_DE["savannenlöwenbalg"] = { word = "Savannenlöwenbalg", translation = "savannah lion hide", note = "" }
+WordHunterWoW_Dictionary_DE["sayaadamulett"] = { word = "Sayaadamulett", translation = "sayaada amulet", note = "" }
+WordHunterWoW_Dictionary_DE["schadenimmunität"] = { word = "Schadenimmunität", translation = "damage immunity", note = "" }
+WordHunterWoW_Dictionary_DE["schadensexplosion"] = { word = "Schadensexplosion", translation = "damage explosion", note = "" }
+WordHunterWoW_Dictionary_DE["schadenstreffer"] = { word = "Schadenstreffer", translation = "damage hits", note = "" }
+WordHunterWoW_Dictionary_DE["schadensverstärkung"] = { word = "Schadensverstärkung", translation = "damage amplification", note = "" }
+WordHunterWoW_Dictionary_DE["schadenzauber"] = { word = "Schadenzauber", translation = "damage spells", note = "" }
+WordHunterWoW_Dictionary_DE["schadstoffen"] = { word = "Schadstoffen", translation = "pollutants", note = "" }
+WordHunterWoW_Dictionary_DE["schalkflosse"] = { word = "Schalkflosse", translation = "schalfin", note = "" }
+WordHunterWoW_Dictionary_DE["schallfeld"] = { word = "Schallfeld", translation = "sound field", note = "" }
+WordHunterWoW_Dictionary_DE["schallimpuls"] = { word = "Schallimpuls", translation = "sound impulse", note = "" }
+WordHunterWoW_Dictionary_DE["schallprojektion"] = { word = "Schallprojektion", translation = "sound projection", note = "" }
+WordHunterWoW_Dictionary_DE["schanden"] = { word = "Schanden", translation = "shame", note = "" }
+WordHunterWoW_Dictionary_DE["scharfaxt"] = { word = "Scharfaxt", translation = "sharpaxe", note = "" }
+WordHunterWoW_Dictionary_DE["scharfzahnalpha"] = { word = "Scharfzahnalpha", translation = "sharptooth Alpha", note = "" }
+WordHunterWoW_Dictionary_DE["scharfzahnei"] = { word = "Scharfzahnei", translation = "sharptooth egg", note = "" }
+WordHunterWoW_Dictionary_DE["scharfzahnschneidezahn"] = { word = "Scharfzahnschneidezahn", translation = "sharptooth incisor", note = "" }
+WordHunterWoW_Dictionary_DE["scharfzahnshorts"] = { word = "Scharfzahnshorts", translation = "sharptooth shorts", note = "" }
+WordHunterWoW_Dictionary_DE["scharfäugig"] = { word = "Scharfäugig", translation = "sharp-eyed", note = "" }
+WordHunterWoW_Dictionary_DE["schattenansturm"] = { word = "Schattenansturm", translation = "shadow Rush", note = "" }
+WordHunterWoW_Dictionary_DE["schattenbalgarmschützer"] = { word = "Schattenbalgarmschützer", translation = "shadow Hide Guards", note = "" }
+WordHunterWoW_Dictionary_DE["schattenbalgarmsplinte"] = { word = "Schattenbalgarmsplinte", translation = "shadow bellows splints", note = "" }
+WordHunterWoW_Dictionary_DE["schattenbalgbeinschützer"] = { word = "Schattenbalgbeinschützer", translation = "shadowhide Legguards", note = "" }
+WordHunterWoW_Dictionary_DE["schattenbalgbrustplatte"] = { word = "Schattenbalgbrustplatte", translation = "shadowhide Breastplate", note = "" }
+WordHunterWoW_Dictionary_DE["schattenbalgfäustlinge"] = { word = "Schattenbalgfäustlinge", translation = "shadowhide Mittens", note = "" }
+WordHunterWoW_Dictionary_DE["schattenbalggamaschen"] = { word = "Schattenbalggamaschen", translation = "shadowhide Leggings", note = "" }
+WordHunterWoW_Dictionary_DE["schattenbalggurt"] = { word = "Schattenbalggurt", translation = "shadow bellows belt", note = "" }
+WordHunterWoW_Dictionary_DE["schattenbalghalsberge"] = { word = "Schattenbalghalsberge", translation = "shadowhide hauberk", note = "" }
+WordHunterWoW_Dictionary_DE["schattenbalghelm"] = { word = "Schattenbalghelm", translation = "shadowhide Helm", note = "" }
+WordHunterWoW_Dictionary_DE["schattenbalgklemmen"] = { word = "Schattenbalgklemmen", translation = "shadow bellows clamps", note = "" }
+WordHunterWoW_Dictionary_DE["schattenbalgkopfschutz"] = { word = "Schattenbalgkopfschutz", translation = "shadow bellows head protection", note = "" }
+WordHunterWoW_Dictionary_DE["schattenbalglaufschuhe"] = { word = "Schattenbalglaufschuhe", translation = "shadow bellows running shoes", note = "" }
+WordHunterWoW_Dictionary_DE["schattenbalgmantel"] = { word = "Schattenbalgmantel", translation = "shadowhide Cloak", note = "" }
+WordHunterWoW_Dictionary_DE["schattenbalgschiftung"] = { word = "Schattenbalgschiftung", translation = "shadowhide Spaulders", note = "" }
+WordHunterWoW_Dictionary_DE["schattenbalgtreter"] = { word = "Schattenbalgtreter", translation = "shadowhide Treader", note = "" }
+WordHunterWoW_Dictionary_DE["schattenbild"] = { word = "Schattenbild", translation = "silhouette", note = "" }
+WordHunterWoW_Dictionary_DE["schattenbinders"] = { word = "Schattenbinders", translation = "shadowbinders", note = "" }
+WordHunterWoW_Dictionary_DE["schattenboxer"] = { word = "Schattenboxer", translation = "shadow boxer", note = "" }
+WordHunterWoW_Dictionary_DE["schattenbrandmal"] = { word = "Schattenbrandmal", translation = "shadow Brand", note = "" }
+WordHunterWoW_Dictionary_DE["schatteneruption"] = { word = "Schatteneruption", translation = "shadow Eruption", note = "" }
+WordHunterWoW_Dictionary_DE["schattenflammenatem"] = { word = "Schattenflammenatem", translation = "shadow Flame Breath", note = "" }
+WordHunterWoW_Dictionary_DE["schattenflammenstoss"] = { word = "Schattenflammenstoß", translation = "shadow Flame Blast", note = "" }
+WordHunterWoW_Dictionary_DE["schattengamaschen"] = { word = "Schattengamaschen", translation = "shadow Leggings", note = "" }
+WordHunterWoW_Dictionary_DE["schattenhammertext"] = { word = "Schattenhammertext", translation = "Twilight hammer text", note = "" }
+WordHunterWoW_Dictionary_DE["schattenhandel-importwaren"] = { word = "Schattenhandel-Importwaren", translation = "shadow trade imported goods", note = "" }
+WordHunterWoW_Dictionary_DE["schattenhandschuhe"] = { word = "Schattenhandschuhe", translation = "shadow Gloves", note = "" }
+WordHunterWoW_Dictionary_DE["schattenhundbalg"] = { word = "Schattenhundbalg", translation = "shadowhound brat", note = "" }
+WordHunterWoW_Dictionary_DE["schattenhäutung"] = { word = "Schattenhäutung", translation = "shadow molt", note = "" }
+WordHunterWoW_Dictionary_DE["schattenillusion"] = { word = "Schattenillusion", translation = "shadow illusion", note = "" }
+WordHunterWoW_Dictionary_DE["schattenkanalisierung"] = { word = "Schattenkanalisierung", translation = "shadow Channeling", note = "" }
+WordHunterWoW_Dictionary_DE["schattenklauen"] = { word = "Schattenklauen", translation = "shadowclaws", note = "" }
+WordHunterWoW_Dictionary_DE["schattenklauenhieb"] = { word = "Schattenklauenhieb", translation = "shadow Claw Slash", note = "" }
+WordHunterWoW_Dictionary_DE["schattenkranz"] = { word = "Schattenkranz", translation = "shadow wreath", note = "" }
+WordHunterWoW_Dictionary_DE["schattenlache"] = { word = "Schattenlache", translation = "shadow pool", note = "" }
+WordHunterWoW_Dictionary_DE["schattenlanze"] = { word = "Schattenlanze", translation = "shadowlance", note = "" }
+WordHunterWoW_Dictionary_DE["schattenlederrüstung"] = { word = "Schattenlederrüstung", translation = "shadow leather armor", note = "" }
+WordHunterWoW_Dictionary_DE["schattenlichtathame"] = { word = "Schattenlichtathame", translation = "shadowlight Athame", note = "" }
+WordHunterWoW_Dictionary_DE["schattenpanzer"] = { word = "Schattenpanzer", translation = "shadow Tank", note = "" }
+WordHunterWoW_Dictionary_DE["schattenpeitsche"] = { word = "Schattenpeitsche", translation = "shadow Whip", note = "" }
+WordHunterWoW_Dictionary_DE["schattenpfeilhagel"] = { word = "Schattenpfeilhagel", translation = "shadow arrow hail", note = "" }
+WordHunterWoW_Dictionary_DE["schattenratlehrlings"] = { word = "Schattenratlehrlings", translation = "shadow Council Apprentice", note = "" }
+WordHunterWoW_Dictionary_DE["schattenreif"] = { word = "Schattenreif", translation = "shadow circlet", note = "" }
+WordHunterWoW_Dictionary_DE["schattenreissen"] = { word = "Schattenreißen", translation = "shadow Tear", note = "" }
+WordHunterWoW_Dictionary_DE["schattenrobe"] = { word = "Schattenrobe", translation = "shadow Robe", note = "" }
+WordHunterWoW_Dictionary_DE["schattenrückstände"] = { word = "Schattenrückstände", translation = "shadow residue", note = "" }
+WordHunterWoW_Dictionary_DE["schattensalve"] = { word = "Schattensalve", translation = "shadow volley", note = "" }
+WordHunterWoW_Dictionary_DE["schattensang-familiensiegel"] = { word = "Schattensang-Familiensiegel", translation = "shadowsong Family Seal", note = "" }
+WordHunterWoW_Dictionary_DE["schattensangs"] = { word = "Schattensangs", translation = "shadowsongs", note = "" }
+WordHunterWoW_Dictionary_DE["schattenschlaf"] = { word = "Schattenschlaf", translation = "shadow sleep", note = "" }
+WordHunterWoW_Dictionary_DE["schattenschleiervernichtung"] = { word = "Schattenschleiervernichtung", translation = "shadowveil Annihilation", note = "" }
+WordHunterWoW_Dictionary_DE["schattenschlot"] = { word = "Schattenschlot", translation = "shadow vent", note = "" }
+WordHunterWoW_Dictionary_DE["schattenschmettern"] = { word = "Schattenschmettern", translation = "shadow Smash", note = "" }
+WordHunterWoW_Dictionary_DE["schattenschwung"] = { word = "Schattenschwung", translation = "shadow swing", note = "" }
+WordHunterWoW_Dictionary_DE["schattenschärpe"] = { word = "Schattenschärpe", translation = "shadow Sash", note = "" }
+WordHunterWoW_Dictionary_DE["schattensehers"] = { word = "Schattensehers", translation = "shadowseer", note = "" }
+WordHunterWoW_Dictionary_DE["schattenskalpierer"] = { word = "Schattenskalpierer", translation = "shadow Scalper", note = "" }
+WordHunterWoW_Dictionary_DE["schattensperrfeuer"] = { word = "Schattensperrfeuer", translation = "shadow barrage", note = "" }
+WordHunterWoW_Dictionary_DE["schattenstachel"] = { word = "Schattenstachel", translation = "shadow Stinger", note = "" }
+WordHunterWoW_Dictionary_DE["schattenstahlketten"] = { word = "Schattenstahlketten", translation = "shadow steel chains", note = "" }
+WordHunterWoW_Dictionary_DE["schattenstiefel"] = { word = "Schattenstiefel", translation = "shadow boots", note = "" }
+WordHunterWoW_Dictionary_DE["schattenstulpen"] = { word = "Schattenstulpen", translation = "shadow Gauntlets", note = "" }
+WordHunterWoW_Dictionary_DE["schattentatzenfangzahn"] = { word = "Schattentatzenfangzahn", translation = "shadowpaw Fang", note = "" }
+WordHunterWoW_Dictionary_DE["schattentatzenpelz"] = { word = "Schattentatzenpelz", translation = "shadowpawfur", note = "" }
+WordHunterWoW_Dictionary_DE["schattenwickeltuch"] = { word = "Schattenwickeltuch", translation = "shadow wrap", note = "" }
+WordHunterWoW_Dictionary_DE["schattenwindeichhörnchen"] = { word = "Schattenwindeichhörnchen", translation = "shadow wind squirrel", note = "" }
+WordHunterWoW_Dictionary_DE["schattenwindhose"] = { word = "Schattenwindhose", translation = "shadow wind trousers", note = "" }
+WordHunterWoW_Dictionary_DE["schattenwindwaldes"] = { word = "Schattenwindwaldes", translation = "shadowwind Forest", note = "" }
+WordHunterWoW_Dictionary_DE["schattenwoge"] = { word = "Schattenwoge", translation = "shadow Wave", note = "" }
+WordHunterWoW_Dictionary_DE["schattenzauberschaden"] = { word = "Schattenzauberschaden", translation = "shadow spell damage", note = "" }
+WordHunterWoW_Dictionary_DE["schatzmissionen"] = { word = "Schatzmissionen", translation = "treasure missions", note = "" }
+WordHunterWoW_Dictionary_DE["schatzportale"] = { word = "Schatzportale", translation = "treasure portals", note = "" }
+WordHunterWoW_Dictionary_DE["schatzschaufel"] = { word = "Schatzschaufel", translation = "treasure shovel", note = "" }
+WordHunterWoW_Dictionary_DE["schaufelnasenbüschel"] = { word = "Schaufelnasenbüschel", translation = "shovel nose tufts", note = "" }
+WordHunterWoW_Dictionary_DE["schaufelnasenschnauze"] = { word = "Schaufelnasenschnauze", translation = "shovel-nosed snout", note = "" }
+WordHunterWoW_Dictionary_DE["schecken"] = { word = "Schecken", translation = "check", note = "" }
+WordHunterWoW_Dictionary_DE["schecken-beschwörung"] = { word = "Schecken-Beschwörung", translation = "piebald Incantation", note = "" }
+WordHunterWoW_Dictionary_DE["schimärenhaar"] = { word = "Schimärenhaar", translation = "chimera hair", note = "" }
+WordHunterWoW_Dictionary_DE["schimärenherz"] = { word = "Schimärenherz", translation = "chimera Heart", note = "" }
+WordHunterWoW_Dictionary_DE["schinken-sandwich"] = { word = "Schinken-Sandwich", translation = "ham sandwich", note = "" }
+WordHunterWoW_Dictionary_DE["schlachtenheiler"] = { word = "Schlachtenheiler", translation = "battle Healer", note = "" }
+WordHunterWoW_Dictionary_DE["schlachtfeldanführer"] = { word = "Schlachtfeldanführer", translation = "battlefield Leader", note = "" }
+WordHunterWoW_Dictionary_DE["schlachtfeldanführers"] = { word = "Schlachtfeldanführers", translation = "battlefield leader", note = "" }
+WordHunterWoW_Dictionary_DE["schlachtfeldbeute"] = { word = "Schlachtfeldbeute", translation = "battlefield loot", note = "" }
+WordHunterWoW_Dictionary_DE["schlachtrausch"] = { word = "Schlachtrausch", translation = "battle frenzy", note = "" }
+WordHunterWoW_Dictionary_DE["schlachtsignet"] = { word = "Schlachtsignet", translation = "battle signet", note = "" }
+WordHunterWoW_Dictionary_DE["schlachtwachenhauptmanns"] = { word = "Schlachtwachenhauptmanns", translation = "battle Guard Captain", note = "" }
+WordHunterWoW_Dictionary_DE["schlachtzugsbereit"] = { word = "schlachtzugsbereit", translation = "ready for raid", note = "" }
+WordHunterWoW_Dictionary_DE["schlachtzugsembleme"] = { word = "Schlachtzugsembleme", translation = "raid emblems", note = "" }
+WordHunterWoW_Dictionary_DE["schlachtzugsinstanzen"] = { word = "Schlachtzugsinstanzen", translation = "raid instances", note = "" }
+WordHunterWoW_Dictionary_DE["schlachtzugsmarkierung"] = { word = "Schlachtzugsmarkierung", translation = "raid marker", note = "" }
+WordHunterWoW_Dictionary_DE["schlachtzugsmeister"] = { word = "Schlachtzugsmeister", translation = "raid Master", note = "" }
+WordHunterWoW_Dictionary_DE["schlachtzugsquest"] = { word = "Schlachtzugsquest", translation = "raid quest", note = "" }
+WordHunterWoW_Dictionary_DE["schlafeffekten"] = { word = "Schlafeffekten", translation = "sleep effects", note = "" }
+WordHunterWoW_Dictionary_DE["schlafendes"] = { word = "Schlafendes", translation = "sleeping", note = "" }
+WordHunterWoW_Dictionary_DE["schlafsand"] = { word = "Schlafsand", translation = "sleeping sand", note = "" }
+WordHunterWoW_Dictionary_DE["schlagabtausch"] = { word = "Schlagabtausch", translation = "exchange of blows", note = "" }
+WordHunterWoW_Dictionary_DE["schlagkraftamicia"] = { word = "Schlagkraftamicia", translation = "clout amicia", note = "" }
+WordHunterWoW_Dictionary_DE["schlagkraftarmplatten"] = { word = "Schlagkraftarmplatten", translation = "impact arm plates", note = "" }
+WordHunterWoW_Dictionary_DE["schlagkraftfussschützer"] = { word = "Schlagkraftfußschützer", translation = "impact foot guards", note = "" }
+WordHunterWoW_Dictionary_DE["schlagkraftgamaschen"] = { word = "Schlagkraftgamaschen", translation = "impact Leggings", note = "" }
+WordHunterWoW_Dictionary_DE["schlagkrafthalsreif"] = { word = "Schlagkrafthalsreif", translation = "impact choker", note = "" }
+WordHunterWoW_Dictionary_DE["schlagkrafthandschuhe"] = { word = "Schlagkrafthandschuhe", translation = "impact gloves", note = "" }
+WordHunterWoW_Dictionary_DE["schlagkraftkapuze"] = { word = "Schlagkraftkapuze", translation = "impact hood", note = "" }
+WordHunterWoW_Dictionary_DE["schlagkraftkordel"] = { word = "Schlagkraftkordel", translation = "impact cord", note = "" }
+WordHunterWoW_Dictionary_DE["schlagkraftkriegsstiefel"] = { word = "Schlagkraftkriegsstiefel", translation = "impact war boots", note = "" }
+WordHunterWoW_Dictionary_DE["schlagkraftroben"] = { word = "Schlagkraftroben", translation = "impact robes", note = "" }
+WordHunterWoW_Dictionary_DE["schlagkraftstiefel"] = { word = "Schlagkraftstiefel", translation = "impact boots", note = "" }
+WordHunterWoW_Dictionary_DE["schlagkrafttaillenschutz"] = { word = "Schlagkrafttaillenschutz", translation = "impact waist protection", note = "" }
+WordHunterWoW_Dictionary_DE["schlagkrafttreter"] = { word = "Schlagkrafttreter", translation = "impact kicker", note = "" }
+WordHunterWoW_Dictionary_DE["schlagstab"] = { word = "Schlagstab", translation = "baton", note = "" }
+WordHunterWoW_Dictionary_DE["schlammbesudeltes"] = { word = "Schlammbesudeltes", translation = "mud-stained things", note = "" }
+WordHunterWoW_Dictionary_DE["schlammflut"] = { word = "Schlammflut", translation = "mud flood", note = "" }
+WordHunterWoW_Dictionary_DE["schlammgetränkter"] = { word = "Schlammgetränkter", translation = "mud-soaked", note = "" }
+WordHunterWoW_Dictionary_DE["schlammholzprügel"] = { word = "Schlammholzprügel", translation = "mudwood Beater", note = "" }
+WordHunterWoW_Dictionary_DE["schlammpackung"] = { word = "Schlammpackung", translation = "mud pack", note = "" }
+WordHunterWoW_Dictionary_DE["schlammschnüffler"] = { word = "Schlammschnüffler", translation = "mud sniffer", note = "" }
+WordHunterWoW_Dictionary_DE["schlammschützer"] = { word = "Schlammschützer", translation = "mudguards", note = "" }
+WordHunterWoW_Dictionary_DE["schlangenaugenkaleidoskop"] = { word = "Schlangenaugenkaleidoskop", translation = "snake eye kaleidoscope", note = "" }
+WordHunterWoW_Dictionary_DE["schlangenauges"] = { word = "Schlangenauges", translation = "snake eye", note = "" }
+WordHunterWoW_Dictionary_DE["schlangenbannkrone"] = { word = "Schlangenbannkrone", translation = "serpent Bane Crown", note = "" }
+WordHunterWoW_Dictionary_DE["schlangenei"] = { word = "Schlangenei", translation = "snake egg", note = "" }
+WordHunterWoW_Dictionary_DE["schlangenfluch"] = { word = "Schlangenfluch", translation = "snake Curse", note = "" }
+WordHunterWoW_Dictionary_DE["schlangenfuror"] = { word = "Schlangenfuror", translation = "snake Fury", note = "" }
+WordHunterWoW_Dictionary_DE["schlangenhafte"] = { word = "schlangenhafte", translation = "snakelike", note = "" }
+WordHunterWoW_Dictionary_DE["schlangenschuppenschulterstücke"] = { word = "Schlangenschuppenschulterstücke", translation = "serpentscale Pauldrons", note = "" }
+WordHunterWoW_Dictionary_DE["schlangenstoss"] = { word = "Schlangenstoß", translation = "snake Strike", note = "" }
+WordHunterWoW_Dictionary_DE["schlaupfotentotem"] = { word = "Schlaupfotentotem", translation = "sicklepaw Totem", note = "" }
+WordHunterWoW_Dictionary_DE["schleierdurchbohrers"] = { word = "Schleierdurchbohrers", translation = "veil piercer", note = "" }
+WordHunterWoW_Dictionary_DE["schleimaltar"] = { word = "Schleimaltar", translation = "slime altar", note = "" }
+WordHunterWoW_Dictionary_DE["schleimhüters"] = { word = "Schleimhüters", translation = "slime Keeper", note = "" }
+WordHunterWoW_Dictionary_DE["schleiminjektion"] = { word = "Schleiminjektion", translation = "mucus injection", note = "" }
+WordHunterWoW_Dictionary_DE["schleimling"] = { word = "Schleimling", translation = "slime", note = "" }
+WordHunterWoW_Dictionary_DE["schleimpampe"] = { word = "Schleimpampe", translation = "slime sludge", note = "" }
+WordHunterWoW_Dictionary_DE["schleimresistenter"] = { word = "Schleimresistenter", translation = "more mucus resistant", note = "" }
+WordHunterWoW_Dictionary_DE["schleimsauger"] = { word = "Schleimsauger", translation = "slime sucker", note = "" }
+WordHunterWoW_Dictionary_DE["schleimschlächters"] = { word = "Schleimschlächters", translation = "slime slayer", note = "" }
+WordHunterWoW_Dictionary_DE["schemenschritt"] = { word = "Schemenschritt", translation = "scheme step", note = "" }
+WordHunterWoW_Dictionary_DE["schemensicht"] = { word = "Schemensicht", translation = "schematic view", note = "" }
+WordHunterWoW_Dictionary_DE["schemenverschiebung"] = { word = "Schemenverschiebung", translation = "scheme shift", note = "" }
+WordHunterWoW_Dictionary_DE["schenkung"] = { word = "Schenkung", translation = "donation", note = "" }
+WordHunterWoW_Dictionary_DE["scherbenwelt-schlachtzugsmeister"] = { word = "Scherbenwelt-Schlachtzugsmeister", translation = "Outland Raid Master", note = "" }
+WordHunterWoW_Dictionary_DE["scherwinde"] = { word = "Scherwinde", translation = "wind shear", note = "" }
+WordHunterWoW_Dictionary_DE["scheuernde"] = { word = "scheuernde", translation = "abrasive", note = "" }
+WordHunterWoW_Dictionary_DE["scheuernder"] = { word = "Scheuernder", translation = "more abrasive", note = "" }
+WordHunterWoW_Dictionary_DE["schicksalsschlachtzüge"] = { word = "Schicksalsschlachtzüge", translation = "fate Raids", note = "" }
+WordHunterWoW_Dictionary_DE["schicksalssturz"] = { word = "Schicksalssturz", translation = "fall of fate", note = "" }
+WordHunterWoW_Dictionary_DE["schicksalsweben"] = { word = "Schicksalsweben", translation = "weaving of fate", note = "" }
+WordHunterWoW_Dictionary_DE["schienbeinschlitzer"] = { word = "Schienbeinschlitzer", translation = "shin Slasher", note = "" }
+WordHunterWoW_Dictionary_DE["schiffsausguck"] = { word = "Schiffsausguck", translation = "ship's lookout", note = "" }
+WordHunterWoW_Dictionary_DE["schiffsbauplan"] = { word = "Schiffsbauplan", translation = "shipbuilding plan", note = "" }
+WordHunterWoW_Dictionary_DE["schiffskochs"] = { word = "Schiffskochs", translation = "ship's cook", note = "" }
+WordHunterWoW_Dictionary_DE["schiffstau"] = { word = "Schiffstau", translation = "ship rope", note = "" }
+WordHunterWoW_Dictionary_DE["schildgeschworen"] = { word = "Schildgeschworen", translation = "shieldsworn", note = "" }
+WordHunterWoW_Dictionary_DE["schildhandangriffen"] = { word = "Schildhandangriffen", translation = "off-hand attacks", note = "" }
+WordHunterWoW_Dictionary_DE["schildhandtrefferchance"] = { word = "Schildhandtrefferchance", translation = "off-hand hit chance", note = "" }
+WordHunterWoW_Dictionary_DE["schildkröteneintopf"] = { word = "Schildkröteneintopf", translation = "turtle stew", note = "" }
+WordHunterWoW_Dictionary_DE["schildschmettern"] = { word = "Schildschmettern", translation = "shield Smash", note = "" }
+WordHunterWoW_Dictionary_DE["schildspezialisierung"] = { word = "Schildspezialisierung", translation = "shield specialization", note = "" }
+WordHunterWoW_Dictionary_DE["schildwachen-helmkappe"] = { word = "Schildwachen-Helmkappe", translation = "sentinel helmet cap", note = "" }
+WordHunterWoW_Dictionary_DE["schildwurf"] = { word = "Schildwurf", translation = "shield Throw", note = "" }
+WordHunterWoW_Dictionary_DE["schilfgeflochtenes"] = { word = "Schilfgeflochtenes", translation = "reed braids", note = "" }
+WordHunterWoW_Dictionary_DE["schillerndsten"] = { word = "schillerndsten", translation = "most dazzling", note = "" }
+WordHunterWoW_Dictionary_DE["schimmerkettenbeinlinge"] = { word = "Schimmerkettenbeinlinge", translation = "shimmer Chain Leg Warmers", note = "" }
+WordHunterWoW_Dictionary_DE["schimmerwein"] = { word = "Schimmerwein", translation = "shimmer wine", note = "" }
+WordHunterWoW_Dictionary_DE["schimmerweingeist"] = { word = "Schimmerweingeist", translation = "shimmer wine spirit", note = "" }
+WordHunterWoW_Dictionary_DE["schimmerweinmesser"] = { word = "Schimmerweinmesser", translation = "shimmer wine knife", note = "" }
+WordHunterWoW_Dictionary_DE["schleimschutz"] = { word = "Schleimschutz", translation = "mucus protection", note = "" }
+WordHunterWoW_Dictionary_DE["schleimsprung"] = { word = "Schleimsprung", translation = "slime jump", note = "" }
+WordHunterWoW_Dictionary_DE["schleimsprühen"] = { word = "Schleimsprühen", translation = "mucus spraying", note = "" }
+WordHunterWoW_Dictionary_DE["schleimunterdrücker"] = { word = "Schleimunterdrücker", translation = "phlegm suppressant", note = "" }
+WordHunterWoW_Dictionary_DE["schlemmergrube"] = { word = "Schlemmergrube", translation = "gourmet pit", note = "" }
+WordHunterWoW_Dictionary_DE["schlingendes"] = { word = "Schlingendes", translation = "looping", note = "" }
+WordHunterWoW_Dictionary_DE["schlitterkordel"] = { word = "Schlitterkordel", translation = "sliding cord", note = "" }
+WordHunterWoW_Dictionary_DE["schlitterwickelgurt"] = { word = "Schlitterwickelgurt", translation = "sliding wrap strap", note = "" }
+WordHunterWoW_Dictionary_DE["schlot"] = { word = "Schlot", translation = "chimney", note = "" }
+WordHunterWoW_Dictionary_DE["schlundberührtes"] = { word = "Schlundberührtes", translation = "throat-touched", note = "" }
+WordHunterWoW_Dictionary_DE["schlundgebundenes"] = { word = "Schlundgebundenes", translation = "mawbound", note = "" }
+WordHunterWoW_Dictionary_DE["schlundsprung"] = { word = "Schlundsprung", translation = "maw Jump", note = "" }
+WordHunterWoW_Dictionary_DE["schlüpfendes"] = { word = "schlüpfendes", translation = "hatching", note = "" }
+WordHunterWoW_Dictionary_DE["schlüsselsteinerforscher"] = { word = "Schlüsselsteinerforscher", translation = "Keystone researcher", note = "" }
+WordHunterWoW_Dictionary_DE["schlüsselsteineroberer"] = { word = "Schlüsselsteineroberer", translation = "Keystone Conqueror", note = "schlüsselstein (keystone) + eroberer (conqueror)" }
+WordHunterWoW_Dictionary_DE["schlüsselsteinheld"] = { word = "Schlüsselsteinheld", translation = "Keystone Hero", note = "schlüsselstein (keystone) + held (hero)" }
+WordHunterWoW_Dictionary_DE["schlüsselsteinherausforderer"] = { word = "Schlüsselsteinherausforderer", translation = "Keystone Challenger", note = "" }
+WordHunterWoW_Dictionary_DE["schlüsselsteininitiand"] = { word = "Schlüsselsteininitiand", translation = "Keystone Initiate", note = "" }
+WordHunterWoW_Dictionary_DE["schlüsselsteinlegende"] = { word = "Schlüsselsteinlegende", translation = "Keystone legend", note = "" }
+WordHunterWoW_Dictionary_DE["schlüsselsteinmythos"] = { word = "Schlüsselsteinmythos", translation = "Keystone myth", note = "" }
+WordHunterWoW_Dictionary_DE["schlüsselsteinsieger"] = { word = "Schlüsselsteinsieger", translation = "Keystone Victor", note = "schlüsselstein (keystone) + sieger (victor)" }
+WordHunterWoW_Dictionary_DE["schmausen"] = { word = "Schmausen", translation = "feast", note = "" }
+WordHunterWoW_Dictionary_DE["schmelling"] = { word = "Schmelling", translation = "Schmelling", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["schmelzwasserteich"] = { word = "Schmelzwasserteich", translation = "meltwater pond", note = "" }
+WordHunterWoW_Dictionary_DE["schmerzensnetz"] = { word = "Schmerzensnetz", translation = "pain net", note = "" }
+WordHunterWoW_Dictionary_DE["schmerzschreiters"] = { word = "Schmerzschreiters", translation = "pain strider", note = "" }
+WordHunterWoW_Dictionary_DE["schmettergriff"] = { word = "Schmettergriff", translation = "smash grip", note = "" }
+WordHunterWoW_Dictionary_DE["schmetterhieb"] = { word = "Schmetterhieb", translation = "smash slash", note = "" }
+WordHunterWoW_Dictionary_DE["schmetterschwanzbalg"] = { word = "Schmetterschwanzbalg", translation = "smashtail Hide", note = "" }
+WordHunterWoW_Dictionary_DE["schmetterschwanzklaue"] = { word = "Schmetterschwanzklaue", translation = "smashtail Claw", note = "" }
+WordHunterWoW_Dictionary_DE["schmiedefeuern"] = { word = "Schmiedefeuern", translation = "forge firing", note = "" }
+WordHunterWoW_Dictionary_DE["schmiedeflammen"] = { word = "Schmiedeflammen", translation = "forge flames", note = "" }
+WordHunterWoW_Dictionary_DE["schmiedegeborene"] = { word = "Schmiedegeborene", translation = "blacksmithborn", note = "" }
+WordHunterWoW_Dictionary_DE["schmiedekunstschild"] = { word = "Schmiedekunstschild", translation = "blacksmithing shield", note = "" }
+WordHunterWoW_Dictionary_DE["schmiedekunstwaren"] = { word = "Schmiedekunstwaren", translation = "blacksmithing goods", note = "" }
+WordHunterWoW_Dictionary_DE["schmiedeschlag"] = { word = "Schmiedeschlag", translation = "blacksmith's blow", note = "" }
+WordHunterWoW_Dictionary_DE["schmiedetechniken"] = { word = "Schmiedetechniken", translation = "blacksmithing techniques", note = "" }
+WordHunterWoW_Dictionary_DE["schmuggelaktivitäten"] = { word = "Schmuggelaktivitäten", translation = "smuggling activities", note = "" }
+WordHunterWoW_Dictionary_DE["schmächtigsten"] = { word = "schmächtigsten", translation = "slimmest", note = "" }
+WordHunterWoW_Dictionary_DE["schnappfunkenmacher"] = { word = "Schnappfunkenmacher", translation = "snap spark maker", note = "" }
+WordHunterWoW_Dictionary_DE["schnappschlund"] = { word = "Schnappschlund", translation = "snapmaw", note = "" }
+WordHunterWoW_Dictionary_DE["schnaubschnauze"] = { word = "Schnaubschnauze", translation = "snort", note = "" }
+WordHunterWoW_Dictionary_DE["schnauzer"] = { word = "Schnauzer", translation = "mustache; schnauzer", note = "also short for Schnauzbart" }
+WordHunterWoW_Dictionary_DE["schneeballschlacht"] = { word = "Schneeballschlacht", translation = "snowball fight", note = "" }
+WordHunterWoW_Dictionary_DE["schneekralle"] = { word = "Schneekralle", translation = "snowclaw", note = "" }
+WordHunterWoW_Dictionary_DE["schneeläufer"] = { word = "Schneeläufer", translation = "snowwalker", note = "" }
+WordHunterWoW_Dictionary_DE["schneesturms"] = { word = "Schneesturms", translation = "snowstorm", note = "" }
+WordHunterWoW_Dictionary_DE["schneewolfwelpe"] = { word = "Schneewolfwelpe", translation = "snow wolf pup", note = "" }
+WordHunterWoW_Dictionary_DE["schneewolfwelpen"] = { word = "Schneewolfwelpen", translation = "snow wolf pups", note = "" }
+WordHunterWoW_Dictionary_DE["schneidereifertigkeit"] = { word = "Schneidereifertigkeit", translation = "tailoring skill", note = "" }
+WordHunterWoW_Dictionary_DE["schneidereikenntnisse"] = { word = "Schneidereikenntnisse", translation = "tailoring skills", note = "" }
+WordHunterWoW_Dictionary_DE["schneidereimustern"] = { word = "Schneidereimustern", translation = "tailoring patterns", note = "" }
+WordHunterWoW_Dictionary_DE["schneidereireagenz"] = { word = "Schneidereireagenz", translation = "tailoring reagent", note = "" }
+WordHunterWoW_Dictionary_DE["schneidereischild"] = { word = "Schneidereischild", translation = "tailoring sign", note = "" }
+WordHunterWoW_Dictionary_DE["schneidereiwaren"] = { word = "Schneidereiwaren", translation = "tailoring goods", note = "" }
+WordHunterWoW_Dictionary_DE["schneidereiwerkzeugen"] = { word = "Schneidereiwerkzeugen", translation = "tailoring tools", note = "" }
+WordHunterWoW_Dictionary_DE["schneiderrezepten"] = { word = "Schneiderrezepten", translation = "tailor recipes", note = "" }
+WordHunterWoW_Dictionary_DE["schneidestrahl"] = { word = "Schneidestrahl", translation = "cutting jet", note = "" }
+WordHunterWoW_Dictionary_DE["schneidlaser"] = { word = "Schneidlaser", translation = "cutting laser", note = "" }
+WordHunterWoW_Dictionary_DE["schnellabbauvorkommen"] = { word = "Schnellabbauvorkommen", translation = "rapid mining deposits", note = "" }
+WordHunterWoW_Dictionary_DE["schnellende"] = { word = "Schnellende", translation = "quick end", note = "" }
+WordHunterWoW_Dictionary_DE["schnellerer"] = { word = "Schnellerer", translation = "faster", note = "" }
+WordHunterWoW_Dictionary_DE["schnetzeljagd"] = { word = "Schnetzeljagd", translation = "scavenger hunt", note = "" }
+WordHunterWoW_Dictionary_DE["schnittstelle"] = { word = "Schnittstelle", translation = "interface", note = "" }
+WordHunterWoW_Dictionary_DE["schnitzbarer"] = { word = "schnitzbarer", translation = "more carvable", note = "" }
+WordHunterWoW_Dictionary_DE["schnitzwerkzeug"] = { word = "Schnitzwerkzeug", translation = "carving tool", note = "" }
+WordHunterWoW_Dictionary_DE["schnöde"] = { word = "schnöde", translation = "stupid", note = "" }
+WordHunterWoW_Dictionary_DE["schnüffelschnauze"] = { word = "Schnüffelschnauze", translation = "sniffling snout", note = "" }
+WordHunterWoW_Dictionary_DE["schock-konservieren"] = { word = "Schock-Konservieren", translation = "shock canning", note = "" }
+WordHunterWoW_Dictionary_DE["schockblitz"] = { word = "Schockblitz", translation = "shockbolt", note = "" }
+WordHunterWoW_Dictionary_DE["schockende"] = { word = "Schockende", translation = "shocking ending", note = "" }
+WordHunterWoW_Dictionary_DE["schockfeld"] = { word = "Schockfeld", translation = "shock field", note = "" }
+WordHunterWoW_Dictionary_DE["schockimpuls"] = { word = "Schockimpuls", translation = "shock impulse", note = "" }
+WordHunterWoW_Dictionary_DE["schocklanze"] = { word = "Schocklanze", translation = "shock lance", note = "" }
+WordHunterWoW_Dictionary_DE["schockschlag"] = { word = "Schockschlag", translation = "shock strike", note = "" }
+WordHunterWoW_Dictionary_DE["schockverteidigung"] = { word = "Schockverteidigung", translation = "shock defense", note = "" }
+WordHunterWoW_Dictionary_DE["schockwellenbombe"] = { word = "Schockwellenbombe", translation = "shockwave bomb", note = "" }
+WordHunterWoW_Dictionary_DE["scholomances"] = { word = "Scholomances", translation = "Scholomance's", note = "genitive of Scholomance" }
+WordHunterWoW_Dictionary_DE["schrapnellexplosion"] = { word = "Schrapnellexplosion", translation = "shrapnel explosion", note = "" }
+WordHunterWoW_Dictionary_DE["schrapnellgeschoss"] = { word = "Schrapnellgeschoss", translation = "shrapnel bullet", note = "" }
+WordHunterWoW_Dictionary_DE["schrapnellsturm"] = { word = "Schrapnellsturm", translation = "shrapnel storm", note = "" }
+WordHunterWoW_Dictionary_DE["schreckensbindungen"] = { word = "Schreckensbindungen", translation = "dreadbinds", note = "" }
+WordHunterWoW_Dictionary_DE["schreckensfrostsäbel"] = { word = "Schreckensfrostsäbel", translation = "dreadfrost Saber", note = "" }
+WordHunterWoW_Dictionary_DE["schreckenshohnschiftung"] = { word = "Schreckenshohnschiftung", translation = "dread Scorn Spaulders", note = "" }
+WordHunterWoW_Dictionary_DE["schreckenslohe"] = { word = "Schreckenslohe", translation = "terrorblaze", note = "" }
+WordHunterWoW_Dictionary_DE["schreckenslordinfiltrator"] = { word = "Schreckenslordinfiltrator", translation = "dreadlord Infiltrator", note = "" }
+WordHunterWoW_Dictionary_DE["schreckensmarsch"] = { word = "Schreckensmarsch", translation = "dread march", note = "" }
+WordHunterWoW_Dictionary_DE["schreckensmeistertuch"] = { word = "Schreckensmeistertuch", translation = "dreadmaster Cloth", note = "" }
+WordHunterWoW_Dictionary_DE["schreckensplattenset"] = { word = "Schreckensplattenset", translation = "horror plate set", note = "" }
+WordHunterWoW_Dictionary_DE["schreckensrabengestalt"] = { word = "Schreckensrabengestalt", translation = "dread raven form", note = "" }
+WordHunterWoW_Dictionary_DE["schreckensruf"] = { word = "Schreckensruf", translation = "cry of terror", note = "" }
+WordHunterWoW_Dictionary_DE["schreckenssalve"] = { word = "Schreckenssalve", translation = "volley of horror", note = "" }
+WordHunterWoW_Dictionary_DE["schreckensschlitzers"] = { word = "Schreckensschlitzers", translation = "dread Slasher", note = "" }
+WordHunterWoW_Dictionary_DE["schreckensschmettern"] = { word = "Schreckensschmettern", translation = "horror smacks", note = "" }
+WordHunterWoW_Dictionary_DE["schreckensspinnersplitter"] = { word = "Schreckensspinnersplitter", translation = "dread Spider Shards", note = "" }
+WordHunterWoW_Dictionary_DE["schreckenszwirnarmschienen"] = { word = "Schreckenszwirnarmschienen", translation = "dreadweave Bracers", note = "" }
+WordHunterWoW_Dictionary_DE["schreckenszwirnkoronale"] = { word = "Schreckenszwirnkoronale", translation = "dreadweave Coronal", note = "" }
+WordHunterWoW_Dictionary_DE["schreckenszwirnschärpe"] = { word = "Schreckenszwirnschärpe", translation = "dreadweave Sash", note = "" }
+WordHunterWoW_Dictionary_DE["schredderbedienungsanleitung"] = { word = "Schredderbedienungsanleitung", translation = "shredder instruction manual", note = "" }
+WordHunterWoW_Dictionary_DE["schreddergeschoss"] = { word = "Schreddergeschoss", translation = "shredder bullet", note = "" }
+WordHunterWoW_Dictionary_DE["schredderklauen"] = { word = "Schredderklauen", translation = "shredder claws", note = "" }
+WordHunterWoW_Dictionary_DE["schreddernder"] = { word = "Schreddernder", translation = "shredding", note = "" }
+WordHunterWoW_Dictionary_DE["schriftenlexikons"] = { word = "Schriftenlexikons", translation = "scripture encyclopedias", note = "" }
+WordHunterWoW_Dictionary_DE["schriftrollenforschung"] = { word = "Schriftrollenforschung", translation = "scroll research", note = "" }
+WordHunterWoW_Dictionary_DE["schriftstücke-platz"] = { word = "Schriftstücke-Platz", translation = "documents place", note = "" }
+WordHunterWoW_Dictionary_DE["schriftwaren"] = { word = "Schriftwaren", translation = "stationery", note = "" }
+WordHunterWoW_Dictionary_DE["schrottbombe"] = { word = "Schrottbombe", translation = "scrap bomb", note = "" }
+WordHunterWoW_Dictionary_DE["schrottertrag"] = { word = "Schrottertrag", translation = "scrap yield", note = "" }
+WordHunterWoW_Dictionary_DE["schrottheil"] = { word = "Schrottheil", translation = "damn it", note = "" }
+WordHunterWoW_Dictionary_DE["schrottis"] = { word = "Schrottis", translation = "scraps", note = "" }
+WordHunterWoW_Dictionary_DE["schrottplatzes"] = { word = "Schrottplatzes", translation = "scrapyard", note = "" }
+WordHunterWoW_Dictionary_DE["schrottplatzsammler"] = { word = "Schrottplatzsammler", translation = "junkyard collector", note = "" }
+WordHunterWoW_Dictionary_DE["schrottreif"] = { word = "Schrottreif", translation = "ready for scrap", note = "" }
+WordHunterWoW_Dictionary_DE["schrottwaffe"] = { word = "Schrottwaffe", translation = "junk weapon", note = "" }
+WordHunterWoW_Dictionary_DE["schrumpfschädel"] = { word = "Schrumpfschädel", translation = "shrinked skull", note = "" }
+WordHunterWoW_Dictionary_DE["schröpfendes"] = { word = "schröpfendes", translation = "cupping", note = "" }
+WordHunterWoW_Dictionary_DE["schuldeneintreiben"] = { word = "Schuldeneintreiben", translation = "debt collection", note = "" }
+WordHunterWoW_Dictionary_DE["schult"] = { word = "Schult", translation = "trains; schools", note = "3rd person singular of schulen (train)" }
+WordHunterWoW_Dictionary_DE["schultersiegel"] = { word = "Schultersiegel", translation = "shoulder seal", note = "" }
+WordHunterWoW_Dictionary_DE["schulterstoss"] = { word = "Schulterstoß", translation = "shoulder thrust", note = "" }
+WordHunterWoW_Dictionary_DE["schummrig"] = { word = "schummrig", translation = "dim", note = "" }
+WordHunterWoW_Dictionary_DE["schuppenarmschützer"] = { word = "Schuppenarmschützer", translation = "scaled armguards", note = "" }
+WordHunterWoW_Dictionary_DE["schuppenarmsplinte"] = { word = "Schuppenarmsplinte", translation = "scale arm splints", note = "" }
+WordHunterWoW_Dictionary_DE["schuppenbeinplatten"] = { word = "Schuppenbeinplatten", translation = "scaly legplates", note = "" }
+WordHunterWoW_Dictionary_DE["schuppendarmgürtel"] = { word = "Schuppendarmgürtel", translation = "scaly intestinal girdle", note = "" }
+WordHunterWoW_Dictionary_DE["schuppendarmklammerer"] = { word = "Schuppendarmklammerer", translation = "scaly intestinal stapler", note = "" }
+WordHunterWoW_Dictionary_DE["schuppendarmtreter"] = { word = "Schuppendarmtreter", translation = "scaly gut treader", note = "" }
+WordHunterWoW_Dictionary_DE["schuppengesichtsschutz"] = { word = "Schuppengesichtsschutz", translation = "scale face protection", note = "" }
+WordHunterWoW_Dictionary_DE["schuppenknackergipfel"] = { word = "Schuppenknackergipfel", translation = "scalecracker Peak", note = "" }
+WordHunterWoW_Dictionary_DE["schuppenkopfschutz"] = { word = "Schuppenkopfschutz", translation = "scale head protection", note = "" }
+WordHunterWoW_Dictionary_DE["schuppenkrone"] = { word = "Schuppenkrone", translation = "scale crown", note = "" }
+WordHunterWoW_Dictionary_DE["schuppenkürschnertechniken"] = { word = "Schuppenkürschnertechniken", translation = "scale skinning techniques", note = "" }
+WordHunterWoW_Dictionary_DE["schuppenmanschetten"] = { word = "Schuppenmanschetten", translation = "scale cuffs", note = "" }
+WordHunterWoW_Dictionary_DE["schuppenpanzerbeinschützer"] = { word = "Schuppenpanzerbeinschützer", translation = "scalemail Legguards", note = "" }
+WordHunterWoW_Dictionary_DE["schuppenpanzerbrustharnisch"] = { word = "Schuppenpanzerbrustharnisch", translation = "scalemail breastplate", note = "" }
+WordHunterWoW_Dictionary_DE["schuppenpanzergamaschen"] = { word = "Schuppenpanzergamaschen", translation = "scalemail Leggings", note = "" }
+WordHunterWoW_Dictionary_DE["schuppenpanzergurt"] = { word = "Schuppenpanzergurt", translation = "scale armor belt", note = "" }
+WordHunterWoW_Dictionary_DE["schuppenpanzergürtelbund"] = { word = "Schuppenpanzergürtelbund", translation = "scale armor belt waistband", note = "" }
+WordHunterWoW_Dictionary_DE["schuppenpanzerhandgelenksschutz"] = { word = "Schuppenpanzerhandgelenksschutz", translation = "scalemail wrist guards", note = "" }
+WordHunterWoW_Dictionary_DE["schuppenpanzerhelm"] = { word = "Schuppenpanzerhelm", translation = "scale mail helmet", note = "" }
+WordHunterWoW_Dictionary_DE["schuppenpanzerkappe"] = { word = "Schuppenpanzerkappe", translation = "scale armor cap", note = "" }
+WordHunterWoW_Dictionary_DE["schuppenpanzerklemmen"] = { word = "Schuppenpanzerklemmen", translation = "scale armor clamps", note = "" }
+WordHunterWoW_Dictionary_DE["schuppenpanzerlaufschuhe"] = { word = "Schuppenpanzerlaufschuhe", translation = "scale armor running shoes", note = "" }
+WordHunterWoW_Dictionary_DE["schuppenpanzerschiftung"] = { word = "Schuppenpanzerschiftung", translation = "scale armor spaulders", note = "" }
+WordHunterWoW_Dictionary_DE["schuppenpanzerschulterstücke"] = { word = "Schuppenpanzerschulterstücke", translation = "scalemail Pauldrons", note = "" }
+WordHunterWoW_Dictionary_DE["schuppenpanzerset"] = { word = "Schuppenpanzerset", translation = "scale armor set", note = "" }
+WordHunterWoW_Dictionary_DE["schuppenpanzerstulpen"] = { word = "Schuppenpanzerstulpen", translation = "scalemail Gauntlets", note = "" }
+WordHunterWoW_Dictionary_DE["schuppensattelgurt"] = { word = "Schuppensattelgurt", translation = "shed saddle girth", note = "" }
+WordHunterWoW_Dictionary_DE["schuppensiegel"] = { word = "Schuppensiegel", translation = "scale seal", note = "" }
+WordHunterWoW_Dictionary_DE["schuppenwachenkrummsäbel"] = { word = "Schuppenwachenkrummsäbel", translation = "scaleguard scimitar", note = "" }
+WordHunterWoW_Dictionary_DE["schurkenweste"] = { word = "Schurkenweste", translation = "rogue Vest", note = "" }
+WordHunterWoW_Dictionary_DE["schussreichweite"] = { word = "Schussreichweite", translation = "firing range", note = "" }
+WordHunterWoW_Dictionary_DE["schutzanhänger"] = { word = "Schutzanhänger", translation = "protection pendant", note = "" }
+WordHunterWoW_Dictionary_DE["schutzfeld"] = { word = "Schutzfeld", translation = "protective field", note = "" }
+WordHunterWoW_Dictionary_DE["schutzkerze"] = { word = "Schutzkerze", translation = "protection candle", note = "" }
+WordHunterWoW_Dictionary_DE["schutzlosen"] = { word = "Schutzlosen", translation = "defenseless", note = "" }
+WordHunterWoW_Dictionary_DE["schutzräucherwerk"] = { word = "Schutzräucherwerk", translation = "protective incense", note = "" }
+WordHunterWoW_Dictionary_DE["schutzschuppenschmied"] = { word = "Schutzschuppenschmied", translation = "protective Scale Blacksmith", note = "" }
+WordHunterWoW_Dictionary_DE["schutzspalter"] = { word = "Schutzspalter", translation = "protective splitter", note = "" }
+WordHunterWoW_Dictionary_DE["schwarmpflegers"] = { word = "Schwarmpflegers", translation = "swarm keeper", note = "" }
+WordHunterWoW_Dictionary_DE["schwarmschlägers"] = { word = "Schwarmschlägers", translation = "swarm thugs", note = "" }
+WordHunterWoW_Dictionary_DE["schwarzfelsbombe"] = { word = "Schwarzfelsbombe", translation = "Blackrock Bomb", note = "" }
+WordHunterWoW_Dictionary_DE["schwarzfelsmörser"] = { word = "Schwarzfelsmörser", translation = "Blackrock Mortar", note = "" }
+WordHunterWoW_Dictionary_DE["schwarzmaulfische"] = { word = "Schwarzmaulfische", translation = "smallmouth fish", note = "" }
+WordHunterWoW_Dictionary_DE["schwarzmeerkappe"] = { word = "Schwarzmeerkappe", translation = "black Sea cap", note = "" }
+WordHunterWoW_Dictionary_DE["schwarzmeerkrummsäbel"] = { word = "Schwarzmeerkrummsäbel", translation = "black Sea scimitar", note = "" }
+WordHunterWoW_Dictionary_DE["schwarzschlundbeutel"] = { word = "Schwarzschlundbeutel", translation = "blackmaw Bag", note = "" }
+WordHunterWoW_Dictionary_DE["schwarzschlundbindungen"] = { word = "Schwarzschlundbindungen", translation = "blackmaw Bindings", note = "" }
+WordHunterWoW_Dictionary_DE["schwarzschlundhain"] = { word = "Schwarzschlundhain", translation = "blackmaw Grove", note = "" }
+WordHunterWoW_Dictionary_DE["schwarzschlundkettengürtel"] = { word = "Schwarzschlundkettengürtel", translation = "blackmaw Chain Belt", note = "" }
+WordHunterWoW_Dictionary_DE["schwarzschlundstillwasser"] = { word = "Schwarzschlundstillwasser", translation = "black Maw still water", note = "" }
+WordHunterWoW_Dictionary_DE["schwarzwelpenpantoffeln"] = { word = "Schwarzwelpenpantoffeln", translation = "black puppy slippers", note = "" }
+WordHunterWoW_Dictionary_DE["schwarzzahngrunzers"] = { word = "Schwarzzahngrunzers", translation = "blacktooth Grunts", note = "" }
+WordHunterWoW_Dictionary_DE["schwefelfackel"] = { word = "Schwefelfackel", translation = "sulfur torch", note = "" }
+WordHunterWoW_Dictionary_DE["schwefelquelle"] = { word = "Schwefelquelle", translation = "sulfur spring", note = "" }
+WordHunterWoW_Dictionary_DE["schweinehirtenstab"] = { word = "Schweinehirtenstab", translation = "swineherd's staff", note = "" }
+WordHunterWoW_Dictionary_DE["schweineschmaus"] = { word = "Schweineschmaus", translation = "pork feast", note = "" }
+WordHunterWoW_Dictionary_DE["schweissbeflecktes"] = { word = "Schweißbeflecktes", translation = "sweat-stained", note = "" }
+WordHunterWoW_Dictionary_DE["schwerster"] = { word = "Schwerster", translation = "hardest", note = "" }
+WordHunterWoW_Dictionary_DE["schwertfederumhang"] = { word = "Schwertfederumhang", translation = "swordfeather cloak", note = "" }
+WordHunterWoW_Dictionary_DE["schwertsängerin"] = { word = "Schwertsängerin", translation = "swordsinger", note = "" }
+WordHunterWoW_Dictionary_DE["schwindelerregend"] = { word = "schwindelerregend", translation = "dizzying", note = "" }
+WordHunterWoW_Dictionary_DE["schwinger"] = { word = "Schwinger", translation = "haymaker; heavy punch", note = "from schwingen (swing)" }
+WordHunterWoW_Dictionary_DE["schwungvoller"] = { word = "Schwungvoller", translation = "more energetic", note = "" }
+WordHunterWoW_Dictionary_DE["schwungzeit"] = { word = "Schwungzeit", translation = "swing time", note = "" }
+WordHunterWoW_Dictionary_DE["schwächenanalysator"] = { word = "Schwächenanalysator", translation = "weakness Analyzer", note = "" }
+WordHunterWoW_Dictionary_DE["schwächender"] = { word = "Schwächender", translation = "weakening", note = "" }
+WordHunterWoW_Dictionary_DE["schwächungszaubern"] = { word = "Schwächungszaubern", translation = "debuffs", note = "" }
+WordHunterWoW_Dictionary_DE["schädelknacker"] = { word = "Schädelknacker", translation = "skullcracker", note = "" }
+WordHunterWoW_Dictionary_DE["schädelspaltbeil"] = { word = "Schädelspaltbeil", translation = "skull cleaver", note = "" }
+WordHunterWoW_Dictionary_DE["schädlingsvernichter"] = { word = "Schädlingsvernichter", translation = "pest killer", note = "" }
+WordHunterWoW_Dictionary_DE["schöpfe"] = { word = "schöpfe", translation = "create", note = "" }
+WordHunterWoW_Dictionary_DE["scootys"] = { word = "Scootys", translation = "Scooty's", note = "genitive of Scooty" }
+WordHunterWoW_Dictionary_DE["sechsseelentasche"] = { word = "Sechsseelentasche", translation = "six Soul Bag", note = "" }
+WordHunterWoW_Dictionary_DE["seegänger"] = { word = "Seegänger", translation = "sea ​​walker", note = "" }
+WordHunterWoW_Dictionary_DE["seehandelsstrassen"] = { word = "Seehandelsstraßen", translation = "maritime trade routes", note = "" }
+WordHunterWoW_Dictionary_DE["seekadetts"] = { word = "Seekadetts", translation = "midshipman", note = "" }
+WordHunterWoW_Dictionary_DE["seelenanziehung"] = { word = "Seelenanziehung", translation = "soul attraction", note = "" }
+WordHunterWoW_Dictionary_DE["seelenbeschuss"] = { word = "Seelenbeschuss", translation = "soul Bombardment", note = "" }
+WordHunterWoW_Dictionary_DE["seelendetritus"] = { word = "Seelendetritus", translation = "soul detritus", note = "" }
+WordHunterWoW_Dictionary_DE["seelenemanation"] = { word = "Seelenemanation", translation = "soul emanation", note = "" }
+WordHunterWoW_Dictionary_DE["seelenentzogen"] = { word = "Seelenentzogen", translation = "soul drained", note = "" }
+WordHunterWoW_Dictionary_DE["seelenerschöpfung"] = { word = "Seelenerschöpfung", translation = "soul exhaustion", note = "" }
+WordHunterWoW_Dictionary_DE["seelengeschoss"] = { word = "Seelengeschoss", translation = "soul bullet", note = "" }
+WordHunterWoW_Dictionary_DE["seelengewobene"] = { word = "Seelengewobene", translation = "soulwoven", note = "" }
+WordHunterWoW_Dictionary_DE["seelengewobenes"] = { word = "Seelengewobenes", translation = "soul-woven", note = "" }
+WordHunterWoW_Dictionary_DE["seelengewunden"] = { word = "Seelengewunden", translation = "soul-twisted", note = "" }
+WordHunterWoW_Dictionary_DE["seelengriff"] = { word = "Seelengriff", translation = "soul Grip", note = "" }
+WordHunterWoW_Dictionary_DE["seeleninfusion"] = { word = "Seeleninfusion", translation = "soul Infusion", note = "" }
+WordHunterWoW_Dictionary_DE["seelenkerker"] = { word = "Seelenkerker", translation = "soul Dungeon", note = "" }
+WordHunterWoW_Dictionary_DE["seelenknackender"] = { word = "Seelenknackender", translation = "soul-cracking", note = "" }
+WordHunterWoW_Dictionary_DE["seelenplätterkolben"] = { word = "Seelenplätterkolben", translation = "soulplating flask", note = "" }
+WordHunterWoW_Dictionary_DE["seelenreissen"] = { word = "Seelenreißen", translation = "soul tearing", note = "" }
+WordHunterWoW_Dictionary_DE["seelenreissendes"] = { word = "Seelenreißendes", translation = "soul-wrenching", note = "" }
+WordHunterWoW_Dictionary_DE["seelenschinden"] = { word = "Seelenschinden", translation = "soul flaying", note = "" }
+WordHunterWoW_Dictionary_DE["seelenschlag"] = { word = "Seelenschlag", translation = "soul Beat", note = "" }
+WordHunterWoW_Dictionary_DE["seelenschmiedeglut"] = { word = "Seelenschmiedeglut", translation = "soulforge Embers", note = "" }
+WordHunterWoW_Dictionary_DE["seelenschänderritual"] = { word = "Seelenschänderritual", translation = "soul flayer ritual", note = "" }
+WordHunterWoW_Dictionary_DE["seelensphäre"] = { word = "Seelensphäre", translation = "soul sphere", note = "" }
+WordHunterWoW_Dictionary_DE["seelenstacheln"] = { word = "Seelenstacheln", translation = "soul Spikes", note = "" }
+WordHunterWoW_Dictionary_DE["seelenstrahl"] = { word = "Seelenstrahl", translation = "soul Ray", note = "" }
+WordHunterWoW_Dictionary_DE["seelenstrom"] = { word = "Seelenstrom", translation = "soul stream", note = "" }
+WordHunterWoW_Dictionary_DE["seelentrennung"] = { word = "Seelentrennung", translation = "separation of souls", note = "" }
+WordHunterWoW_Dictionary_DE["seelentrinker"] = { word = "Seelentrinker", translation = "soul Drinker", note = "" }
+WordHunterWoW_Dictionary_DE["seelenvernichtung"] = { word = "Seelenvernichtung", translation = "soul destruction", note = "" }
+WordHunterWoW_Dictionary_DE["seelenweben"] = { word = "Seelenweben", translation = "soul weaving", note = "" }
+WordHunterWoW_Dictionary_DE["seelenwinders"] = { word = "Seelenwinders", translation = "soulwinders", note = "" }
+WordHunterWoW_Dictionary_DE["seelenübertragung"] = { word = "Seelenübertragung", translation = "soul transference", note = "" }
+WordHunterWoW_Dictionary_DE["seeschuppenarmschienen"] = { word = "Seeschuppenarmschienen", translation = "seascale Bracers", note = "" }
+WordHunterWoW_Dictionary_DE["seesteinglücksbringer"] = { word = "Seesteinglücksbringer", translation = "sea stone lucky charm", note = "" }
+WordHunterWoW_Dictionary_DE["seeungeheuers"] = { word = "Seeungeheuers", translation = "sea ​​monster", note = "" }
+WordHunterWoW_Dictionary_DE["segeltuchtasche"] = { word = "Segeltuchtasche", translation = "canvas bag", note = "" }
+WordHunterWoW_Dictionary_DE["segeltunika"] = { word = "Segeltunika", translation = "sailing tunic", note = "" }
+WordHunterWoW_Dictionary_DE["segmentiertes"] = { word = "Segmentiertes", translation = "segmented", note = "" }
+WordHunterWoW_Dictionary_DE["sehermonokel"] = { word = "Sehermonokel", translation = "seer monocle", note = "" }
+WordHunterWoW_Dictionary_DE["sehernovizen"] = { word = "Sehernovizen", translation = "novice seers", note = "" }
+WordHunterWoW_Dictionary_DE["sehnenfaden"] = { word = "Sehnenfaden", translation = "tendon thread", note = "" }
+WordHunterWoW_Dictionary_DE["sehnenschnur"] = { word = "Sehnenschnur", translation = "tendon cord", note = "" }
+WordHunterWoW_Dictionary_DE["sehnenschürferdolch"] = { word = "Sehnenschürferdolch", translation = "tendon Dagger", note = "" }
+WordHunterWoW_Dictionary_DE["seidenarmschienen"] = { word = "Seidenarmschienen", translation = "silk bracers", note = "" }
+WordHunterWoW_Dictionary_DE["seidengewandung"] = { word = "Seidengewandung", translation = "silk garment", note = "" }
+WordHunterWoW_Dictionary_DE["seidengrab"] = { word = "Seidengrab", translation = "silk grave", note = "" }
+WordHunterWoW_Dictionary_DE["seidenkleid"] = { word = "Seidenkleid", translation = "silk dress", note = "" }
+WordHunterWoW_Dictionary_DE["seidenkrone"] = { word = "Seidenkrone", translation = "silk crown", note = "" }
+WordHunterWoW_Dictionary_DE["seidenkronenreif"] = { word = "Seidenkronenreif", translation = "silk crown circlet", note = "" }
+WordHunterWoW_Dictionary_DE["seidenreagenzientasche"] = { word = "Seidenreagenzientasche", translation = "silk reagent bag", note = "" }
+WordHunterWoW_Dictionary_DE["seidenreif"] = { word = "Seidenreif", translation = "silk hoop", note = "" }
+WordHunterWoW_Dictionary_DE["seidenschiftung"] = { word = "Seidenschiftung", translation = "silk spaulders", note = "" }
+WordHunterWoW_Dictionary_DE["seidenschulterpolster"] = { word = "Seidenschulterpolster", translation = "silk shoulder pads", note = "" }
+WordHunterWoW_Dictionary_DE["seidenschulterstücke"] = { word = "Seidenschulterstücke", translation = "silk pauldrons", note = "" }
+WordHunterWoW_Dictionary_DE["seidenstiefel"] = { word = "Seidenstiefel", translation = "silk boots", note = "" }
+WordHunterWoW_Dictionary_DE["seidenstoffhandschuhe"] = { word = "Seidenstoffhandschuhe", translation = "silk cloth gloves", note = "" }
+WordHunterWoW_Dictionary_DE["seidenweben"] = { word = "Seidenweben", translation = "silk weaving", note = "" }
+WordHunterWoW_Dictionary_DE["seidenweich"] = { word = "seidenweich", translation = "silky smooth", note = "" }
+WordHunterWoW_Dictionary_DE["seifenkiste"] = { word = "Seifenkiste", translation = "soapbox", note = "" }
+WordHunterWoW_Dictionary_DE["seilschaukel"] = { word = "Seilschaukel", translation = "rope swing", note = "" }
+WordHunterWoW_Dictionary_DE["seilstrahl"] = { word = "Seilstrahl", translation = "rope beam", note = "" }
+WordHunterWoW_Dictionary_DE["seitenhieb"] = { word = "Seitenhieb", translation = "sideswipe", note = "" }
+WordHunterWoW_Dictionary_DE["sekundärspezialisierung"] = { word = "Sekundärspezialisierung", translation = "secondary specialization", note = "" }
+WordHunterWoW_Dictionary_DE["sekundärwerten"] = { word = "Sekundärwerten", translation = "secondary values", note = "" }
+WordHunterWoW_Dictionary_DE["selbstenergetisieren"] = { word = "Selbstenergetisieren", translation = "self-energize", note = "" }
+WordHunterWoW_Dictionary_DE["selbstgezogenem"] = { word = "selbstgezogenem", translation = "homegrown", note = "" }
+WordHunterWoW_Dictionary_DE["selbstverblendung"] = { word = "Selbstverblendung", translation = "self-delusion", note = "" }
+WordHunterWoW_Dictionary_DE["selbstverbreitenden"] = { word = "selbstverbreitenden", translation = "self-propagating", note = "" }
+WordHunterWoW_Dictionary_DE["senegal"] = { word = "Senegal", translation = "Senegal", note = "" }
+WordHunterWoW_Dictionary_DE["senf"] = { word = "Senf", translation = "mustard", note = "" }
+WordHunterWoW_Dictionary_DE["sengschweifsturz"] = { word = "Sengschweifsturz", translation = "scorchtail Fall", note = "" }
+WordHunterWoW_Dictionary_DE["septischer"] = { word = "Septischer", translation = "septic", note = "" }
+WordHunterWoW_Dictionary_DE["sequenzbeginn"] = { word = "Sequenzbeginn", translation = "sequence start", note = "" }
+WordHunterWoW_Dictionary_DE["seraphim"] = { word = "Seraphim", translation = "seraphim", note = "" }
+WordHunterWoW_Dictionary_DE["serevitvorkommen"] = { word = "Serevitvorkommen", translation = "serevite deposits", note = "" }
+WordHunterWoW_Dictionary_DE["servierer"] = { word = "Servierer", translation = "server", note = "" }
+WordHunterWoW_Dictionary_DE["sesspiras"] = { word = "Sesspiras", translation = "Sesspira's", note = "genitive of Sesspira" }
+WordHunterWoW_Dictionary_DE["sethirs"] = { word = "Sethirs", translation = "Sethir's", note = "genitive of Sethir" }
+WordHunterWoW_Dictionary_DE["setzlings"] = { word = "Setzlings", translation = "seedling", note = "" }
+WordHunterWoW_Dictionary_DE["seuchenarztes"] = { word = "Seuchenarztes", translation = "plague doctor", note = "" }
+WordHunterWoW_Dictionary_DE["seuchenbesudelter"] = { word = "Seuchenbesudelter", translation = "plague-tainted one", note = "" }
+WordHunterWoW_Dictionary_DE["seuchenbezwingers"] = { word = "Seuchenbezwingers", translation = "plague conqueror", note = "" }
+WordHunterWoW_Dictionary_DE["seuchenblattseil"] = { word = "Seuchenblattseil", translation = "plagueleaf rope", note = "" }
+WordHunterWoW_Dictionary_DE["seuchenblitz"] = { word = "Seuchenblitz", translation = "plague Bolt", note = "" }
+WordHunterWoW_Dictionary_DE["seuchenbombardement"] = { word = "Seuchenbombardement", translation = "plague bombardment", note = "" }
+WordHunterWoW_Dictionary_DE["seuchenexplosion"] = { word = "Seuchenexplosion", translation = "plague explosion", note = "" }
+WordHunterWoW_Dictionary_DE["seuchengefallener"] = { word = "Seuchengefallener", translation = "plague Fallen", note = "" }
+WordHunterWoW_Dictionary_DE["seuchenhandschuhe"] = { word = "Seuchenhandschuhe", translation = "plague Gloves", note = "" }
+WordHunterWoW_Dictionary_DE["seuchennova"] = { word = "Seuchennova", translation = "plague Nova", note = "" }
+WordHunterWoW_Dictionary_DE["seuchenrockers"] = { word = "Seuchenrockers", translation = "plague Rockers", note = "" }
+WordHunterWoW_Dictionary_DE["seuchenrülpsen"] = { word = "Seuchenrülpsen", translation = "plague Burp", note = "" }
+WordHunterWoW_Dictionary_DE["seuchenschmettern"] = { word = "Seuchenschmettern", translation = "plague Smash", note = "" }
+WordHunterWoW_Dictionary_DE["seuchenschutz"] = { word = "Seuchenschutz", translation = "disease protection", note = "" }
+WordHunterWoW_Dictionary_DE["seuchenspritzer"] = { word = "Seuchenspritzer", translation = "plague splashes", note = "" }
+WordHunterWoW_Dictionary_DE["seuchensprühen"] = { word = "Seuchensprühen", translation = "plague spraying", note = "" }
+WordHunterWoW_Dictionary_DE["seuchenstampfen"] = { word = "Seuchenstampfen", translation = "plague stomp", note = "" }
+WordHunterWoW_Dictionary_DE["seuchensturm"] = { word = "Seuchensturm", translation = "plaguestorm", note = "" }
+WordHunterWoW_Dictionary_DE["seuchenzahn"] = { word = "Seuchenzahn", translation = "plaguetooth", note = "" }
+WordHunterWoW_Dictionary_DE["sha'tarbewahrers"] = { word = "Sha'tarbewahrers", translation = "Sha'tar keeper's", note = "Sha'tar + bewahrer (keeper)" }
+WordHunterWoW_Dictionary_DE["sha'tarscharfschützen"] = { word = "Sha'tarscharfschützen", translation = "Sha'tar snipers", note = "" }
+WordHunterWoW_Dictionary_DE["sha-eruption"] = { word = "Sha-Eruption", translation = "sha eruption", note = "" }
+WordHunterWoW_Dictionary_DE["sha-explosion"] = { word = "Sha-Explosion", translation = "sha explosion", note = "" }
+WordHunterWoW_Dictionary_DE["sha-vortex"] = { word = "Sha-Vortex", translation = "sha Vortex", note = "" }
+WordHunterWoW_Dictionary_DE["shado-pan-fackel"] = { word = "Shado-Pan-Fackel", translation = "Shado-Pan Torch", note = "" }
+WordHunterWoW_Dictionary_DE["shado-pan-sprengstoff"] = { word = "Shado-Pan-Sprengstoff", translation = "Shado-Pan explosives", note = "" }
+WordHunterWoW_Dictionary_DE["shadowsongs"] = { word = "Shadowsongs", translation = "Shadowsong's", note = "genitive of Shadowsong" }
+WordHunterWoW_Dictionary_DE["shakas"] = { word = "Shakas", translation = "Shaka's", note = "genitive of Shaka" }
+WordHunterWoW_Dictionary_DE["shatter-scar-tal"] = { word = "Shatter-Scar-Tal", translation = "shatter Scar Valley", note = "" }
+WordHunterWoW_Dictionary_DE["shazzrahs"] = { word = "Shazzrahs", translation = "Shazzrah's", note = "genitive of Shazzrah" }
+WordHunterWoW_Dictionary_DE["shen'darhochlands"] = { word = "Shen'darhochlands", translation = "Shen'dar highlands'", note = "Shen'dar + hochland (highlands)" }
+WordHunterWoW_Dictionary_DE["shen'dorei-blut"] = { word = "Shen'dorei-Blut", translation = "Shen'dorei blood", note = "" }
+WordHunterWoW_Dictionary_DE["shen'dorei-friedensbewahrers"] = { word = "Shen'dorei-Friedensbewahrers", translation = "Shen'dorei peacekeeper's", note = "" }
+WordHunterWoW_Dictionary_DE["shen'dorei-geist"] = { word = "Shen'dorei-Geist", translation = "Shen'dorei spirit", note = "" }
+WordHunterWoW_Dictionary_DE["shen'dorei-himmelsdeuters"] = { word = "Shen'dorei-Himmelsdeuters", translation = "Shen'dorei skyseer's", note = "" }
+WordHunterWoW_Dictionary_DE["shen'dorei-magisters"] = { word = "Shen'dorei-Magisters", translation = "Shen'dorei magister's", note = "" }
+WordHunterWoW_Dictionary_DE["shindiggers"] = { word = "Shindiggers", translation = "Shindigger's", note = "genitive of Shindigger" }
+WordHunterWoW_Dictionary_DE["shirvallahs"] = { word = "Shirvallahs", translation = "Shirvallah's", note = "genitive of Shirvallah" }
+WordHunterWoW_Dictionary_DE["shivsprokets"] = { word = "Shivsprokets", translation = "Shivsproket's", note = "genitive of Shivsproket" }
+WordHunterWoW_Dictionary_DE["shonis"] = { word = "Shonis", translation = "Shoni's", note = "genitive of Shoni" }
+WordHunterWoW_Dictionary_DE["sichelkopfaxt"] = { word = "Sichelkopfaxt", translation = "sicklehead axe", note = "" }
+WordHunterWoW_Dictionary_DE["sicherheitsnetz"] = { word = "Sicherheitsnetz", translation = "safety net", note = "" }
+WordHunterWoW_Dictionary_DE["sicherheitsschafe"] = { word = "Sicherheitsschafe", translation = "security sheep", note = "" }
+WordHunterWoW_Dictionary_DE["sicherheitsstiefel"] = { word = "Sicherheitsstiefel", translation = "safety boots", note = "" }
+WordHunterWoW_Dictionary_DE["sichtaura"] = { word = "Sichtaura", translation = "vision aura", note = "" }
+WordHunterWoW_Dictionary_DE["sickernden"] = { word = "sickernden", translation = "seeping", note = "" }
+WordHunterWoW_Dictionary_DE["sickerspucke"] = { word = "Sickerspucke", translation = "seeping spit", note = "" }
+WordHunterWoW_Dictionary_DE["siechflammen"] = { word = "Siechflammen", translation = "sick flames", note = "" }
+WordHunterWoW_Dictionary_DE["siegesarmbinden"] = { word = "Siegesarmbinden", translation = "victory armbands", note = "" }
+WordHunterWoW_Dictionary_DE["siegesarmplatten"] = { word = "Siegesarmplatten", translation = "victory Armplates", note = "" }
+WordHunterWoW_Dictionary_DE["siegesbindungen"] = { word = "Siegesbindungen", translation = "victory Ties", note = "" }
+WordHunterWoW_Dictionary_DE["siegesflagge"] = { word = "Siegesflagge", translation = "victory flag", note = "" }
+WordHunterWoW_Dictionary_DE["siegesfussschützer"] = { word = "Siegesfußschützer", translation = "victory foot protectors", note = "" }
+WordHunterWoW_Dictionary_DE["siegesgurt"] = { word = "Siegesgurt", translation = "victory Belt", note = "" }
+WordHunterWoW_Dictionary_DE["silithyststaub"] = { word = "Silithyststaub", translation = "silithyst dust", note = "" }
+WordHunterWoW_Dictionary_DE["silvias"] = { word = "Silvias", translation = "silvia", note = "" }
+WordHunterWoW_Dictionary_DE["simones"] = { word = "Simones", translation = "Simone's", note = "genitive of Simone" }
+WordHunterWoW_Dictionary_DE["simuliertes"] = { word = "Simuliertes", translation = "simulated", note = "" }
+WordHunterWoW_Dictionary_DE["sin'doreifoliant"] = { word = "Sin'doreifoliant", translation = "Sin'dorei tome", note = "Sin'dorei + Foliant (tome)" }
+WordHunterWoW_Dictionary_DE["singalwirker"] = { word = "Singalwirker", translation = "singalcaster", note = "" }
+WordHunterWoW_Dictionary_DE["singuläre"] = { word = "Singuläre", translation = "singular", note = "" }
+WordHunterWoW_Dictionary_DE["sintflutartigen"] = { word = "sintflutartigen", translation = "torrential", note = "" }
+WordHunterWoW_Dictionary_DE["sirenenlieds"] = { word = "Sirenenlieds", translation = "siren song", note = "" }
+WordHunterWoW_Dictionary_DE["skarabäusterrasse"] = { word = "Skarabäusterrasse", translation = "scarab Terrace", note = "" }
+WordHunterWoW_Dictionary_DE["skarrs"] = { word = "Skarrs", translation = "Skarr's", note = "genitive of Skarr" }
+WordHunterWoW_Dictionary_DE["skelettkriegsherrn"] = { word = "Skelettkriegsherrn", translation = "skeleton Warlord", note = "" }
+WordHunterWoW_Dictionary_DE["skibis"] = { word = "Skibis", translation = "ski bis", note = "" }
+WordHunterWoW_Dictionary_DE["skipper-hut"] = { word = "Skipper-Hut", translation = "skipper hat", note = "" }
+WordHunterWoW_Dictionary_DE["sklavenbrechers"] = { word = "Sklavenbrechers", translation = "slave breaker", note = "" }
+WordHunterWoW_Dictionary_DE["skorpidbänder"] = { word = "Skorpidbänder", translation = "scorpid bands", note = "" }
+WordHunterWoW_Dictionary_DE["skorpidsabatons"] = { word = "Skorpidsabatons", translation = "scorpid sabatons", note = "" }
+WordHunterWoW_Dictionary_DE["skuls"] = { word = "Skuls", translation = "Skul's", note = "genitive of Skul" }
+WordHunterWoW_Dictionary_DE["skums"] = { word = "Skums", translation = "Skum's", note = "genitive of Skum" }
+WordHunterWoW_Dictionary_DE["slarks"] = { word = "Slarks", translation = "Slark's", note = "genitive of Slark" }
+WordHunterWoW_Dictionary_DE["slims"] = { word = "Slims", translation = "Slim's", note = "genitive of Slim" }
+WordHunterWoW_Dictionary_DE["smaragdblitzschlag"] = { word = "Smaragdblitzschlag", translation = "Emerald lightning strike", note = "" }
+WordHunterWoW_Dictionary_DE["smaragdeinfluss"] = { word = "Smaragdeinfluss", translation = "Emerald influence", note = "" }
+WordHunterWoW_Dictionary_DE["smaragdschwäche"] = { word = "Smaragdschwäche", translation = "Emerald Weakness", note = "" }
+WordHunterWoW_Dictionary_DE["smaragdstasis"] = { word = "Smaragdstasis", translation = "Emerald Stasis", note = "" }
+WordHunterWoW_Dictionary_DE["smaragdwald"] = { word = "Smaragdwald", translation = "Emerald Forest", note = "" }
+WordHunterWoW_Dictionary_DE["snargls"] = { word = "Snargls", translation = "Snargl's", note = "genitive of Snargl" }
+WordHunterWoW_Dictionary_DE["sng-dungeon"] = { word = "SNG-Dungeon", translation = "SNG dungeon", note = "" }
+WordHunterWoW_Dictionary_DE["siegesgürtel"] = { word = "Siegesgürtel", translation = "victory Belt", note = "" }
+WordHunterWoW_Dictionary_DE["siegeskordel"] = { word = "Siegeskordel", translation = "victory cord", note = "" }
+WordHunterWoW_Dictionary_DE["siegeskriegsstiefel"] = { word = "Siegeskriegsstiefel", translation = "victory War Boots", note = "" }
+WordHunterWoW_Dictionary_DE["siegesmanschetten"] = { word = "Siegesmanschetten", translation = "victory cuffs", note = "" }
+WordHunterWoW_Dictionary_DE["siegesstiefel"] = { word = "Siegesstiefel", translation = "victory Boots", note = "" }
+WordHunterWoW_Dictionary_DE["siegestaillenschutz"] = { word = "Siegestaillenschutz", translation = "victory waist protection", note = "" }
+WordHunterWoW_Dictionary_DE["siegestreter"] = { word = "Siegestreter", translation = "victory kicker", note = "" }
+WordHunterWoW_Dictionary_DE["siegreicher"] = { word = "Siegreicher", translation = "victorious", note = "" }
+WordHunterWoW_Dictionary_DE["sigmoidrache"] = { word = "Sigmoidrache", translation = "sigmoid Dragon", note = "" }
+WordHunterWoW_Dictionary_DE["sigmoidschaden"] = { word = "Sigmoidschaden", translation = "sigmoid damage", note = "" }
+WordHunterWoW_Dictionary_DE["signalwirker"] = { word = "Signalwirker", translation = "signal caster", note = "" }
+WordHunterWoW_Dictionary_DE["silberblock"] = { word = "Silberblock", translation = "silver block", note = "" }
+WordHunterWoW_Dictionary_DE["silberbolzen"] = { word = "Silberbolzen", translation = "silver bolts", note = "" }
+WordHunterWoW_Dictionary_DE["silberbruchkatastrophe"] = { word = "Silberbruchkatastrophe", translation = "silver quarry disaster", note = "" }
+WordHunterWoW_Dictionary_DE["silberfadenkutte"] = { word = "Silberfadenkutte", translation = "silver thread cowl", note = "" }
+WordHunterWoW_Dictionary_DE["silberfluchschlitzer"] = { word = "Silberfluchschlitzer", translation = "silver Curse Slasher", note = "" }
+WordHunterWoW_Dictionary_DE["silbermondagenten"] = { word = "Silbermondagenten", translation = "Silvermoon Agents", note = "" }
+WordHunterWoW_Dictionary_DE["silbermondspektakel"] = { word = "Silbermondspektakel", translation = "silver Moon Spectacle", note = "" }
+WordHunterWoW_Dictionary_DE["silberrunenschienbeinschützer"] = { word = "Silberrunenschienbeinschützer", translation = "silver Rune Greaves", note = "" }
+WordHunterWoW_Dictionary_DE["silberschild"] = { word = "Silberschild", translation = "silver shield", note = "" }
+WordHunterWoW_Dictionary_DE["silberschlagpfeil"] = { word = "Silberschlagpfeil", translation = "silver strike arrow", note = "" }
+WordHunterWoW_Dictionary_DE["silberschlagquerschläger"] = { word = "Silberschlagquerschläger", translation = "silver impact ricochet", note = "" }
+WordHunterWoW_Dictionary_DE["silbervorkommen"] = { word = "Silbervorkommen", translation = "silver deposits", note = "" }
+WordHunterWoW_Dictionary_DE["silithidenaggressoren"] = { word = "Silithidenaggressoren", translation = "silithid aggressors", note = "" }
+WordHunterWoW_Dictionary_DE["silithidenfleischbindungen"] = { word = "Silithidenfleischbindungen", translation = "silithid flesh bonds", note = "" }
+WordHunterWoW_Dictionary_DE["silithidenhalsberge"] = { word = "Silithidenhalsberge", translation = "silithid hauberk", note = "" }
+WordHunterWoW_Dictionary_DE["silithidenkönigin"] = { word = "Silithidenkönigin", translation = "silithid Queen", note = "" }
+WordHunterWoW_Dictionary_DE["silithidenstachel"] = { word = "Silithidenstachel", translation = "silithid spines", note = "" }
+WordHunterWoW_Dictionary_DE["silithidenstock"] = { word = "Silithidenstock", translation = "silithid hive", note = "" }
+WordHunterWoW_Dictionary_DE["silithidsehnenarmbrust"] = { word = "Silithidsehnenarmbrust", translation = "silithid tendon crossbow", note = "" }
+WordHunterWoW_Dictionary_DE["sonnenwendfeuerwerk"] = { word = "Sonnenwendfeuerwerk", translation = "solstice fireworks", note = "" }
+WordHunterWoW_Dictionary_DE["sonnenzone"] = { word = "Sonnenzone", translation = "sun zone", note = "" }
+WordHunterWoW_Dictionary_DE["sonnling"] = { word = "Sonnling", translation = "sonling", note = "" }
+WordHunterWoW_Dictionary_DE["sonstiges"] = { word = "Sonstiges", translation = "miscellaneous", note = "" }
+WordHunterWoW_Dictionary_DE["sonyas"] = { word = "Sonyas", translation = "Sonya's", note = "genitive of Sonya" }
+WordHunterWoW_Dictionary_DE["soridormis"] = { word = "Soridormis", translation = "Soridormi's", note = "genitive of Soridormi" }
+WordHunterWoW_Dictionary_DE["souvenirmuschel"] = { word = "Souvenirmuschel", translation = "souvenir shell", note = "" }
+WordHunterWoW_Dictionary_DE["souvenirogerzahn"] = { word = "Souvenirogerzahn", translation = "souvenir ogre tooth", note = "" }
+WordHunterWoW_Dictionary_DE["souvenirsucher"] = { word = "Souvenirsucher", translation = "souvenir seeker", note = "" }
+WordHunterWoW_Dictionary_DE["souverän"] = { word = "Souverän", translation = "sovereign", note = "" }
+WordHunterWoW_Dictionary_DE["souveränität"] = { word = "Souveränität", translation = "sovereignty", note = "" }
+WordHunterWoW_Dictionary_DE["sparringpartner"] = { word = "Sparringpartner", translation = "sparring partner", note = "" }
+WordHunterWoW_Dictionary_DE["speerfalle"] = { word = "Speerfalle", translation = "spear trap", note = "" }
+WordHunterWoW_Dictionary_DE["speerfischen"] = { word = "Speerfischen", translation = "spearfishing", note = "" }
+WordHunterWoW_Dictionary_DE["speerfischerwatstiefel"] = { word = "Speerfischerwatstiefel", translation = "spearfishing wading boots", note = "" }
+WordHunterWoW_Dictionary_DE["speergrasstecklinge"] = { word = "Speergrasstecklinge", translation = "speargrass cuttings", note = "" }
+WordHunterWoW_Dictionary_DE["speerregen"] = { word = "Speerregen", translation = "spear Rain", note = "" }
+WordHunterWoW_Dictionary_DE["speersprung"] = { word = "Speersprung", translation = "spear jump", note = "" }
+WordHunterWoW_Dictionary_DE["speerwurf"] = { word = "Speerwurf", translation = "javelin throw", note = "" }
+WordHunterWoW_Dictionary_DE["speicherrate"] = { word = "Speicherrate", translation = "storage rate", note = "" }
+WordHunterWoW_Dictionary_DE["spektralblitz"] = { word = "Spektralblitz", translation = "spectral flash", note = "" }
+WordHunterWoW_Dictionary_DE["spektralbär"] = { word = "Spektralbär", translation = "spectral Bear", note = "" }
+WordHunterWoW_Dictionary_DE["spektralbären"] = { word = "Spektralbären", translation = "spectral Bears", note = "" }
+WordHunterWoW_Dictionary_DE["spektralbärenjunges"] = { word = "Spektralbärenjunges", translation = "spectral bear cub", note = "" }
+WordHunterWoW_Dictionary_DE["spektraleisenerz"] = { word = "Spektraleisenerz", translation = "spectral iron ore", note = "" }
+WordHunterWoW_Dictionary_DE["spektralflammen"] = { word = "Spektralflammen", translation = "spectral flames", note = "" }
+WordHunterWoW_Dictionary_DE["spektralschlingen"] = { word = "Spektralschlingen", translation = "spectral loops", note = "" }
+WordHunterWoW_Dictionary_DE["spektralwelt"] = { word = "Spektralwelt", translation = "spectral world", note = "" }
+WordHunterWoW_Dictionary_DE["spektralwolfrudel"] = { word = "Spektralwolfrudel", translation = "spectral wolf pack", note = "" }
+WordHunterWoW_Dictionary_DE["spektralwolfrudels"] = { word = "Spektralwolfrudels", translation = "spectral wolf pack", note = "" }
+WordHunterWoW_Dictionary_DE["sofortschuss"] = { word = "Sofortschuss", translation = "instant shot", note = "" }
+WordHunterWoW_Dictionary_DE["solarplexus-betäubung"] = { word = "Solarplexus-Betäubung", translation = "solar plexus anesthesia", note = "" }
+WordHunterWoW_Dictionary_DE["solarwinde"] = { word = "Solarwinde", translation = "solar winds", note = "" }
+WordHunterWoW_Dictionary_DE["soldatenvisier"] = { word = "Soldatenvisier", translation = "soldier visor", note = "" }
+WordHunterWoW_Dictionary_DE["solistraszas"] = { word = "Solistraszas", translation = "Solistrasza's", note = "genitive of Solistrasza" }
+WordHunterWoW_Dictionary_DE["solsteinring"] = { word = "Solsteinring", translation = "solstein ring", note = "" }
+WordHunterWoW_Dictionary_DE["sonderdelegation"] = { word = "Sonderdelegation", translation = "special delegation", note = "" }
+WordHunterWoW_Dictionary_DE["songbladestabilisierer"] = { word = "Songbladestabilisierer", translation = "songblade stabilizer", note = "" }
+WordHunterWoW_Dictionary_DE["sonnenansturm"] = { word = "Sonnenansturm", translation = "sunstorm", note = "" }
+WordHunterWoW_Dictionary_DE["sonnenbeschienene"] = { word = "Sonnenbeschienene", translation = "sunlit ones", note = "" }
+WordHunterWoW_Dictionary_DE["sonnenbrandschiftung"] = { word = "Sonnenbrandschiftung", translation = "sunburn Spaulders", note = "" }
+WordHunterWoW_Dictionary_DE["sonneneruption"] = { word = "Sonneneruption", translation = "solar flare", note = "" }
+WordHunterWoW_Dictionary_DE["sonnenfeuerseidenballen"] = { word = "Sonnenfeuerseidenballen", translation = "sunfire silk bales", note = "" }
+WordHunterWoW_Dictionary_DE["sonnenflamme"] = { word = "Sonnenflamme", translation = "sun Flame", note = "" }
+WordHunterWoW_Dictionary_DE["sonnenhammers"] = { word = "Sonnenhammers", translation = "Sonnenhammer's", note = "genitive of Sonnenhammer" }
+WordHunterWoW_Dictionary_DE["sonnenkuppenbaum"] = { word = "Sonnenkuppenbaum", translation = "suntop Tree", note = "" }
+WordHunterWoW_Dictionary_DE["sonnenlichts"] = { word = "Sonnenlichts", translation = "sunlight", note = "" }
+WordHunterWoW_Dictionary_DE["sonnenschuppenfedern"] = { word = "Sonnenschuppenfedern", translation = "sunscale feathers", note = "" }
+WordHunterWoW_Dictionary_DE["sonnenseelenband"] = { word = "Sonnenseelenband", translation = "sun Soul Ribbon", note = "" }
+WordHunterWoW_Dictionary_DE["sonnenseelenbeinplatten"] = { word = "Sonnenseelenbeinplatten", translation = "sun Soul Legplates", note = "" }
+WordHunterWoW_Dictionary_DE["sonnenseelengurt"] = { word = "Sonnenseelengurt", translation = "sun Soul Belt", note = "" }
+WordHunterWoW_Dictionary_DE["sonnenseelenhelm"] = { word = "Sonnenseelenhelm", translation = "sun Soul Helmet", note = "" }
+WordHunterWoW_Dictionary_DE["sonnenseelenkampfplatte"] = { word = "Sonnenseelenkampfplatte", translation = "sun Soul Battle Plate", note = "" }
+WordHunterWoW_Dictionary_DE["sonnenseelenring"] = { word = "Sonnenseelenring", translation = "sun Soul Ring", note = "" }
+WordHunterWoW_Dictionary_DE["sonnenseelensabatons"] = { word = "Sonnenseelensabatons", translation = "sun Soul Sabatons", note = "" }
+WordHunterWoW_Dictionary_DE["sonnenseelenschulterstücke"] = { word = "Sonnenseelenschulterstücke", translation = "sunsoul Pauldrons", note = "" }
+WordHunterWoW_Dictionary_DE["sonnenseelenstulpen"] = { word = "Sonnenseelenstulpen", translation = "sun Soul Gauntlets", note = "" }
+WordHunterWoW_Dictionary_DE["sonnenseelenumhang"] = { word = "Sonnenseelenumhang", translation = "sun Soul Cloak", note = "" }
+WordHunterWoW_Dictionary_DE["sonnenseelenunterarmschienen"] = { word = "Sonnenseelenunterarmschienen", translation = "sunsoul Vambraces", note = "" }
+WordHunterWoW_Dictionary_DE["sonnensplitterstrahl"] = { word = "Sonnensplitterstrahl", translation = "sun Shard Beam", note = "" }
+WordHunterWoW_Dictionary_DE["spezialgegenständen"] = { word = "Spezialgegenständen", translation = "special items", note = "" }
+WordHunterWoW_Dictionary_DE["spezifizieren"] = { word = "spezifizieren", translation = "specify", note = "" }
+WordHunterWoW_Dictionary_DE["sphärenstoss"] = { word = "Sphärenstoß", translation = "sphere blast", note = "" }
+WordHunterWoW_Dictionary_DE["spiegelschuppes"] = { word = "Spiegelschuppes", translation = "mirror shed", note = "" }
+WordHunterWoW_Dictionary_DE["spielercharaktererfahrung"] = { word = "Spielercharaktererfahrung", translation = "player Character Experience", note = "" }
+WordHunterWoW_Dictionary_DE["spielerei"] = { word = "Spielerei", translation = "gimmick", note = "" }
+WordHunterWoW_Dictionary_DE["spielerwahl"] = { word = "Spielerwahl", translation = "player choice", note = "" }
+WordHunterWoW_Dictionary_DE["spielzeugsoldat"] = { word = "Spielzeugsoldat", translation = "toy soldier", note = "" }
+WordHunterWoW_Dictionary_DE["spinndrüsenstränge"] = { word = "Spinndrüsenstränge", translation = "strands of spindle glands", note = "" }
+WordHunterWoW_Dictionary_DE["spinnenakolythen"] = { word = "Spinnenakolythen", translation = "spider Acolytes", note = "" }
+WordHunterWoW_Dictionary_DE["spinnenchitinwickel"] = { word = "Spinnenchitinwickel", translation = "spider chitin wrap", note = "" }
+WordHunterWoW_Dictionary_DE["spinnengestalt"] = { word = "Spinnengestalt", translation = "spider form", note = "" }
+WordHunterWoW_Dictionary_DE["spinnenprinzessin"] = { word = "Spinnenprinzessin", translation = "spider Princess", note = "" }
+WordHunterWoW_Dictionary_DE["spinnenseidenbeutel"] = { word = "Spinnenseidenbeutel", translation = "spider silk bag", note = "" }
+WordHunterWoW_Dictionary_DE["spinnenseidensack"] = { word = "Spinnenseidensack", translation = "spider silk sack", note = "" }
+WordHunterWoW_Dictionary_DE["spinnenweben"] = { word = "Spinnenweben", translation = "spider webs", note = "" }
+WordHunterWoW_Dictionary_DE["spinnenwildgottes"] = { word = "Spinnenwildgottes", translation = "spider wild god", note = "" }
+WordHunterWoW_Dictionary_DE["spinnrad"] = { word = "Spinnrad", translation = "spinning wheel", note = "" }
+WordHunterWoW_Dictionary_DE["spionfänger"] = { word = "Spionfänger", translation = "spy catcher", note = "" }
+WordHunterWoW_Dictionary_DE["spitzenklasse"] = { word = "Spitzenklasse", translation = "top class", note = "" }
+WordHunterWoW_Dictionary_DE["spitzenreiter"] = { word = "Spitzenreiter", translation = "frontrunner; leader", note = "" }
+WordHunterWoW_Dictionary_DE["spitzhammer"] = { word = "Spitzhammer", translation = "pointed hammer", note = "" }
+WordHunterWoW_Dictionary_DE["splittergruppe"] = { word = "Splittergruppe", translation = "splinter group", note = "" }
+WordHunterWoW_Dictionary_DE["splitterschuss"] = { word = "Splitterschuss", translation = "fragmentation shot", note = "" }
+WordHunterWoW_Dictionary_DE["sporenlied"] = { word = "Sporenlied", translation = "spore song", note = "" }
+WordHunterWoW_Dictionary_DE["sporenmantel"] = { word = "Sporenmantel", translation = "spore coat", note = "" }
+WordHunterWoW_Dictionary_DE["sporenrufer"] = { word = "Sporenrufer", translation = "sporecaller", note = "" }
+WordHunterWoW_Dictionary_DE["sporenschoner"] = { word = "Sporenschoner", translation = "spore protector", note = "" }
+WordHunterWoW_Dictionary_DE["sporenschuss"] = { word = "Sporenschuss", translation = "spur shot", note = "" }
+WordHunterWoW_Dictionary_DE["sporenverbreitung"] = { word = "Sporenverbreitung", translation = "spore dispersal", note = "" }
+WordHunterWoW_Dictionary_DE["sporplosion"] = { word = "Sporplosion", translation = "sporeplosion", note = "portmanteau of Spore + Explosion" }
+WordHunterWoW_Dictionary_DE["spotters"] = { word = "Spotters", translation = "Spotter's", note = "genitive of Spotter" }
+WordHunterWoW_Dictionary_DE["spottflagge"] = { word = "Spottflagge", translation = "mocking flag", note = "" }
+WordHunterWoW_Dictionary_DE["sprechblase"] = { word = "Sprechblase", translation = "speech bubble", note = "" }
+WordHunterWoW_Dictionary_DE["sprengbereit"] = { word = "Sprengbereit", translation = "ready to blast", note = "" }
+WordHunterWoW_Dictionary_DE["sprengbrands"] = { word = "Sprengbrands", translation = "explosive fires", note = "" }
+WordHunterWoW_Dictionary_DE["sprengkanone"] = { word = "Sprengkanone", translation = "explosive cannon", note = "" }
+WordHunterWoW_Dictionary_DE["sprigganjagd"] = { word = "Sprigganjagd", translation = "spriggan hunting", note = "" }
+WordHunterWoW_Dictionary_DE["springendes"] = { word = "Springendes", translation = "jumping", note = "" }
+WordHunterWoW_Dictionary_DE["sprinttraining"] = { word = "Sprinttraining", translation = "sprint training", note = "" }
+WordHunterWoW_Dictionary_DE["sprungansturm"] = { word = "Sprungansturm", translation = "jump Rush", note = "" }
+WordHunterWoW_Dictionary_DE["sprungansturmziel"] = { word = "Sprungansturmziel", translation = "jump rush target", note = "" }
+WordHunterWoW_Dictionary_DE["sprungplattform"] = { word = "Sprungplattform", translation = "jumping platform", note = "" }
+WordHunterWoW_Dictionary_DE["sprungschmetterhieb"] = { word = "Sprungschmetterhieb", translation = "leapshatter Slash", note = "" }
+WordHunterWoW_Dictionary_DE["spurensucherarmschienen"] = { word = "Spurensucherarmschienen", translation = "tracker bracers", note = "" }
+WordHunterWoW_Dictionary_DE["spurensucherbeinschützer"] = { word = "Spurensucherbeinschützer", translation = "tracker Legguards", note = "" }
+WordHunterWoW_Dictionary_DE["spurensuchergürtel"] = { word = "Spurensuchergürtel", translation = "tracker belt", note = "" }
+WordHunterWoW_Dictionary_DE["spurensucherhelm"] = { word = "Spurensucherhelm", translation = "tracker helmet", note = "" }
+WordHunterWoW_Dictionary_DE["spurensucherschienbeinschützer"] = { word = "Spurensucherschienbeinschützer", translation = "tracker Greaves", note = "" }
+WordHunterWoW_Dictionary_DE["spurensucherschiftung"] = { word = "Spurensucherschiftung", translation = "tracker's Spaulders", note = "" }
+WordHunterWoW_Dictionary_DE["spurensucherstulpen"] = { word = "Spurensucherstulpen", translation = "tracker gauntlets", note = "" }
+WordHunterWoW_Dictionary_DE["spurensucherweste"] = { word = "Spurensucherweste", translation = "tracker vest", note = "" }
+WordHunterWoW_Dictionary_DE["spurtender"] = { word = "Spurtender", translation = "sprinter", note = "" }
+WordHunterWoW_Dictionary_DE["späherwaldläufers"] = { word = "Späherwaldläufers", translation = "scout Ranger", note = "" }
+WordHunterWoW_Dictionary_DE["spähmeister"] = { word = "Spähmeister", translation = "scoutmaster", note = "" }
+WordHunterWoW_Dictionary_DE["spähmeisters"] = { word = "Spähmeisters", translation = "scoutmaster", note = "" }
+WordHunterWoW_Dictionary_DE["stachelausbruch"] = { word = "Stachelausbruch", translation = "stinger eruption", note = "" }
+WordHunterWoW_Dictionary_DE["stacheleber-blaster"] = { word = "Stacheleber-Blaster", translation = "quilboar Blaster", note = "" }
+WordHunterWoW_Dictionary_DE["stacheleberzahnstocher"] = { word = "Stacheleberzahnstocher", translation = "quilboar toothpick", note = "" }
+WordHunterWoW_Dictionary_DE["stachelfallensteuerungstimer"] = { word = "Stachelfallensteuerungstimer", translation = "spike trap control timer", note = "" }
+WordHunterWoW_Dictionary_DE["stachelfausts"] = { word = "Stachelfausts", translation = "spikefist", note = "" }
+WordHunterWoW_Dictionary_DE["stachelfürsten"] = { word = "Stachelfürsten", translation = "spikelords", note = "" }
+WordHunterWoW_Dictionary_DE["stachelpanzerschale"] = { word = "Stachelpanzerschale", translation = "spiked armor shell", note = "" }
+WordHunterWoW_Dictionary_DE["stachelpanzerschalenring"] = { word = "Stachelpanzerschalenring", translation = "spiked armor shell ring", note = "" }
+WordHunterWoW_Dictionary_DE["stachelverzierte"] = { word = "Stachelverzierte", translation = "spiked", note = "" }
+WordHunterWoW_Dictionary_DE["stachelwüters"] = { word = "Stachelwüters", translation = "spiny Rager", note = "" }
+WordHunterWoW_Dictionary_DE["stadtportal"] = { word = "Stadtportal", translation = "city portal", note = "" }
+WordHunterWoW_Dictionary_DE["stadtschreibers"] = { word = "Stadtschreibers", translation = "city ​​clerk", note = "" }
+WordHunterWoW_Dictionary_DE["stadtverteidiger"] = { word = "Stadtverteidiger", translation = "city defender", note = "" }
+WordHunterWoW_Dictionary_DE["stahlbringer"] = { word = "Stahlbringer", translation = "steel bringer", note = "" }
+WordHunterWoW_Dictionary_DE["stahlhufs"] = { word = "Stahlhufs", translation = "stahlhoofs", note = "" }
+WordHunterWoW_Dictionary_DE["stahlspeer"] = { word = "Stahlspeer", translation = "steel spear", note = "" }
+WordHunterWoW_Dictionary_DE["stalag-macht"] = { word = "Stalag-macht", translation = "stalag power", note = "" }
+WordHunterWoW_Dictionary_DE["stalaggtesla"] = { word = "Stalaggtesla", translation = "Stalaggtesla", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["stallbegleiter"] = { word = "Stallbegleiter", translation = "stable companion", note = "" }
+WordHunterWoW_Dictionary_DE["stammesmantel"] = { word = "Stammesmantel", translation = "tribal cloak", note = "" }
+WordHunterWoW_Dictionary_DE["stammesperlen"] = { word = "Stammesperlen", translation = "tribal beads", note = "" }
+WordHunterWoW_Dictionary_DE["stammvaters"] = { word = "Stammvaters", translation = "progenitor", note = "" }
+WordHunterWoW_Dictionary_DE["stampedenansturm"] = { word = "Stampedenansturm", translation = "stampede rush", note = "" }
+WordHunterWoW_Dictionary_DE["standard-geschoss"] = { word = "Standard-Geschoss", translation = "standard bullet", note = "" }
+WordHunterWoW_Dictionary_DE["standardbodenreittier"] = { word = "Standardbodenreittier", translation = "standard ground mount", note = "" }
+WordHunterWoW_Dictionary_DE["standardköder"] = { word = "Standardköder", translation = "standard bait", note = "" }
+WordHunterWoW_Dictionary_DE["standardmodell"] = { word = "Standardmodell", translation = "standard model", note = "" }
+WordHunterWoW_Dictionary_DE["standardpfeil"] = { word = "Standardpfeil", translation = "standard arrow", note = "" }
+WordHunterWoW_Dictionary_DE["standardreagenzien"] = { word = "Standardreagenzien", translation = "standard reagents", note = "" }
+WordHunterWoW_Dictionary_DE["standardset"] = { word = "Standardset", translation = "standard set", note = "" }
+WordHunterWoW_Dictionary_DE["starrender"] = { word = "Starrender", translation = "starer", note = "" }
+WordHunterWoW_Dictionary_DE["starrendes"] = { word = "starrendes", translation = "staring", note = "" }
+WordHunterWoW_Dictionary_DE["startenergie"] = { word = "Startenergie", translation = "starting energy", note = "" }
+WordHunterWoW_Dictionary_DE["startzone"] = { word = "Startzone", translation = "start zone", note = "" }
+WordHunterWoW_Dictionary_DE["steinstarrerzauberstab"] = { word = "Steinstarrerzauberstab", translation = "stonegazing Wand", note = "" }
+WordHunterWoW_Dictionary_DE["steinstoffkutte"] = { word = "Steinstoffkutte", translation = "stone cloth cowl", note = "" }
+WordHunterWoW_Dictionary_DE["steinsturm"] = { word = "Steinsturm", translation = "stonestorm", note = "" }
+WordHunterWoW_Dictionary_DE["steintelekinese"] = { word = "Steintelekinese", translation = "stone telekinesis", note = "" }
+WordHunterWoW_Dictionary_DE["steinwachtfällen"] = { word = "Steinwachtfällen", translation = "steinwacht Falls", note = "" }
+WordHunterWoW_Dictionary_DE["steinwaren"] = { word = "Steinwaren", translation = "stoneware", note = "" }
+WordHunterWoW_Dictionary_DE["steinwächters"] = { word = "Steinwächters", translation = "stone Watcher", note = "" }
+WordHunterWoW_Dictionary_DE["stendels"] = { word = "Stendels", translation = "Stendel's", note = "genitive of Stendel" }
+WordHunterWoW_Dictionary_DE["sterlingsilberbrustplatte"] = { word = "Sterlingsilberbrustplatte", translation = "sterling silver breastplate", note = "" }
+WordHunterWoW_Dictionary_DE["sterlingsilbergamaschen"] = { word = "Sterlingsilbergamaschen", translation = "sterling silver leggings", note = "" }
+WordHunterWoW_Dictionary_DE["sterlingsilberschulterstücke"] = { word = "Sterlingsilberschulterstücke", translation = "sterling silver pauldrons", note = "" }
+WordHunterWoW_Dictionary_DE["sterlingsilberstiefel"] = { word = "Sterlingsilberstiefel", translation = "sterling silver boots", note = "" }
+WordHunterWoW_Dictionary_DE["sterlingsilberstulpen"] = { word = "Sterlingsilberstulpen", translation = "sterling silver gauntlets", note = "" }
+WordHunterWoW_Dictionary_DE["sternenbombe"] = { word = "Sternenbombe", translation = "star Bomb", note = "" }
+WordHunterWoW_Dictionary_DE["sternenstoss"] = { word = "Sternenstoß", translation = "starburst", note = "" }
+WordHunterWoW_Dictionary_DE["sternentöterschwinger"] = { word = "Sternentöterschwinger", translation = "star Slayer Wielder", note = "" }
+WordHunterWoW_Dictionary_DE["sternlose"] = { word = "Sternlose", translation = "starless", note = "" }
+WordHunterWoW_Dictionary_DE["steuerspitze"] = { word = "Steuerspitze", translation = "tax tip", note = "" }
+WordHunterWoW_Dictionary_DE["stichelei"] = { word = "Stichelei", translation = "tease", note = "" }
+WordHunterWoW_Dictionary_DE["stichs"] = { word = "Stichs", translation = "stitches", note = "" }
+WordHunterWoW_Dictionary_DE["stickereifäden"] = { word = "Stickereifäden", translation = "embroidery threads", note = "" }
+WordHunterWoW_Dictionary_DE["stiefelverzauberungen"] = { word = "Stiefelverzauberungen", translation = "boot enchantments", note = "" }
+WordHunterWoW_Dictionary_DE["stiefelzunge"] = { word = "Stiefelzunge", translation = "boot tongue", note = "" }
+WordHunterWoW_Dictionary_DE["stillwasserfischers"] = { word = "Stillwasserfischers", translation = "still water fisherman", note = "" }
+WordHunterWoW_Dictionary_DE["stillwasserschreiter"] = { word = "Stillwasserschreiter", translation = "stillwater striders", note = "" }
+WordHunterWoW_Dictionary_DE["stillzuhalten"] = { word = "stillzuhalten", translation = "to keep still", note = "" }
+WordHunterWoW_Dictionary_DE["stimmschlüssel"] = { word = "Stimmschlüssel", translation = "tuning key", note = "" }
+WordHunterWoW_Dictionary_DE["stinkblase"] = { word = "Stinkblase", translation = "stink bubble", note = "" }
+WordHunterWoW_Dictionary_DE["stinktierspritzer"] = { word = "Stinktierspritzer", translation = "skunk squirt", note = "" }
+WordHunterWoW_Dictionary_DE["stocksteif"] = { word = "Stocksteif", translation = "stiff", note = "" }
+WordHunterWoW_Dictionary_DE["stasis-totem"] = { word = "Stasis-Totem", translation = "stasis Totem", note = "" }
+WordHunterWoW_Dictionary_DE["statik-glücksbringer"] = { word = "Statik-Glücksbringer", translation = "static lucky charm", note = "" }
+WordHunterWoW_Dictionary_DE["statuenbeben"] = { word = "Statuenbeben", translation = "statuequake", note = "" }
+WordHunterWoW_Dictionary_DE["staubausbruch"] = { word = "Staubausbruch", translation = "dust outbreak", note = "" }
+WordHunterWoW_Dictionary_DE["staubflegel"] = { word = "Staubflegel", translation = "dust flail", note = "" }
+WordHunterWoW_Dictionary_DE["staubschutz"] = { word = "Staubschutz", translation = "dust protection", note = "" }
+WordHunterWoW_Dictionary_DE["staubt"] = { word = "Staubt", translation = "dusts", note = "" }
+WordHunterWoW_Dictionary_DE["stechspeer"] = { word = "Stechspeer", translation = "spear", note = "" }
+WordHunterWoW_Dictionary_DE["stechspeere"] = { word = "Stechspeere", translation = "spears", note = "" }
+WordHunterWoW_Dictionary_DE["steifes"] = { word = "steifes", translation = "stiff", note = "" }
+WordHunterWoW_Dictionary_DE["steinabbild"] = { word = "Steinabbild", translation = "stone image", note = "" }
+WordHunterWoW_Dictionary_DE["steinabreibungen"] = { word = "Steinabreibungen", translation = "stone rubbings", note = "" }
+WordHunterWoW_Dictionary_DE["steinamboss"] = { word = "Steinamboss", translation = "stone anvil", note = "" }
+WordHunterWoW_Dictionary_DE["steinbank"] = { word = "Steinbank", translation = "stone bench", note = "" }
+WordHunterWoW_Dictionary_DE["steinbeschuss"] = { word = "Steinbeschuss", translation = "stone bombardment", note = "" }
+WordHunterWoW_Dictionary_DE["steinblitz"] = { word = "Steinblitz", translation = "stonebolt", note = "" }
+WordHunterWoW_Dictionary_DE["steinbluts"] = { word = "Steinbluts", translation = "stonebloods", note = "" }
+WordHunterWoW_Dictionary_DE["steinbrecherbeschuss"] = { word = "Steinbrecherbeschuss", translation = "stone crusher shelling", note = "" }
+WordHunterWoW_Dictionary_DE["steinbrise"] = { word = "Steinbrise", translation = "stone Breeze", note = "" }
+WordHunterWoW_Dictionary_DE["steineinschlag"] = { word = "Steineinschlag", translation = "stone impact", note = "" }
+WordHunterWoW_Dictionary_DE["steingeborenengeneräle"] = { word = "Steingeborenengeneräle", translation = "stoneborn generals", note = "" }
+WordHunterWoW_Dictionary_DE["steingeysirs"] = { word = "Steingeysirs", translation = "stone geysers", note = "" }
+WordHunterWoW_Dictionary_DE["steinhautebers"] = { word = "Steinhautebers", translation = "steinhautboar", note = "" }
+WordHunterWoW_Dictionary_DE["steinheilung"] = { word = "Steinheilung", translation = "stone healing", note = "" }
+WordHunterWoW_Dictionary_DE["steinmauer"] = { word = "Steinmauer", translation = "stone wall", note = "" }
+WordHunterWoW_Dictionary_DE["steinschlüssel"] = { word = "Steinschlüssel", translation = "stone key", note = "" }
+WordHunterWoW_Dictionary_DE["steinschmettern"] = { word = "Steinschmettern", translation = "stone smashing", note = "" }
+WordHunterWoW_Dictionary_DE["steinschmuckstück"] = { word = "Steinschmuckstück", translation = "stone jewelry", note = "" }
+WordHunterWoW_Dictionary_DE["steinschreiters"] = { word = "Steinschreiters", translation = "stonestrider", note = "" }
+WordHunterWoW_Dictionary_DE["stoff-schulterpolster"] = { word = "Stoff-Schulterpolster", translation = "cloth shoulder pads", note = "" }
+WordHunterWoW_Dictionary_DE["stoffausrüstung"] = { word = "Stoffausrüstung", translation = "cloth equipment", note = "" }
+WordHunterWoW_Dictionary_DE["stoffbedarf"] = { word = "Stoffbedarf", translation = "cloth requirements", note = "" }
+WordHunterWoW_Dictionary_DE["stoffbeinkleidern"] = { word = "Stoffbeinkleidern", translation = "cloth leggings", note = "" }
+WordHunterWoW_Dictionary_DE["stoffbrillen"] = { word = "Stoffbrillen", translation = "cloth glasses", note = "" }
+WordHunterWoW_Dictionary_DE["stofffussrüstung"] = { word = "Stofffußrüstung", translation = "cloth foot armor", note = "" }
+WordHunterWoW_Dictionary_DE["stoffgürteln"] = { word = "Stoffgürteln", translation = "cloth belts", note = "" }
+WordHunterWoW_Dictionary_DE["stoffhandrüstung"] = { word = "Stoffhandrüstung", translation = "cloth hand armor", note = "" }
+WordHunterWoW_Dictionary_DE["stoffhandschuhen"] = { word = "Stoffhandschuhen", translation = "cloth gloves", note = "" }
+WordHunterWoW_Dictionary_DE["stoffhandwickel"] = { word = "Stoffhandwickel", translation = "cloth hand wraps", note = "" }
+WordHunterWoW_Dictionary_DE["stoffhelm"] = { word = "Stoffhelm", translation = "cloth helmet", note = "" }
+WordHunterWoW_Dictionary_DE["stoffhut"] = { word = "Stoffhut", translation = "cloth hat", note = "" }
+WordHunterWoW_Dictionary_DE["stoffhüten"] = { word = "Stoffhüten", translation = "cloth hats", note = "" }
+WordHunterWoW_Dictionary_DE["stoffkleidungsstücken"] = { word = "Stoffkleidungsstücken", translation = "cloth garments", note = "" }
+WordHunterWoW_Dictionary_DE["stoffkopfbedeckungen"] = { word = "Stoffkopfbedeckungen", translation = "cloth headwear", note = "" }
+WordHunterWoW_Dictionary_DE["stoffkrone"] = { word = "Stoffkrone", translation = "cloth crown", note = "" }
+WordHunterWoW_Dictionary_DE["stoffmanschetten"] = { word = "Stoffmanschetten", translation = "cloth cuffs", note = "" }
+WordHunterWoW_Dictionary_DE["stoffressourcen"] = { word = "Stoffressourcen", translation = "cloth Resources", note = "" }
+WordHunterWoW_Dictionary_DE["stoffschultern"] = { word = "Stoffschultern", translation = "cloth shoulders", note = "" }
+WordHunterWoW_Dictionary_DE["stoffschulterrüstungen"] = { word = "Stoffschulterrüstungen", translation = "cloth shoulder armor", note = "" }
+WordHunterWoW_Dictionary_DE["stoffschulterstücken"] = { word = "Stoffschulterstücken", translation = "cloth pauldrons", note = "" }
+WordHunterWoW_Dictionary_DE["stoffstiefeln"] = { word = "Stoffstiefeln", translation = "cloth boots", note = "stoff = cloth armor in WoW" }
+WordHunterWoW_Dictionary_DE["stoffumhängen"] = { word = "Stoffumhängen", translation = "cloth capes", note = "" }
+WordHunterWoW_Dictionary_DE["stoffwaren"] = { word = "Stoffwaren", translation = "cloth goods", note = "" }
+WordHunterWoW_Dictionary_DE["stoizismus"] = { word = "Stoizismus", translation = "stoicism", note = "" }
+WordHunterWoW_Dictionary_DE["stolzschuppen"] = { word = "Stolzschuppen", translation = "pride Scales", note = "" }
+WordHunterWoW_Dictionary_DE["stonehearth-aussenposten"] = { word = "Stonehearth-Außenposten", translation = "stonehearth Outpost", note = "" }
+WordHunterWoW_Dictionary_DE["stonehearth-bunker"] = { word = "Stonehearth-Bunker", translation = "stonehearth bunker", note = "" }
+WordHunterWoW_Dictionary_DE["stonehearth-friedhof"] = { word = "Stonehearth-Friedhof", translation = "stonehearth Cemetery", note = "" }
+WordHunterWoW_Dictionary_DE["stormpike-expedition"] = { word = "Stormpike-Expedition", translation = "Stormpike Expedition", note = "" }
+WordHunterWoW_Dictionary_DE["stormpike-friedhof"] = { word = "Stormpike-Friedhof", translation = "Stormpike Cemetery", note = "" }
+WordHunterWoW_Dictionary_DE["stormrages"] = { word = "Stormrages", translation = "Stormrage's", note = "genitive of Stormrage" }
+WordHunterWoW_Dictionary_DE["stormwind-spähersiegel"] = { word = "Stormwind-Spähersiegel", translation = "Stormwind Scout Seal", note = "" }
+WordHunterWoW_Dictionary_DE["stormwinder"] = { word = "Stormwinder", translation = "Stormwindian", note = "demonym of Stormwind" }
+WordHunterWoW_Dictionary_DE["stossfähigkeit"] = { word = "Stoßfähigkeit", translation = "shock ability", note = "" }
+WordHunterWoW_Dictionary_DE["strahlendere"] = { word = "strahlendere", translation = "more radiant", note = "" }
+WordHunterWoW_Dictionary_DE["strahlungssensoren"] = { word = "Strahlungssensoren", translation = "radiation sensors", note = "" }
+WordHunterWoW_Dictionary_DE["strangleslash-metall"] = { word = "Strangleslash-Metall", translation = "strangleslash metal", note = "" }
+WordHunterWoW_Dictionary_DE["strangulierender"] = { word = "Strangulierender", translation = "strangulating", note = "" }
+WordHunterWoW_Dictionary_DE["strassenabgenutzte"] = { word = "straßenabgenutzte", translation = "road worn", note = "" }
+WordHunterWoW_Dictionary_DE["strassenkehrer"] = { word = "Straßenkehrer", translation = "street sweeper", note = "" }
+WordHunterWoW_Dictionary_DE["streichertritt"] = { word = "Streichertritt", translation = "string kick", note = "" }
+WordHunterWoW_Dictionary_DE["streiftreffer"] = { word = "Streiftreffer", translation = "glancing blow", note = "streifen (graze) + treffer (hit); WoW melee hit type" }
+WordHunterWoW_Dictionary_DE["strohhut"] = { word = "Strohhut", translation = "straw hat", note = "" }
+WordHunterWoW_Dictionary_DE["studiertes"] = { word = "studiertes", translation = "studied", note = "" }
+WordHunterWoW_Dictionary_DE["stufentrennung"] = { word = "Stufentrennung", translation = "stage separation", note = "" }
+WordHunterWoW_Dictionary_DE["stulpe"] = { word = "Stulpe", translation = "cuff", note = "" }
+WordHunterWoW_Dictionary_DE["sturmapfel"] = { word = "Sturmapfel", translation = "storm Apple", note = "" }
+WordHunterWoW_Dictionary_DE["sturmapfelbäumen"] = { word = "Sturmapfelbäumen", translation = "storm apple trees", note = "" }
+WordHunterWoW_Dictionary_DE["sturmes"] = { word = "Sturmes", translation = "storm", note = "" }
+WordHunterWoW_Dictionary_DE["sturmfront"] = { word = "Sturmfront", translation = "storm front", note = "" }
+WordHunterWoW_Dictionary_DE["sturmgeboren"] = { word = "Sturmgeboren", translation = "stormborn", note = "" }
+WordHunterWoW_Dictionary_DE["sturmgebunden"] = { word = "Sturmgebunden", translation = "stormbound", note = "" }
+WordHunterWoW_Dictionary_DE["sturmgeladen"] = { word = "Sturmgeladen", translation = "storm-charged", note = "" }
+WordHunterWoW_Dictionary_DE["sturmgenähte"] = { word = "sturmgenähte", translation = "storm stitched", note = "" }
+WordHunterWoW_Dictionary_DE["sturmgepeitschter"] = { word = "Sturmgepeitschter", translation = "storm-tossed one", note = "" }
+WordHunterWoW_Dictionary_DE["sturmgewitteratem"] = { word = "Sturmgewitteratem", translation = "storm breath", note = "" }
+WordHunterWoW_Dictionary_DE["sturmjuwel"] = { word = "Sturmjuwel", translation = "stormgem", note = "" }
+WordHunterWoW_Dictionary_DE["sturmkugel"] = { word = "Sturmkugel", translation = "storm Orb", note = "" }
+WordHunterWoW_Dictionary_DE["sturmnova"] = { word = "Sturmnova", translation = "storm Nova", note = "" }
+WordHunterWoW_Dictionary_DE["sturmposten"] = { word = "Sturmposten", translation = "storm post", note = "" }
+WordHunterWoW_Dictionary_DE["sturmrissberg"] = { word = "Sturmrissberg", translation = "stormrift Mountain", note = "" }
+WordHunterWoW_Dictionary_DE["sturmruf"] = { word = "Sturmruf", translation = "storm call", note = "" }
+WordHunterWoW_Dictionary_DE["sturmschlitzer"] = { word = "Sturmschlitzer", translation = "storm Slasher", note = "" }
+WordHunterWoW_Dictionary_DE["sturmschnitzer"] = { word = "Sturmschnitzer", translation = "stormcarver", note = "" }
+WordHunterWoW_Dictionary_DE["sturmschock"] = { word = "Sturmschock", translation = "storm shock", note = "" }
+WordHunterWoW_Dictionary_DE["sturmschuss"] = { word = "Sturmschuss", translation = "storm shot", note = "" }
+WordHunterWoW_Dictionary_DE["sturmsprung"] = { word = "Sturmsprung", translation = "storm jump", note = "" }
+WordHunterWoW_Dictionary_DE["sturmstoffschulterstücke"] = { word = "Sturmstoffschulterstücke", translation = "stormcloth pauldrons", note = "" }
+WordHunterWoW_Dictionary_DE["sturmstoss"] = { word = "Sturmstoß", translation = "storm Blast", note = "" }
+WordHunterWoW_Dictionary_DE["sturmsuchers"] = { word = "Sturmsuchers", translation = "storm seeker", note = "" }
+WordHunterWoW_Dictionary_DE["sturmwebenden"] = { word = "sturmwebenden", translation = "storm-weaving", note = "" }
+WordHunterWoW_Dictionary_DE["sturmzornfingerpistole"] = { word = "Sturmzornfingerpistole", translation = "stormfury finger pistol", note = "" }
+WordHunterWoW_Dictionary_DE["sturmäpfel"] = { word = "Sturmäpfel", translation = "storm apples", note = "" }
+WordHunterWoW_Dictionary_DE["sturmüberladung"] = { word = "Sturmüberladung", translation = "storm overload", note = "" }
+WordHunterWoW_Dictionary_DE["sturzbombe"] = { word = "Sturzbombe", translation = "dive bomb", note = "" }
+WordHunterWoW_Dictionary_DE["sturzflugangriff"] = { word = "Sturzflugangriff", translation = "dive attack", note = "" }
+WordHunterWoW_Dictionary_DE["styleens"] = { word = "Styleens", translation = "Styleen's", note = "genitive of Styleen" }
+WordHunterWoW_Dictionary_DE["städtestürmer"] = { word = "Städtestürmer", translation = "city striker", note = "" }
+WordHunterWoW_Dictionary_DE["stänki"] = { word = "Stänki", translation = "stinky", note = "playful form of stinkig" }
+WordHunterWoW_Dictionary_DE["stärkungseffekten"] = { word = "Stärkungseffekten", translation = "buff effects", note = "" }
+WordHunterWoW_Dictionary_DE["störten"] = { word = "störten", translation = "disturbed", note = "" }
+WordHunterWoW_Dictionary_DE["stösschen"] = { word = "Stößchen", translation = "poke", note = "" }
+WordHunterWoW_Dictionary_DE["stürzender"] = { word = "Stürzender", translation = "faller", note = "" }
+WordHunterWoW_Dictionary_DE["subatomarer"] = { word = "subatomarer", translation = "subatomic", note = "" }
+WordHunterWoW_Dictionary_DE["subroutine"] = { word = "Subroutine", translation = "subroutine", note = "" }
+WordHunterWoW_Dictionary_DE["subversiven"] = { word = "subversiven", translation = "subversive", note = "" }
+WordHunterWoW_Dictionary_DE["sukkubi-stein"] = { word = "Sukkubi-Stein", translation = "succubi stone", note = "" }
+WordHunterWoW_Dictionary_DE["sulfurasschmettern"] = { word = "Sulfurasschmettern", translation = "sulfuras smash", note = "" }
+WordHunterWoW_Dictionary_DE["sulfuronfeuerlords"] = { word = "Sulfuronfeuerlords", translation = "sulfuron Fire Lords", note = "" }
+WordHunterWoW_Dictionary_DE["synthetisieren"] = { word = "synthetisieren", translation = "synthesize", note = "" }
+WordHunterWoW_Dictionary_DE["szenariotag"] = { word = "Szenariotag", translation = "scenario day", note = "" }
+WordHunterWoW_Dictionary_DE["säblersack"] = { word = "Säblersack", translation = "saber bag", note = "" }
+WordHunterWoW_Dictionary_DE["sägeblattschuss"] = { word = "Sägeblattschuss", translation = "saw blade shot", note = "" }
+WordHunterWoW_Dictionary_DE["sägeschnitt"] = { word = "Sägeschnitt", translation = "saw cut", note = "" }
+WordHunterWoW_Dictionary_DE["säuberns"] = { word = "Säuberns", translation = "cleaning", note = "" }
+WordHunterWoW_Dictionary_DE["säuberungsprotokoll"] = { word = "Säuberungsprotokoll", translation = "cleanup protocol", note = "" }
+WordHunterWoW_Dictionary_DE["säureauswurf"] = { word = "Säureauswurf", translation = "acid sputum", note = "" }
+WordHunterWoW_Dictionary_DE["säureexplosion"] = { word = "Säureexplosion", translation = "acid explosion", note = "" }
+WordHunterWoW_Dictionary_DE["säuregetränkte"] = { word = "Säuregetränkte", translation = "acid soaked", note = "" }
+WordHunterWoW_Dictionary_DE["säuregeysir"] = { word = "Säuregeysir", translation = "acid geyser", note = "" }
+WordHunterWoW_Dictionary_DE["säureglibber"] = { word = "Säureglibber", translation = "acid goo", note = "" }
+WordHunterWoW_Dictionary_DE["säureschauer"] = { word = "Säureschauer", translation = "acid shower", note = "" }
+WordHunterWoW_Dictionary_DE["säuretropfen"] = { word = "Säuretropfen", translation = "acid drops", note = "" }
+WordHunterWoW_Dictionary_DE["söldnerreittier"] = { word = "Söldnerreittier", translation = "mercenary mount", note = "" }
+WordHunterWoW_Dictionary_DE["söldnervertrag"] = { word = "Söldnervertrag", translation = "mercenary contract", note = "" }
+WordHunterWoW_Dictionary_DE["sündig"] = { word = "Sündig", translation = "sinful", note = "" }
+WordHunterWoW_Dictionary_DE["sündiger"] = { word = "Sündiger", translation = "sinner", note = "" }
+WordHunterWoW_Dictionary_DE["sündseng"] = { word = "Sündseng", translation = "sinsing", note = "" }
+WordHunterWoW_Dictionary_DE["süssbeere"] = { word = "Süßbeere", translation = "sweetberry", note = "" }
+WordHunterWoW_Dictionary_DE["süsstatzenmarmelade"] = { word = "Süßtatzenmarmelade", translation = "sweet paw jam", note = "" }
+WordHunterWoW_Dictionary_DE["süsswasserkrokilisk"] = { word = "Süßwasserkrokilisk", translation = "freshwater crocilisk", note = "" }
+WordHunterWoW_Dictionary_DE["süsswasserphiole"] = { word = "Süßwasserphiole", translation = "freshwater vial", note = "" }
+WordHunterWoW_Dictionary_DE["tabithas"] = { word = "Tabithas", translation = "Tabitha's", note = "genitive of Tabitha" }
+WordHunterWoW_Dictionary_DE["tachyonsprung"] = { word = "Tachyonsprung", translation = "tachyon jump", note = "" }
+WordHunterWoW_Dictionary_DE["taktgefühl"] = { word = "Taktgefühl", translation = "tact", note = "" }
+WordHunterWoW_Dictionary_DE["taktischem"] = { word = "taktischem", translation = "tactical", note = "" }
+WordHunterWoW_Dictionary_DE["tala-hier"] = { word = "Tala-hier", translation = "tala-here", note = "" }
+WordHunterWoW_Dictionary_DE["talaanis"] = { word = "Talaanis", translation = "Talaani's", note = "genitive of Talaani" }
+WordHunterWoW_Dictionary_DE["taladitrekristallisierer"] = { word = "Taladitrekristallisierer", translation = "taladite recrystallizer", note = "" }
+WordHunterWoW_Dictionary_DE["sumpfbewohners"] = { word = "Sumpfbewohners", translation = "swamp dwellers", note = "" }
+WordHunterWoW_Dictionary_DE["sumpfdornzermalmer"] = { word = "Sumpfdornzermalmer", translation = "marshthorn Crusher", note = "" }
+WordHunterWoW_Dictionary_DE["sumpffische"] = { word = "Sumpffische", translation = "swamp fish", note = "" }
+WordHunterWoW_Dictionary_DE["sumpfgebieten"] = { word = "Sumpfgebieten", translation = "swamp areas", note = "" }
+WordHunterWoW_Dictionary_DE["sumpfgeschwindigkeit"] = { word = "Sumpfgeschwindigkeit", translation = "swamp speed", note = "" }
+WordHunterWoW_Dictionary_DE["sumpfpflücker"] = { word = "Sumpfpflücker", translation = "swamp picker", note = "" }
+WordHunterWoW_Dictionary_DE["sumpfstreuners"] = { word = "Sumpfstreuners", translation = "swamp Walkers", note = "" }
+WordHunterWoW_Dictionary_DE["sundhaft"] = { word = "sundhaft", translation = "sinful", note = "" }
+WordHunterWoW_Dictionary_DE["superhogger"] = { word = "Superhogger", translation = "Superhogger", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["supermassiv"] = { word = "Supermassiv", translation = "supermassive", note = "" }
+WordHunterWoW_Dictionary_DE["superzombie"] = { word = "Superzombie", translation = "super zombie", note = "" }
+WordHunterWoW_Dictionary_DE["suplex"] = { word = "Suplex", translation = "suplex", note = "" }
+WordHunterWoW_Dictionary_DE["suppenaufseher"] = { word = "Suppenaufseher", translation = "soup supervisor", note = "" }
+WordHunterWoW_Dictionary_DE["suramariter"] = { word = "Suramariter", translation = "suramarites", note = "" }
+WordHunterWoW_Dictionary_DE["suramarportal"] = { word = "Suramarportal", translation = "suramar portal", note = "" }
+WordHunterWoW_Dictionary_DE["surekische"] = { word = "Surekische", translation = "surekish", note = "" }
+WordHunterWoW_Dictionary_DE["surekischer"] = { word = "Surekischer", translation = "surekish", note = "" }
+WordHunterWoW_Dictionary_DE["sutaras"] = { word = "Sutaras", translation = "Sutara's", note = "genitive of Sutara" }
+WordHunterWoW_Dictionary_DE["sutarns"] = { word = "Sutarns", translation = "Sutarn's", note = "genitive of Sutarn" }
+WordHunterWoW_Dictionary_DE["suzerain"] = { word = "Suzerain", translation = "suzerain", note = "" }
+WordHunterWoW_Dictionary_DE["suzerains"] = { word = "Suzerains", translation = "Suzerain's", note = "genitive of Suzerain" }
+WordHunterWoW_Dictionary_DE["sylvestris"] = { word = "Sylvestris", translation = "Sylvestri's", note = "genitive of Sylvestri" }
+WordHunterWoW_Dictionary_DE["symbiosekarten"] = { word = "Symbiosekarten", translation = "symbiosis cards", note = "" }
+WordHunterWoW_Dictionary_DE["symbiotisches"] = { word = "Symbiotisches", translation = "symbiotic", note = "" }
+WordHunterWoW_Dictionary_DE["symmetrie"] = { word = "Symmetrie", translation = "symmetry", note = "" }
+WordHunterWoW_Dictionary_DE["synapse"] = { word = "Synapse", translation = "synapse", note = "" }
+WordHunterWoW_Dictionary_DE["synaptischer"] = { word = "Synaptischer", translation = "more synaptic", note = "" }
+WordHunterWoW_Dictionary_DE["syndikat-scharfrichters"] = { word = "Syndikat-Scharfrichters", translation = "syndicate executioner", note = "" }
+WordHunterWoW_Dictionary_DE["synergetisches"] = { word = "Synergetisches", translation = "synergistic", note = "" }
+WordHunterWoW_Dictionary_DE["synergistischer"] = { word = "Synergistischer", translation = "more synergistic", note = "" }
+WordHunterWoW_Dictionary_DE["taladorschildwache"] = { word = "Taladorschildwache", translation = "talador Sentinel", note = "" }
+WordHunterWoW_Dictionary_DE["talentneuverteilungen"] = { word = "Talentneuverteilungen", translation = "talent reallocations", note = "" }
+WordHunterWoW_Dictionary_DE["talknüppel"] = { word = "Talknüppel", translation = "talk stick", note = "" }
+WordHunterWoW_Dictionary_DE["tallonkais"] = { word = "Tallonkais", translation = "Tallonkai's", note = "genitive of Tallonkai" }
+WordHunterWoW_Dictionary_DE["talmischulterschutz"] = { word = "Talmischulterschutz", translation = "talmic shoulder guard", note = "" }
+WordHunterWoW_Dictionary_DE["talusverteidigung"] = { word = "Talusverteidigung", translation = "talus defense", note = "" }
+WordHunterWoW_Dictionary_DE["tammras"] = { word = "Tammras", translation = "Tammra's", note = "genitive of Tammra" }
+WordHunterWoW_Dictionary_DE["tanaandiplomat"] = { word = "Tanaandiplomat", translation = "tanaan diplomat", note = "" }
+WordHunterWoW_Dictionary_DE["tangleclawsplitter"] = { word = "Tangleclawsplitter", translation = "tangleclaw shards", note = "" }
+WordHunterWoW_Dictionary_DE["tanzfieber"] = { word = "Tanzfieber", translation = "dance fever", note = "" }
+WordHunterWoW_Dictionary_DE["tanzkartensetschachtel"] = { word = "Tanzkartensetschachtel", translation = "dance card set box", note = "" }
+WordHunterWoW_Dictionary_DE["tanzmaschine"] = { word = "Tanzmaschine", translation = "dancing machine", note = "" }
+WordHunterWoW_Dictionary_DE["targorrs"] = { word = "Targorrs", translation = "Targorr's", note = "genitive of Targorr" }
+WordHunterWoW_Dictionary_DE["targs"] = { word = "Targs", translation = "Targ's", note = "genitive of Targ" }
+WordHunterWoW_Dictionary_DE["tarner"] = { word = "Tarner", translation = "cloaker; disguiser", note = "from tarnen (camouflage/cloak)" }
+WordHunterWoW_Dictionary_DE["tarnersucher"] = { word = "Tarnersucher", translation = "stealth Seeker", note = "" }
+WordHunterWoW_Dictionary_DE["tarte"] = { word = "Tarte", translation = "tart", note = "" }
+WordHunterWoW_Dictionary_DE["taschendiebwasser"] = { word = "Taschendiebwasser", translation = "pickpocket water", note = "" }
+WordHunterWoW_Dictionary_DE["taschenmesser"] = { word = "Taschenmesser", translation = "pocket knife", note = "" }
+WordHunterWoW_Dictionary_DE["tastaturbelegung"] = { word = "Tastaturbelegung", translation = "keyboard layout", note = "" }
+WordHunterWoW_Dictionary_DE["tastaturbelegungsmenü"] = { word = "Tastaturbelegungsmenü", translation = "keyboard mapping menu", note = "" }
+WordHunterWoW_Dictionary_DE["tastender"] = { word = "tastender", translation = "groping", note = "" }
+WordHunterWoW_Dictionary_DE["tatzenabdruck"] = { word = "Tatzenabdruck", translation = "paw print", note = "" }
+WordHunterWoW_Dictionary_DE["taubedeckter"] = { word = "Taubedeckter", translation = "dew-covered one", note = "" }
+WordHunterWoW_Dictionary_DE["tauen"] = { word = "Tauen", translation = "dew", note = "" }
+WordHunterWoW_Dictionary_DE["taugenichtssandalen"] = { word = "Taugenichtssandalen", translation = "good-for-nothing sandals", note = "" }
+WordHunterWoW_Dictionary_DE["tauren-fallenstellergürtel"] = { word = "Tauren-Fallenstellergürtel", translation = "Tauren Trapper Belt", note = "" }
+WordHunterWoW_Dictionary_DE["tauren-fallenstellerhose"] = { word = "Tauren-Fallenstellerhose", translation = "Tauren Trapper Pants", note = "" }
+WordHunterWoW_Dictionary_DE["taurenlehrlingsgürtel"] = { word = "Taurenlehrlingsgürtel", translation = "Tauren Apprentice Belt", note = "" }
+WordHunterWoW_Dictionary_DE["taurenlehrlingshemd"] = { word = "Taurenlehrlingshemd", translation = "Tauren Apprentice Shirt", note = "" }
+WordHunterWoW_Dictionary_DE["taurenlehrlingshose"] = { word = "Taurenlehrlingshose", translation = "Tauren Apprentice Pants", note = "" }
+WordHunterWoW_Dictionary_DE["taurenrekrutengürtel"] = { word = "Taurenrekrutengürtel", translation = "Tauren Recruit Belt", note = "" }
+WordHunterWoW_Dictionary_DE["taurenrekrutenhemd"] = { word = "Taurenrekrutenhemd", translation = "Tauren recruit shirt", note = "" }
+WordHunterWoW_Dictionary_DE["taurenrekrutenhose"] = { word = "Taurenrekrutenhose", translation = "Tauren recruit trousers", note = "" }
+WordHunterWoW_Dictionary_DE["tauschhandelssystem"] = { word = "Tauschhandelssystem", translation = "barter system", note = "" }
+WordHunterWoW_Dictionary_DE["tavernenaccessoire"] = { word = "Tavernenaccessoire", translation = "tavern accessory", note = "" }
+WordHunterWoW_Dictionary_DE["tazziks"] = { word = "Tazziks", translation = "Tazzik's", note = "genitive of Tazzik" }
+WordHunterWoW_Dictionary_DE["teamsters"] = { word = "Teamsters", translation = "Teamster's", note = "genitive of Teamster" }
+WordHunterWoW_Dictionary_DE["teamwertung"] = { word = "Teamwertung", translation = "team ranking", note = "" }
+WordHunterWoW_Dictionary_DE["technikers"] = { word = "Technikers", translation = "technician", note = "" }
+WordHunterWoW_Dictionary_DE["technologisches"] = { word = "technologisches", translation = "technological", note = "" }
+WordHunterWoW_Dictionary_DE["tektonisches"] = { word = "Tektonisches", translation = "tectonic", note = "" }
+WordHunterWoW_Dictionary_DE["telekinetische"] = { word = "Telekinetische", translation = "telekinetic", note = "" }
+WordHunterWoW_Dictionary_DE["teleportierer"] = { word = "Teleportierer", translation = "teleporter", note = "" }
+WordHunterWoW_Dictionary_DE["tempelwächter"] = { word = "Tempelwächter", translation = "temple Guardian", note = "" }
+WordHunterWoW_Dictionary_DE["temperaments"] = { word = "Temperaments", translation = "temperament", note = "" }
+WordHunterWoW_Dictionary_DE["tempestrias"] = { word = "Tempestrias", translation = "Tempestria's", note = "genitive of Tempestria" }
+WordHunterWoW_Dictionary_DE["tempo-stärkungszauber"] = { word = "Tempo-Stärkungszauber", translation = "speed ​​buff", note = "" }
+WordHunterWoW_Dictionary_DE["temporalentschleunigungskristall"] = { word = "Temporalentschleunigungskristall", translation = "temporal Deceleration Crystal", note = "" }
+WordHunterWoW_Dictionary_DE["temporalgelehrten"] = { word = "Temporalgelehrten", translation = "temporal scholars", note = "" }
+WordHunterWoW_Dictionary_DE["temporalrausch"] = { word = "Temporalrausch", translation = "temporal rush", note = "" }
+WordHunterWoW_Dictionary_DE["temporalsalve"] = { word = "Temporalsalve", translation = "temporal volley", note = "" }
+WordHunterWoW_Dictionary_DE["temporalwelle"] = { word = "Temporalwelle", translation = "temporal wave", note = "" }
+WordHunterWoW_Dictionary_DE["tenns"] = { word = "Tenns", translation = "tennessee", note = "" }
+WordHunterWoW_Dictionary_DE["tentakelgriffen"] = { word = "Tentakelgriffen", translation = "tentacle handles", note = "" }
+WordHunterWoW_Dictionary_DE["tentakelspektakel"] = { word = "Tentakelspektakel", translation = "tentacle spectacle", note = "" }
+WordHunterWoW_Dictionary_DE["tentakelwurf"] = { word = "Tentakelwurf", translation = "tentacle Throw", note = "" }
+WordHunterWoW_Dictionary_DE["tentakulus"] = { word = "Tentakulus", translation = "tentaculus", note = "" }
+WordHunterWoW_Dictionary_DE["terrals"] = { word = "Terrals", translation = "Terral's", note = "genitive of Terral" }
+WordHunterWoW_Dictionary_DE["terrestris"] = { word = "Terrestris", translation = "Terrestri's", note = "genitive of Terrestri" }
+WordHunterWoW_Dictionary_DE["terrorbärenbeherrschung"] = { word = "Terrorbärenbeherrschung", translation = "dire Bear Mastery", note = "" }
+WordHunterWoW_Dictionary_DE["terrorbärengestakt"] = { word = "Terrorbärengestakt", translation = "dire bear gesture", note = "" }
+WordHunterWoW_Dictionary_DE["terrorheuler"] = { word = "Terrorheuler", translation = "terror Howler", note = "" }
+WordHunterWoW_Dictionary_DE["terrorhornmatriarchin"] = { word = "Terrorhornmatriarchin", translation = "direhorn Matriarch", note = "" }
+WordHunterWoW_Dictionary_DE["terrorhorntraining"] = { word = "Terrorhorntraining", translation = "dire horn training", note = "" }
+WordHunterWoW_Dictionary_DE["terrorhorntuch"] = { word = "Terrorhorntuch", translation = "dire horn cloth", note = "" }
+WordHunterWoW_Dictionary_DE["terrorkatze"] = { word = "Terrorkatze", translation = "terror cat", note = "" }
+WordHunterWoW_Dictionary_DE["terrorkatzengestalt"] = { word = "Terrorkatzengestalt", translation = "terror cat form", note = "" }
+WordHunterWoW_Dictionary_DE["tervoshs"] = { word = "Tervoshs", translation = "Tervosh's", note = "genitive of Tervosh" }
+WordHunterWoW_Dictionary_DE["tessas"] = { word = "Tessas", translation = "tessa", note = "" }
+WordHunterWoW_Dictionary_DE["teufelsartillerie"] = { word = "Teufelsartillerie", translation = "fel artillery", note = "" }
+WordHunterWoW_Dictionary_DE["teufelsasche"] = { word = "Teufelsasche", translation = "fel Ash", note = "" }
+WordHunterWoW_Dictionary_DE["teufelsaschekristalle"] = { word = "Teufelsaschekristalle", translation = "fel Ash Crystals", note = "" }
+WordHunterWoW_Dictionary_DE["teufelsaschenprobe"] = { word = "Teufelsaschenprobe", translation = "fel Ash Sample", note = "" }
+WordHunterWoW_Dictionary_DE["teufelsastwaffe"] = { word = "Teufelsastwaffe", translation = "fel branch weapon", note = "" }
+WordHunterWoW_Dictionary_DE["teufelsausfluss"] = { word = "Teufelsausfluss", translation = "fel discharge", note = "" }
+WordHunterWoW_Dictionary_DE["teufelsbalgkolosstod"] = { word = "Teufelsbalgkolosstod", translation = "felhide Colossus Death", note = "" }
+WordHunterWoW_Dictionary_DE["teufelsbesudelte"] = { word = "Teufelsbesudelte", translation = "fel-tainted", note = "" }
+WordHunterWoW_Dictionary_DE["teufelsbesudelter"] = { word = "Teufelsbesudelter", translation = "fel Tainted", note = "" }
+WordHunterWoW_Dictionary_DE["teufelsbesudeltes"] = { word = "Teufelsbesudeltes", translation = "fel-tainted", note = "" }
+WordHunterWoW_Dictionary_DE["teufelsblick"] = { word = "Teufelsblick", translation = "fel look", note = "" }
+WordHunterWoW_Dictionary_DE["teufelsblume"] = { word = "Teufelsblume", translation = "fel Flower", note = "" }
+WordHunterWoW_Dictionary_DE["teufelsblutseelenbeutel"] = { word = "Teufelsblutseelenbeutel", translation = "felblood Soul Pouch", note = "" }
+WordHunterWoW_Dictionary_DE["teufelsblüte"] = { word = "Teufelsblüte", translation = "fel Blossom", note = "" }
+WordHunterWoW_Dictionary_DE["teufelscape"] = { word = "Teufelscape", translation = "fel cape", note = "teufel (fel) + cape" }
+WordHunterWoW_Dictionary_DE["teufelsdetonation"] = { word = "Teufelsdetonation", translation = "fel detonation", note = "" }
+WordHunterWoW_Dictionary_DE["teufelseinschlag"] = { word = "Teufelseinschlag", translation = "fel Impact", note = "" }
+WordHunterWoW_Dictionary_DE["teufelseruption"] = { word = "Teufelseruption", translation = "fel Eruption", note = "" }
+WordHunterWoW_Dictionary_DE["teufelsfeuerangriff"] = { word = "Teufelsfeuerangriff", translation = "felfire attack", note = "" }
+WordHunterWoW_Dictionary_DE["teufelsfeuerbombardement"] = { word = "Teufelsfeuerbombardement", translation = "felfire bombardment", note = "" }
+WordHunterWoW_Dictionary_DE["teufelsfeuerbrand"] = { word = "Teufelsfeuerbrand", translation = "felfirebrand", note = "" }
+WordHunterWoW_Dictionary_DE["teufelsfeuergeschosse"] = { word = "Teufelsfeuergeschosse", translation = "felfire missiles", note = "" }
+WordHunterWoW_Dictionary_DE["teufelsfeuerkanone"] = { word = "Teufelsfeuerkanone", translation = "felfire Cannon", note = "" }
+WordHunterWoW_Dictionary_DE["teufelsfeuerrausch"] = { word = "Teufelsfeuerrausch", translation = "felfire Rush", note = "" }
+WordHunterWoW_Dictionary_DE["teufelsfeuerschlag"] = { word = "Teufelsfeuerschlag", translation = "felfire Blast", note = "" }
+WordHunterWoW_Dictionary_DE["teufelsflammenschild"] = { word = "Teufelsflammenschild", translation = "fel Flame Shield", note = "" }
+WordHunterWoW_Dictionary_DE["teufelsflammenstoss"] = { word = "Teufelsflammenstoß", translation = "fel Flame Blast", note = "" }
+WordHunterWoW_Dictionary_DE["teufelsfoliant"] = { word = "Teufelsfoliant", translation = "fel Tome", note = "" }
+WordHunterWoW_Dictionary_DE["teufelsfontäne"] = { word = "Teufelsfontäne", translation = "fel Fountain", note = "" }
+WordHunterWoW_Dictionary_DE["teufelsgebundene"] = { word = "Teufelsgebundene", translation = "felbound", note = "" }
+WordHunterWoW_Dictionary_DE["teufelsgeifer"] = { word = "Teufelsgeifer", translation = "fel drool", note = "" }
+WordHunterWoW_Dictionary_DE["teufelsgeladener"] = { word = "Teufelsgeladener", translation = "fel-charged one", note = "" }
+WordHunterWoW_Dictionary_DE["teufelshain"] = { word = "Teufelshain", translation = "fel Grove", note = "" }
+WordHunterWoW_Dictionary_DE["teufelshautrüstung"] = { word = "Teufelshautrüstung", translation = "felskin armor", note = "" }
+WordHunterWoW_Dictionary_DE["teufelshieb"] = { word = "Teufelshieb", translation = "fel blow", note = "" }
+WordHunterWoW_Dictionary_DE["teufelsholz"] = { word = "Teufelsholz", translation = "fel wood", note = "" }
+WordHunterWoW_Dictionary_DE["teufelshundstachel"] = { word = "Teufelshundstachel", translation = "felhound stinger", note = "" }
+WordHunterWoW_Dictionary_DE["teufelsjäger-begleiter"] = { word = "Teufelsjäger-Begleiter", translation = "felhunter companion", note = "" }
+WordHunterWoW_Dictionary_DE["teufelskanalisierung"] = { word = "Teufelskanalisierung", translation = "fel Channeling", note = "" }
+WordHunterWoW_Dictionary_DE["teufelskanonenkugel"] = { word = "Teufelskanonenkugel", translation = "fel cannonball", note = "" }
+WordHunterWoW_Dictionary_DE["teufelskette"] = { word = "Teufelskette", translation = "fel necklace", note = "" }
+WordHunterWoW_Dictionary_DE["teufelskrallen"] = { word = "Teufelskrallen", translation = "fel claws", note = "" }
+WordHunterWoW_Dictionary_DE["teufelskristallen"] = { word = "Teufelskristallen", translation = "fel Crystals", note = "" }
+WordHunterWoW_Dictionary_DE["teufelskristallsplitter"] = { word = "Teufelskristallsplitter", translation = "fel Crystal Shards", note = "" }
+WordHunterWoW_Dictionary_DE["teufelsleder"] = { word = "Teufelsleder", translation = "fel leather", note = "" }
+WordHunterWoW_Dictionary_DE["teufelslohe"] = { word = "Teufelslohe", translation = "fel Blaze", note = "" }
+WordHunterWoW_Dictionary_DE["teufelsmagisch"] = { word = "Teufelsmagisch", translation = "fel magic", note = "" }
+WordHunterWoW_Dictionary_DE["teufelsnova"] = { word = "Teufelsnova", translation = "fel Nova", note = "" }
+WordHunterWoW_Dictionary_DE["teufelsobelisk"] = { word = "Teufelsobelisk", translation = "fel obelisk", note = "" }
+WordHunterWoW_Dictionary_DE["teufelsorkan"] = { word = "Teufelsorkan", translation = "fel hurricane", note = "" }
+WordHunterWoW_Dictionary_DE["teufelspartikel"] = { word = "Teufelspartikel", translation = "fel particles", note = "" }
+WordHunterWoW_Dictionary_DE["teufelsrankensamen"] = { word = "Teufelsrankensamen", translation = "fel Vine Seeds", note = "" }
+WordHunterWoW_Dictionary_DE["teufelsraserei"] = { word = "Teufelsraserei", translation = "fel frenzy", note = "" }
+WordHunterWoW_Dictionary_DE["teufelsrauch"] = { word = "Teufelsrauch", translation = "fel smoke", note = "" }
+WordHunterWoW_Dictionary_DE["teufelssaurierreittier"] = { word = "Teufelssaurierreittier", translation = "devilsaur mount", note = "Teufelssaurier = Devilsaur (Un'Goro dinosaur)" }
+WordHunterWoW_Dictionary_DE["teufelsschattenschlag"] = { word = "Teufelsschattenschlag", translation = "fel Shadow Strike", note = "" }
+WordHunterWoW_Dictionary_DE["teufelsschleimkristall"] = { word = "Teufelsschleimkristall", translation = "fel slime crystal", note = "" }
+WordHunterWoW_Dictionary_DE["teufelsschleimschlamm"] = { word = "Teufelsschleimschlamm", translation = "fel ooze; fel slime", note = "" }
+WordHunterWoW_Dictionary_DE["teufelsschleuderers"] = { word = "Teufelsschleuderers", translation = "fel Slingers", note = "" }
+WordHunterWoW_Dictionary_DE["teufelsschlitzen"] = { word = "Teufelsschlitzen", translation = "fel slits", note = "" }
+WordHunterWoW_Dictionary_DE["teufelsschmettern"] = { word = "Teufelsschmettern", translation = "fel smash", note = "" }
+WordHunterWoW_Dictionary_DE["teufelsschmieden"] = { word = "Teufelsschmieden", translation = "fel Forge", note = "" }
+WordHunterWoW_Dictionary_DE["teufelsschock"] = { word = "Teufelsschock", translation = "fel shock", note = "" }
+WordHunterWoW_Dictionary_DE["teufelsschockbombardement"] = { word = "Teufelsschockbombardement", translation = "fel shock bombing", note = "" }
+WordHunterWoW_Dictionary_DE["teufelsschuss"] = { word = "Teufelsschuss", translation = "fel shot", note = "" }
+WordHunterWoW_Dictionary_DE["teufelsseelengamaschen"] = { word = "Teufelsseelengamaschen", translation = "fel Soul Leggings", note = "" }
+WordHunterWoW_Dictionary_DE["teufelsseelengelenkbänder"] = { word = "Teufelsseelengelenkbänder", translation = "fel Soul bracers", note = "" }
+WordHunterWoW_Dictionary_DE["teufelsseelengugel"] = { word = "Teufelsseelengugel", translation = "fel Soul Cowl", note = "" }
+WordHunterWoW_Dictionary_DE["teufelsseelenhandlappen"] = { word = "Teufelsseelenhandlappen", translation = "fel Soul Handwraps", note = "" }
+WordHunterWoW_Dictionary_DE["teufelsseelenkordel"] = { word = "Teufelsseelenkordel", translation = "fel soul cord", note = "" }
+WordHunterWoW_Dictionary_DE["teufelsseelenrobe"] = { word = "Teufelsseelenrobe", translation = "fel Soul Robe", note = "" }
+WordHunterWoW_Dictionary_DE["teufelsseelensandalen"] = { word = "Teufelsseelensandalen", translation = "fel soul sandals", note = "" }
+WordHunterWoW_Dictionary_DE["teufelsseelenschulterpolster"] = { word = "Teufelsseelenschulterpolster", translation = "felsoul shoulder pads", note = "" }
+WordHunterWoW_Dictionary_DE["teufelssense"] = { word = "Teufelssense", translation = "fel scythe", note = "" }
+WordHunterWoW_Dictionary_DE["teufelssplittermeteor"] = { word = "Teufelssplittermeteor", translation = "fel Shard Meteor", note = "" }
+WordHunterWoW_Dictionary_DE["teufelsstampfen"] = { word = "Teufelsstampfen", translation = "fel stomp", note = "" }
+WordHunterWoW_Dictionary_DE["teufelsurtum"] = { word = "Teufelsurtum", translation = "fel primordium; fel relic", note = "" }
+WordHunterWoW_Dictionary_DE["teufelsverbindung"] = { word = "Teufelsverbindung", translation = "fel connection", note = "" }
+WordHunterWoW_Dictionary_DE["teufelsverfolgung"] = { word = "Teufelsverfolgung", translation = "fel persecution", note = "" }
+WordHunterWoW_Dictionary_DE["tharians"] = { word = "Tharians", translation = "Tharian's", note = "genitive of Tharian" }
+WordHunterWoW_Dictionary_DE["theatervorhänge"] = { word = "Theatervorhänge", translation = "theater curtains", note = "" }
+WordHunterWoW_Dictionary_DE["thekas"] = { word = "Thekas", translation = "thecas", note = "" }
+WordHunterWoW_Dictionary_DE["thermalauftrieb"] = { word = "Thermalauftrieb", translation = "thermal buoyancy", note = "" }
+WordHunterWoW_Dictionary_DE["thermalsprung"] = { word = "Thermalsprung", translation = "thermal jump", note = "" }
+WordHunterWoW_Dictionary_DE["thorbias"] = { word = "Thorbias", translation = "Thorbia's", note = "genitive of Thorbia" }
+WordHunterWoW_Dictionary_DE["thoriumader"] = { word = "Thoriumader", translation = "thorium vein", note = "" }
+WordHunterWoW_Dictionary_DE["thoriumcestus"] = { word = "Thoriumcestus", translation = "thorium cestus", note = "" }
+WordHunterWoW_Dictionary_DE["thoriumgrossstreitkolben"] = { word = "Thoriumgroßstreitkolben", translation = "thorium mace", note = "" }
+WordHunterWoW_Dictionary_DE["thoriumplattengehäusen"] = { word = "Thoriumplattengehäusen", translation = "thorium plate housings", note = "" }
+WordHunterWoW_Dictionary_DE["thoriumsabatons"] = { word = "Thoriumsabatons", translation = "thorium sabatons", note = "" }
+WordHunterWoW_Dictionary_DE["thoriumstangenaxt"] = { word = "Thoriumstangenaxt", translation = "thorium pole axe", note = "" }
+WordHunterWoW_Dictionary_DE["thoriumstulpen"] = { word = "Thoriumstulpen", translation = "thorium gauntlets", note = "" }
+WordHunterWoW_Dictionary_DE["thoriumvorkommen"] = { word = "Thoriumvorkommen", translation = "thorium deposits", note = "" }
+WordHunterWoW_Dictionary_DE["thras"] = { word = "Thras", translation = "Thra's", note = "genitive of Thra" }
+WordHunterWoW_Dictionary_DE["thrashs"] = { word = "Thrashs", translation = "thrash", note = "" }
+WordHunterWoW_Dictionary_DE["thunderhorns"] = { word = "Thunderhorns", translation = "Thunderhorn's", note = "genitive of Thunderhorn" }
+WordHunterWoW_Dictionary_DE["thunds"] = { word = "Thunds", translation = "Thund's", note = "genitive of Thund" }
+WordHunterWoW_Dictionary_DE["tickender"] = { word = "tickender", translation = "ticking", note = "" }
+WordHunterWoW_Dictionary_DE["tiefen-meister"] = { word = "Tiefen-Meister", translation = "deep Master", note = "" }
+WordHunterWoW_Dictionary_DE["tiefenbrand"] = { word = "Tiefenbrand", translation = "deep burn", note = "" }
+WordHunterWoW_Dictionary_DE["tiefenflorabindungen"] = { word = "Tiefenflorabindungen", translation = "deep flora connections", note = "" }
+WordHunterWoW_Dictionary_DE["tiefengrabhügel"] = { word = "Tiefengrabhügel", translation = "deep burial mounds", note = "" }
+WordHunterWoW_Dictionary_DE["tiefengrabhügeln"] = { word = "Tiefengrabhügeln", translation = "deep burial mounds", note = "" }
+WordHunterWoW_Dictionary_DE["tiefengruftbeinkleider"] = { word = "Tiefengruftbeinkleider", translation = "deep Crypt Leggings", note = "" }
+WordHunterWoW_Dictionary_DE["tiefenherrschaft"] = { word = "Tiefenherrschaft", translation = "deep dominion", note = "" }
+WordHunterWoW_Dictionary_DE["tiefenläufer"] = { word = "Tiefenläufer", translation = "deep Runner", note = "" }
+WordHunterWoW_Dictionary_DE["tiefenritualgürtel"] = { word = "Tiefenritualgürtel", translation = "deep ritual belt", note = "" }
+WordHunterWoW_Dictionary_DE["tiefenschacht"] = { word = "Tiefenschacht", translation = "deep well", note = "" }
+WordHunterWoW_Dictionary_DE["tiefenschmiere"] = { word = "Tiefenschmiere", translation = "deep grease", note = "" }
+WordHunterWoW_Dictionary_DE["tiefentauchertank"] = { word = "Tiefentauchertank", translation = "deep diving tank", note = "" }
+WordHunterWoW_Dictionary_DE["tiefgehende"] = { word = "tiefgehende", translation = "profound", note = "" }
+WordHunterWoW_Dictionary_DE["tiefgrün"] = { word = "Tiefgrün", translation = "deep green", note = "" }
+WordHunterWoW_Dictionary_DE["tiefholzbrustplatte"] = { word = "Tiefholzbrustplatte", translation = "deep wood breastplate", note = "" }
+WordHunterWoW_Dictionary_DE["tiefholzhandschuhe"] = { word = "Tiefholzhandschuhe", translation = "deepwood gloves", note = "" }
+WordHunterWoW_Dictionary_DE["tiefholzhelm"] = { word = "Tiefholzhelm", translation = "deepwood helmet", note = "" }
+WordHunterWoW_Dictionary_DE["tiefholzhose"] = { word = "Tiefholzhose", translation = "deepwood pants", note = "" }
+WordHunterWoW_Dictionary_DE["tiefholzstiefel"] = { word = "Tiefholzstiefel", translation = "deepwood boots", note = "" }
+WordHunterWoW_Dictionary_DE["tieflandwindschreiter"] = { word = "Tieflandwindschreiter", translation = "lowland Windstrider", note = "" }
+WordHunterWoW_Dictionary_DE["tieflandwindschreiterfilet"] = { word = "Tieflandwindschreiterfilet", translation = "lowland windstrider fillet", note = "" }
+WordHunterWoW_Dictionary_DE["tieflandwindschreiterfilets"] = { word = "Tieflandwindschreiterfilets", translation = "lowland windstrider fillets", note = "" }
+WordHunterWoW_Dictionary_DE["tiefschrei"] = { word = "Tiefschrei", translation = "deep scream", note = "" }
+WordHunterWoW_Dictionary_DE["tiefseekriegern"] = { word = "Tiefseekriegern", translation = "deep sea warriors", note = "" }
+WordHunterWoW_Dictionary_DE["tiefseetaucherhelms"] = { word = "Tiefseetaucherhelms", translation = "deep sea diving helmet", note = "" }
+WordHunterWoW_Dictionary_DE["tiefseewatstiefel"] = { word = "Tiefseewatstiefel", translation = "deep sea wading boots", note = "" }
+WordHunterWoW_Dictionary_DE["tieftaschenbeutel"] = { word = "Tieftaschenbeutel", translation = "deep pocket bag", note = "" }
+WordHunterWoW_Dictionary_DE["tierbindungsrobe"] = { word = "Tierbindungsrobe", translation = "animal bonding robe", note = "" }
+WordHunterWoW_Dictionary_DE["tierfährtenlesen"] = { word = "Tierfährtenlesen", translation = "animal tracking reading", note = "" }
+WordHunterWoW_Dictionary_DE["tierisch"] = { word = "Tierisch", translation = "animal", note = "" }
+WordHunterWoW_Dictionary_DE["tierkekse"] = { word = "Tierkekse", translation = "animal cookies", note = "" }
+WordHunterWoW_Dictionary_DE["tigerpelz"] = { word = "Tigerpelz", translation = "tiger fur", note = "" }
+WordHunterWoW_Dictionary_DE["tigerrekrut"] = { word = "Tigerrekrut", translation = "tiger Recruit", note = "" }
+WordHunterWoW_Dictionary_DE["tigerzahns"] = { word = "Tigerzahns", translation = "tiger Tooth", note = "" }
+WordHunterWoW_Dictionary_DE["timolains"] = { word = "Timolains", translation = "Timolain's", note = "genitive of Timolain" }
+WordHunterWoW_Dictionary_DE["tims"] = { word = "Tims", translation = "Tim's", note = "genitive of Tim" }
+WordHunterWoW_Dictionary_DE["tintenausbruch"] = { word = "Tintenausbruch", translation = "ink burst", note = "" }
+WordHunterWoW_Dictionary_DE["tintenfarben"] = { word = "Tintenfarben", translation = "ink colors", note = "" }
+WordHunterWoW_Dictionary_DE["tintenherz"] = { word = "Tintenherz", translation = "inkheart", note = "" }
+WordHunterWoW_Dictionary_DE["todesvisionen"] = { word = "Todesvisionen", translation = "death visions", note = "" }
+WordHunterWoW_Dictionary_DE["todschlunds"] = { word = "Todschlunds", translation = "deathmaw", note = "" }
+WordHunterWoW_Dictionary_DE["togen"] = { word = "Togen", translation = "togas", note = "" }
+WordHunterWoW_Dictionary_DE["tollars"] = { word = "Tollars", translation = "Tollar's", note = "genitive of Tollar" }
+WordHunterWoW_Dictionary_DE["tonika"] = { word = "Tonika", translation = "tonic", note = "" }
+WordHunterWoW_Dictionary_DE["torghastfreundschaft"] = { word = "Torghastfreundschaft", translation = "torghast friendship", note = "" }
+WordHunterWoW_Dictionary_DE["torhaus"] = { word = "Torhaus", translation = "gatehouse", note = "" }
+WordHunterWoW_Dictionary_DE["torhauses"] = { word = "Torhauses", translation = "gatehouse", note = "" }
+WordHunterWoW_Dictionary_DE["torhauslieferung"] = { word = "Torhauslieferung", translation = "gatehouse delivery", note = "" }
+WordHunterWoW_Dictionary_DE["tornadotritt"] = { word = "Tornadotritt", translation = "tornado kick", note = "" }
+WordHunterWoW_Dictionary_DE["torpedorakete"] = { word = "Torpedorakete", translation = "torpedo rocket", note = "" }
+WordHunterWoW_Dictionary_DE["totemaffinität"] = { word = "Totemaffinität", translation = "totem Affinity", note = "" }
+WordHunterWoW_Dictionary_DE["totemikerkopfstück"] = { word = "Totemikerkopfstück", translation = "totemic headpiece", note = "" }
+WordHunterWoW_Dictionary_DE["totemikerledergamaschen"] = { word = "Totemikerledergamaschen", translation = "totemic leather leggings", note = "" }
+WordHunterWoW_Dictionary_DE["totemikerledergürtel"] = { word = "Totemikerledergürtel", translation = "totemic leather belt", note = "" }
+WordHunterWoW_Dictionary_DE["totemikerlederhandschuhe"] = { word = "Totemikerlederhandschuhe", translation = "totemic leather gloves", note = "" }
+WordHunterWoW_Dictionary_DE["totemikerlederhelm"] = { word = "Totemikerlederhelm", translation = "totemic leather helmet", note = "" }
+WordHunterWoW_Dictionary_DE["totemikerlederhose"] = { word = "Totemikerlederhose", translation = "totemic leather pants", note = "" }
+WordHunterWoW_Dictionary_DE["totemikerlederkapuze"] = { word = "Totemikerlederkapuze", translation = "totemic leather hood", note = "" }
+WordHunterWoW_Dictionary_DE["totemikerlederrüstung"] = { word = "Totemikerlederrüstung", translation = "totemic leather armor", note = "" }
+WordHunterWoW_Dictionary_DE["totemikerlederstiefel"] = { word = "Totemikerlederstiefel", translation = "totemic leather boots", note = "" }
+WordHunterWoW_Dictionary_DE["totemikerledertunika"] = { word = "Totemikerledertunika", translation = "totemic leather tunic", note = "" }
+WordHunterWoW_Dictionary_DE["totemrufers"] = { word = "Totemrufers", translation = "totemcaller", note = "" }
+WordHunterWoW_Dictionary_DE["totemtasche"] = { word = "Totemtasche", translation = "totem bag", note = "" }
+WordHunterWoW_Dictionary_DE["totenwacht"] = { word = "Totenwacht", translation = "deathwatch", note = "" }
+WordHunterWoW_Dictionary_DE["totkopfklinge"] = { word = "Totkopfklinge", translation = "deadhead Blade", note = "" }
+WordHunterWoW_Dictionary_DE["toxinextraktor"] = { word = "Toxinextraktor", translation = "toxin extractor", note = "" }
+WordHunterWoW_Dictionary_DE["toxinnova"] = { word = "Toxinnova", translation = "toxin nova", note = "" }
+WordHunterWoW_Dictionary_DE["toxinstudie"] = { word = "Toxinstudie", translation = "toxin study", note = "" }
+WordHunterWoW_Dictionary_DE["trankertrag"] = { word = "Trankertrag", translation = "potion yield", note = "" }
+WordHunterWoW_Dictionary_DE["tiraners"] = { word = "Tiraners", translation = "Tiraner's", note = "genitive of Tiraner" }
+WordHunterWoW_Dictionary_DE["tiranischer"] = { word = "Tiranischer", translation = "tiranian", note = "" }
+WordHunterWoW_Dictionary_DE["tischlein"] = { word = "Tischlein", translation = "little table", note = "" }
+WordHunterWoW_Dictionary_DE["titanenartefakten"] = { word = "Titanenartefakten", translation = "Titan artifacts", note = "" }
+WordHunterWoW_Dictionary_DE["titanenberührtes"] = { word = "Titanenberührtes", translation = "titan-touched", note = "" }
+WordHunterWoW_Dictionary_DE["titanengefängnis"] = { word = "Titanengefängnis", translation = "Titan prison", note = "" }
+WordHunterWoW_Dictionary_DE["titanengeschmiedeten"] = { word = "titanengeschmiedeten", translation = "titanium forged", note = "" }
+WordHunterWoW_Dictionary_DE["titanensprungplattform"] = { word = "Titanensprungplattform", translation = "Titan Jump Platform", note = "" }
+WordHunterWoW_Dictionary_DE["titanosaurusschuppenanhänger"] = { word = "Titanosaurusschuppenanhänger", translation = "titanosaurus scale pendant", note = "" }
+WordHunterWoW_Dictionary_DE["titelkampf"] = { word = "Titelkampf", translation = "title fight", note = "" }
+WordHunterWoW_Dictionary_DE["tobernit"] = { word = "Tobernit", translation = "tobernite", note = "" }
+WordHunterWoW_Dictionary_DE["todesatem"] = { word = "Todesatem", translation = "death breath", note = "" }
+WordHunterWoW_Dictionary_DE["todesbindungen"] = { word = "Todesbindungen", translation = "death Bonds", note = "" }
+WordHunterWoW_Dictionary_DE["todesblitzrisse"] = { word = "Todesblitzrisse", translation = "deathbolt Cracks", note = "" }
+WordHunterWoW_Dictionary_DE["todesbote"] = { word = "Todesbote", translation = "messenger of death", note = "" }
+WordHunterWoW_Dictionary_DE["todesengel"] = { word = "Todesengel", translation = "angel of Death", note = "" }
+WordHunterWoW_Dictionary_DE["todesfrostrüstung"] = { word = "Todesfrostrüstung", translation = "deathfrost Armor", note = "" }
+WordHunterWoW_Dictionary_DE["todesheulers"] = { word = "Todesheulers", translation = "death Howlers", note = "" }
+WordHunterWoW_Dictionary_DE["todeskegel"] = { word = "Todeskegel", translation = "cone of Death", note = "" }
+WordHunterWoW_Dictionary_DE["todeskriechers"] = { word = "Todeskriechers", translation = "death creeper", note = "" }
+WordHunterWoW_Dictionary_DE["todeskrämpfe"] = { word = "Todeskrämpfe", translation = "death cramps", note = "" }
+WordHunterWoW_Dictionary_DE["todeslinse"] = { word = "Todeslinse", translation = "death lens", note = "" }
+WordHunterWoW_Dictionary_DE["todesorkan"] = { word = "Todesorkan", translation = "death hurricane", note = "" }
+WordHunterWoW_Dictionary_DE["todespropheten"] = { word = "Todespropheten", translation = "prophets of death", note = "" }
+WordHunterWoW_Dictionary_DE["todesraunens"] = { word = "Todesraunens", translation = "death whispers", note = "" }
+WordHunterWoW_Dictionary_DE["todesregen"] = { word = "Todesregen", translation = "death rain", note = "" }
+WordHunterWoW_Dictionary_DE["todesritterklassenset"] = { word = "Todesritterklassenset", translation = "death Knight Class Set", note = "" }
+WordHunterWoW_Dictionary_DE["todessehers"] = { word = "Todessehers", translation = "death seer", note = "" }
+WordHunterWoW_Dictionary_DE["todesspirale"] = { word = "Todesspirale", translation = "death spiral", note = "" }
+WordHunterWoW_Dictionary_DE["todesstössen"] = { word = "Todesstößen", translation = "death blows", note = "" }
+WordHunterWoW_Dictionary_DE["tranktalent"] = { word = "Tranktalent", translation = "potion talent", note = "" }
+WordHunterWoW_Dictionary_DE["transfomieren"] = { word = "Transfomieren", translation = "transform", note = "" }
+WordHunterWoW_Dictionary_DE["transformativer"] = { word = "Transformativer", translation = "more transformative", note = "" }
+WordHunterWoW_Dictionary_DE["transmogrifikationen"] = { word = "Transmogrifikationen", translation = "transmogrifications", note = "" }
+WordHunterWoW_Dictionary_DE["transmogrifikationspolarität"] = { word = "Transmogrifikationspolarität", translation = "transmogrification polarity", note = "" }
+WordHunterWoW_Dictionary_DE["transmogrifikationsset"] = { word = "Transmogrifikationsset", translation = "transmogrification set", note = "" }
+WordHunterWoW_Dictionary_DE["transmogrifiziert"] = { word = "Transmogrifiziert", translation = "transmogrified", note = "" }
+WordHunterWoW_Dictionary_DE["transmutagene"] = { word = "Transmutagene", translation = "transmutagens", note = "" }
+WordHunterWoW_Dictionary_DE["transmutagenen"] = { word = "Transmutagenen", translation = "transmutagens", note = "" }
+WordHunterWoW_Dictionary_DE["transmutagenertrag"] = { word = "Transmutagenertrag", translation = "transmutagen yield", note = "" }
+WordHunterWoW_Dictionary_DE["transmutationsaufladungen"] = { word = "Transmutationsaufladungen", translation = "transmutation charges", note = "" }
+WordHunterWoW_Dictionary_DE["transportbatterie"] = { word = "Transportbatterie", translation = "transport battery", note = "" }
+WordHunterWoW_Dictionary_DE["transportgeschwindigkeit"] = { word = "Transportgeschwindigkeit", translation = "transport speed", note = "" }
+WordHunterWoW_Dictionary_DE["transportportal"] = { word = "Transportportal", translation = "transport portal", note = "" }
+WordHunterWoW_Dictionary_DE["transzendiert"] = { word = "transzendiert", translation = "transcended", note = "" }
+WordHunterWoW_Dictionary_DE["trauerfackel"] = { word = "Trauerfackel", translation = "mourning torch", note = "" }
+WordHunterWoW_Dictionary_DE["trauerschleier"] = { word = "Trauerschleier", translation = "mourning veil", note = "" }
+WordHunterWoW_Dictionary_DE["traumbalgarmschienen"] = { word = "Traumbalgarmschienen", translation = "dreambalarm bracers", note = "" }
+WordHunterWoW_Dictionary_DE["traumbalgarmsplinte"] = { word = "Traumbalgarmsplinte", translation = "dream bellows splints", note = "" }
+WordHunterWoW_Dictionary_DE["traumbalgbeinschützer"] = { word = "Traumbalgbeinschützer", translation = "dreamhide Legguards", note = "" }
+WordHunterWoW_Dictionary_DE["traumbalgbrustplatte"] = { word = "Traumbalgbrustplatte", translation = "dreamhide Breastplate", note = "" }
+WordHunterWoW_Dictionary_DE["traumbalgfusslappen"] = { word = "Traumbalgfußlappen", translation = "dream hide footcloth", note = "" }
+WordHunterWoW_Dictionary_DE["traumbalggamaschen"] = { word = "Traumbalggamaschen", translation = "dreamhide leggings", note = "" }
+WordHunterWoW_Dictionary_DE["traumbalggurt"] = { word = "Traumbalggurt", translation = "dreamhide Belt", note = "" }
+WordHunterWoW_Dictionary_DE["traumbalghandschuhe"] = { word = "Traumbalghandschuhe", translation = "dreamhide Gloves", note = "" }
+WordHunterWoW_Dictionary_DE["traumbalghelm"] = { word = "Traumbalghelm", translation = "dreamhide helmet", note = "" }
+WordHunterWoW_Dictionary_DE["traumbalgkopfschutz"] = { word = "Traumbalgkopfschutz", translation = "dreamhide Headguard", note = "" }
+WordHunterWoW_Dictionary_DE["traumbalgschiftung"] = { word = "Traumbalgschiftung", translation = "dreamhide Spaulders", note = "" }
+WordHunterWoW_Dictionary_DE["traumbalgschultern"] = { word = "Traumbalgschultern", translation = "dreamhide Shoulders", note = "" }
+WordHunterWoW_Dictionary_DE["traumbalgstiefel"] = { word = "Traumbalgstiefel", translation = "dream brat boots", note = "" }
+WordHunterWoW_Dictionary_DE["traumbalgstulpen"] = { word = "Traumbalgstulpen", translation = "dreamhide Gauntlets", note = "" }
+WordHunterWoW_Dictionary_DE["traumbalgtaillenschutz"] = { word = "Traumbalgtaillenschutz", translation = "dream bellows waist protection", note = "" }
+WordHunterWoW_Dictionary_DE["traumbalgtunika"] = { word = "Traumbalgtunika", translation = "dreamhide tunic", note = "" }
+WordHunterWoW_Dictionary_DE["traumblüte"] = { word = "Traumblüte", translation = "dream blossom", note = "" }
+WordHunterWoW_Dictionary_DE["traumeinstimmung"] = { word = "Traumeinstimmung", translation = "dream attunement", note = "" }
+WordHunterWoW_Dictionary_DE["traumfall"] = { word = "Traumfall", translation = "dream case", note = "" }
+WordHunterWoW_Dictionary_DE["traumgebunden"] = { word = "Traumgebunden", translation = "dreambound", note = "" }
+WordHunterWoW_Dictionary_DE["traumgift"] = { word = "Traumgift", translation = "dream poison", note = "" }
+WordHunterWoW_Dictionary_DE["traumloses"] = { word = "Traumloses", translation = "dreamless", note = "" }
+WordHunterWoW_Dictionary_DE["traumreissen"] = { word = "Traumreißen", translation = "dream tearing", note = "" }
+WordHunterWoW_Dictionary_DE["traumsprunganleitung"] = { word = "Traumsprunganleitung", translation = "dream jump instructions", note = "" }
+WordHunterWoW_Dictionary_DE["traumsprungbecken"] = { word = "Traumsprungbecken", translation = "dream diving pool", note = "" }
+WordHunterWoW_Dictionary_DE["traumstab"] = { word = "Traumstab", translation = "dream stick", note = "" }
+WordHunterWoW_Dictionary_DE["traumwandlerrüstung"] = { word = "Traumwandlerrüstung", translation = "dreamwalker armor", note = "" }
+WordHunterWoW_Dictionary_DE["traumwächteremblem"] = { word = "Traumwächteremblem", translation = "dream Guardian emblem", note = "" }
+WordHunterWoW_Dictionary_DE["traumzweigzauberstab"] = { word = "Traumzweigzauberstab", translation = "dream branch wand", note = "" }
+WordHunterWoW_Dictionary_DE["treantmuisak"] = { word = "Treantmuisak", translation = "Treantmuisak", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["treanttöter"] = { word = "Treanttöter", translation = "treant Slayer", note = "" }
+WordHunterWoW_Dictionary_DE["treibgasbrand"] = { word = "Treibgasbrand", translation = "propellant fire", note = "" }
+WordHunterWoW_Dictionary_DE["treibholzzerkracher"] = { word = "Treibholzzerkracher", translation = "driftwood cracker", note = "" }
+WordHunterWoW_Dictionary_DE["trennender"] = { word = "Trennender", translation = "more divisive", note = "" }
+WordHunterWoW_Dictionary_DE["trennendes"] = { word = "Trennendes", translation = "separating", note = "" }
+WordHunterWoW_Dictionary_DE["tresorkette"] = { word = "Tresorkette", translation = "safe chain", note = "" }
+WordHunterWoW_Dictionary_DE["treueste"] = { word = "treueste", translation = "most loyal", note = "" }
+WordHunterWoW_Dictionary_DE["trevans"] = { word = "Trevans", translation = "Trevan's", note = "genitive of Trevan" }
+WordHunterWoW_Dictionary_DE["triagetee"] = { word = "Triagetee", translation = "triage tea", note = "" }
+WordHunterWoW_Dictionary_DE["triceratops"] = { word = "Triceratops", translation = "Triceratop's", note = "genitive of Triceratop" }
+WordHunterWoW_Dictionary_DE["triefender"] = { word = "Triefender", translation = "dripping", note = "" }
+WordHunterWoW_Dictionary_DE["trinkflasche"] = { word = "Trinkflasche", translation = "drinking bottle", note = "" }
+WordHunterWoW_Dictionary_DE["trinkwasserprobe"] = { word = "Trinkwasserprobe", translation = "drinking water sample", note = "" }
+WordHunterWoW_Dictionary_DE["triumviratshochwache"] = { word = "Triumviratshochwache", translation = "triumvirate High Guard", note = "" }
+WordHunterWoW_Dictionary_DE["triviales"] = { word = "triviales", translation = "trivial", note = "" }
+WordHunterWoW_Dictionary_DE["trogg-weste"] = { word = "Trogg-Weste", translation = "trogg vest", note = "" }
+WordHunterWoW_Dictionary_DE["troggkollegen"] = { word = "Troggkollegen", translation = "trogg colleagues", note = "" }
+WordHunterWoW_Dictionary_DE["troggzepter"] = { word = "Troggzepter", translation = "trough scepter", note = "" }
+WordHunterWoW_Dictionary_DE["trollanhänger"] = { word = "Trollanhänger", translation = "Troll pendant", note = "" }
+WordHunterWoW_Dictionary_DE["trollblutelixir"] = { word = "Trollblutelixir", translation = "Troll Blood Elixir", note = "" }
+WordHunterWoW_Dictionary_DE["trollgrind"] = { word = "Trollgrind", translation = "Trollgrind", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["trollkriegsgürtel"] = { word = "Trollkriegsgürtel", translation = "Troll War Belt", note = "" }
+WordHunterWoW_Dictionary_DE["trolltüftelei"] = { word = "Trolltüftelei", translation = "Troll tinkering", note = "" }
+WordHunterWoW_Dictionary_DE["trommelkreis"] = { word = "Trommelkreis", translation = "drum circle", note = "" }
+WordHunterWoW_Dictionary_DE["trommelschlag"] = { word = "Trommelschlag", translation = "drum beat", note = "" }
+WordHunterWoW_Dictionary_DE["trophäengürtel"] = { word = "Trophäengürtel", translation = "trophy belt", note = "" }
+WordHunterWoW_Dictionary_DE["trophäenschwert"] = { word = "Trophäenschwert", translation = "trophy sword", note = "" }
+WordHunterWoW_Dictionary_DE["trostloses"] = { word = "Trostloses", translation = "desolate", note = "" }
+WordHunterWoW_Dictionary_DE["trotzigen"] = { word = "trotzigen", translation = "defiant", note = "" }
+WordHunterWoW_Dictionary_DE["truppenanforderung"] = { word = "Truppenanforderung", translation = "troop Requirement", note = "" }
+WordHunterWoW_Dictionary_DE["tränketasche"] = { word = "Tränketasche", translation = "drinking bag", note = "" }
+WordHunterWoW_Dictionary_DE["tröpfelndes"] = { word = "Tröpfelndes", translation = "dribbling", note = "" }
+WordHunterWoW_Dictionary_DE["trügerischer"] = { word = "Trügerischer", translation = "more deceptive", note = "" }
+WordHunterWoW_Dictionary_DE["tumults"] = { word = "Tumults", translation = "tumult", note = "" }
+WordHunterWoW_Dictionary_DE["tunichtgut-besatzung"] = { word = "Tunichtgut-Besatzung", translation = "good-for-nothing crew", note = "" }
+WordHunterWoW_Dictionary_DE["tunkt"] = { word = "Tunkt", translation = "does", note = "" }
+WordHunterWoW_Dictionary_DE["tunnelnetzzange"] = { word = "Tunnelnetzzange", translation = "tunnel net pliers", note = "" }
+WordHunterWoW_Dictionary_DE["turmalin"] = { word = "Turmalin", translation = "tourmaline", note = "" }
+WordHunterWoW_Dictionary_DE["turmhoch"] = { word = "Turmhoch", translation = "tower high", note = "" }
+WordHunterWoW_Dictionary_DE["turmstellung"] = { word = "Turmstellung", translation = "tower position", note = "" }
+WordHunterWoW_Dictionary_DE["turmstiefel"] = { word = "Turmstiefel", translation = "tower boots", note = "" }
+WordHunterWoW_Dictionary_DE["tuskarrfischparty"] = { word = "Tuskarrfischparty", translation = "tuskarr fish party", note = "" }
+WordHunterWoW_Dictionary_DE["tuskarrparty"] = { word = "Tuskarrparty", translation = "tuskarr party", note = "" }
+WordHunterWoW_Dictionary_DE["twilight-anschein"] = { word = "Twilight-Anschein", translation = "Twilight semblance", note = "" }
+WordHunterWoW_Dictionary_DE["twilight-initianden"] = { word = "Twilight-Initianden", translation = "Twilight Initiates", note = "" }
+WordHunterWoW_Dictionary_DE["twilight-knecht"] = { word = "Twilight-Knecht", translation = "Twilight servant", note = "" }
+WordHunterWoW_Dictionary_DE["twilight-ritualisten"] = { word = "Twilight-Ritualisten", translation = "Twilight ritualists", note = "" }
+WordHunterWoW_Dictionary_DE["twilight-ritualkreisen"] = { word = "Twilight-Ritualkreisen", translation = "Twilight ritual circles", note = "" }
+WordHunterWoW_Dictionary_DE["twilight-vollstreckers"] = { word = "Twilight-Vollstreckers", translation = "Twilight Enforcer", note = "" }
+WordHunterWoW_Dictionary_DE["twilightarmreif"] = { word = "Twilightarmreif", translation = "Twilight bangle", note = "" }
+WordHunterWoW_Dictionary_DE["twilightbarriere"] = { word = "Twilightbarriere", translation = "Twilight barrier", note = "" }
+WordHunterWoW_Dictionary_DE["twilightcharme"] = { word = "Twilightcharme", translation = "Twilight charm", note = "" }
+WordHunterWoW_Dictionary_DE["twilightfingerknochen"] = { word = "Twilightfingerknochen", translation = "Twilight finger bones", note = "" }
+WordHunterWoW_Dictionary_DE["twilightfoliant"] = { word = "Twilightfoliant", translation = "Twilight Tome", note = "" }
+WordHunterWoW_Dictionary_DE["twilightfürstgurt"] = { word = "Twilightfürstgurt", translation = "Twilight Lord Girth", note = "" }
+WordHunterWoW_Dictionary_DE["twilighthammer"] = { word = "Twilighthammer", translation = "Twilight's Hammer", note = "" }
+WordHunterWoW_Dictionary_DE["twilightminenlicht"] = { word = "Twilightminenlicht", translation = "Twilight mine light", note = "" }
+WordHunterWoW_Dictionary_DE["twilightoberanführers"] = { word = "Twilightoberanführers", translation = "Twilight overlord", note = "" }
+WordHunterWoW_Dictionary_DE["twilightschlüssel"] = { word = "Twilightschlüssel", translation = "Twilight key", note = "" }
+WordHunterWoW_Dictionary_DE["twilightschmiedehammer"] = { word = "Twilightschmiedehammer", translation = "Twilight blacksmith's hammer", note = "" }
+WordHunterWoW_Dictionary_DE["twilightschnitzer"] = { word = "Twilightschnitzer", translation = "Twilight carver", note = "" }
+WordHunterWoW_Dictionary_DE["twilightschreiben"] = { word = "Twilightschreiben", translation = "Twilight writing", note = "" }
+WordHunterWoW_Dictionary_DE["twilightseite"] = { word = "Twilightseite", translation = "Twilight page", note = "" }
+WordHunterWoW_Dictionary_DE["twilightspäherbericht"] = { word = "Twilightspäherbericht", translation = "Twilight Scout Report", note = "" }
+WordHunterWoW_Dictionary_DE["tyrannische"] = { word = "Tyrannische", translation = "tyrannical", note = "" }
+WordHunterWoW_Dictionary_DE["tägt"] = { word = "Tägt", translation = "days", note = "" }
+WordHunterWoW_Dictionary_DE["täuschers"] = { word = "Täuschers", translation = "deceiver", note = "" }
+WordHunterWoW_Dictionary_DE["tötungs"] = { word = "Tötungs", translation = "killing", note = "" }
+WordHunterWoW_Dictionary_DE["tötungsdrang"] = { word = "Tötungsdrang", translation = "urge to kill", note = "" }
+WordHunterWoW_Dictionary_DE["tötungswertung"] = { word = "Tötungswertung", translation = "kill rating", note = "" }
+WordHunterWoW_Dictionary_DE["tüfteleifunktionalität"] = { word = "Tüfteleifunktionalität", translation = "tinkering functionality", note = "" }
+WordHunterWoW_Dictionary_DE["tüftlermeisters"] = { word = "Tüftlermeisters", translation = "master tinkerer", note = "" }
+WordHunterWoW_Dictionary_DE["u-boote"] = { word = "U-Boote", translation = "submarines", note = "" }
+WordHunterWoW_Dictionary_DE["uhu"] = { word = "Uhu", translation = "eagle owl", note = "largest European owl species" }
+WordHunterWoW_Dictionary_DE["ukkos"] = { word = "Ukkos", translation = "Ukko's", note = "genitive of Ukko" }
+WordHunterWoW_Dictionary_DE["uktas"] = { word = "Uktas", translation = "Ukta's", note = "genitive of Ukta" }
+WordHunterWoW_Dictionary_DE["uldamans"] = { word = "Uldamans", translation = "Uldaman's", note = "genitive of Uldaman" }
+WordHunterWoW_Dictionary_DE["ulmpfotes"] = { word = "Ulmpfotes", translation = "elmpaw", note = "" }
+WordHunterWoW_Dictionary_DE["ulna"] = { word = "Ulna", translation = "ulna", note = "" }
+WordHunterWoW_Dictionary_DE["ultrahogger"] = { word = "Ultrahogger", translation = "Ultrahogger", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["ultraleichten"] = { word = "ultraleichten", translation = "ultralight", note = "" }
+WordHunterWoW_Dictionary_DE["ultraleichter"] = { word = "Ultraleichter", translation = "ultralight", note = "" }
+WordHunterWoW_Dictionary_DE["ultramacht"] = { word = "Ultramacht", translation = "ultrapower", note = "" }
+WordHunterWoW_Dictionary_DE["umbra"] = { word = "Umbra", translation = "umbra", note = "" }
+WordHunterWoW_Dictionary_DE["umbrablitz"] = { word = "Umbrablitz", translation = "umbra Lightning", note = "" }
+WordHunterWoW_Dictionary_DE["umbrabrauner"] = { word = "Umbrabrauner", translation = "umber brown", note = "" }
+WordHunterWoW_Dictionary_DE["umbralausstoss"] = { word = "Umbralausstoß", translation = "umbral emission", note = "" }
+WordHunterWoW_Dictionary_DE["umbralbollwerk"] = { word = "Umbralbollwerk", translation = "umbral bulwark", note = "" }
+WordHunterWoW_Dictionary_DE["umbraldurchdringung"] = { word = "Umbraldurchdringung", translation = "umbral penetration", note = "" }
+WordHunterWoW_Dictionary_DE["umbralejektion"] = { word = "Umbralejektion", translation = "umbral ejection", note = "" }
+WordHunterWoW_Dictionary_DE["umbralentlüftung"] = { word = "Umbralentlüftung", translation = "umbral venting", note = "" }
+WordHunterWoW_Dictionary_DE["umbraleruption"] = { word = "Umbraleruption", translation = "umbral eruption", note = "" }
+WordHunterWoW_Dictionary_DE["umbralfesseln"] = { word = "Umbralfesseln", translation = "umbral shackles", note = "" }
+WordHunterWoW_Dictionary_DE["umbralfeuer"] = { word = "Umbralfeuer", translation = "umbral fire", note = "" }
+WordHunterWoW_Dictionary_DE["umbralflankierung"] = { word = "Umbralflankierung", translation = "umbral flanking", note = "" }
+WordHunterWoW_Dictionary_DE["umbralgespinst"] = { word = "Umbralgespinst", translation = "umbral web", note = "" }
+WordHunterWoW_Dictionary_DE["umbralhülle"] = { word = "Umbralhülle", translation = "umbral cover", note = "" }
+WordHunterWoW_Dictionary_DE["umbralkollaps"] = { word = "Umbralkollaps", translation = "umbral collapse", note = "" }
+WordHunterWoW_Dictionary_DE["umbralleere"] = { word = "Umbralleere", translation = "umbralee", note = "" }
+WordHunterWoW_Dictionary_DE["umbralmarkierung"] = { word = "Umbralmarkierung", translation = "umbral marking", note = "" }
+WordHunterWoW_Dictionary_DE["umbralmarkierungsschutz"] = { word = "Umbralmarkierungsschutz", translation = "umbral marking protection", note = "" }
+WordHunterWoW_Dictionary_DE["umbralnacht"] = { word = "Umbralnacht", translation = "umbral night", note = "" }
+WordHunterWoW_Dictionary_DE["umbralschuppengürtel"] = { word = "Umbralschuppengürtel", translation = "umbral scale belt", note = "" }
+WordHunterWoW_Dictionary_DE["unbeirrbaren"] = { word = "unbeirrbaren", translation = "unwavering", note = "" }
+WordHunterWoW_Dictionary_DE["unbemerkte"] = { word = "Unbemerkte", translation = "unnoticed", note = "" }
+WordHunterWoW_Dictionary_DE["unbeschäftigten"] = { word = "unbeschäftigten", translation = "unemployed", note = "" }
+WordHunterWoW_Dictionary_DE["unbestreitbare"] = { word = "Unbestreitbare", translation = "undeniable", note = "" }
+WordHunterWoW_Dictionary_DE["unbesudeltem"] = { word = "unbesudeltem", translation = "undefiled", note = "" }
+WordHunterWoW_Dictionary_DE["unergründliches"] = { word = "Unergründliches", translation = "unfathomable", note = "" }
+WordHunterWoW_Dictionary_DE["unersättliches"] = { word = "Unersättliches", translation = "insatiable", note = "" }
+WordHunterWoW_Dictionary_DE["unfreundliches"] = { word = "unfreundliches", translation = "unfriendly", note = "" }
+WordHunterWoW_Dictionary_DE["ungeformter"] = { word = "ungeformter", translation = "more unformed", note = "" }
+WordHunterWoW_Dictionary_DE["ungesehenes"] = { word = "Ungesehenes", translation = "unseen", note = "" }
+WordHunterWoW_Dictionary_DE["ungeträumte"] = { word = "ungeträumte", translation = "undreamed", note = "" }
+WordHunterWoW_Dictionary_DE["ungetümknochen"] = { word = "Ungetümknochen", translation = "monster Bones", note = "" }
+WordHunterWoW_Dictionary_DE["ungeweihte"] = { word = "Ungeweihte", translation = "unconsecrated", note = "" }
+WordHunterWoW_Dictionary_DE["ungezierter"] = { word = "Ungezierter", translation = "more unadorned", note = "" }
+WordHunterWoW_Dictionary_DE["unheilsfrost"] = { word = "Unheilsfrost", translation = "doom frost", note = "" }
+WordHunterWoW_Dictionary_DE["unmotiviert"] = { word = "Unmotiviert", translation = "unmotivated", note = "" }
+WordHunterWoW_Dictionary_DE["unmöglichen"] = { word = "unmöglichen", translation = "impossible", note = "" }
+WordHunterWoW_Dictionary_DE["unpraktischer"] = { word = "Unpraktischer", translation = "more impractical", note = "" }
+WordHunterWoW_Dictionary_DE["unrechtmässiger"] = { word = "unrechtmäßiger", translation = "more unlawful", note = "" }
+WordHunterWoW_Dictionary_DE["unschlagbaren"] = { word = "unschlagbaren", translation = "unbeatable", note = "" }
+WordHunterWoW_Dictionary_DE["unsichtbarkeits"] = { word = "Unsichtbarkeits", translation = "invisibility", note = "" }
+WordHunterWoW_Dictionary_DE["unterbrechender"] = { word = "Unterbrechender", translation = "more interruptive", note = "" }
+WordHunterWoW_Dictionary_DE["unterbrechendes"] = { word = "Unterbrechendes", translation = "disruptive", note = "" }
+WordHunterWoW_Dictionary_DE["unterdrückers"] = { word = "Unterdrückers", translation = "oppressor", note = "" }
+WordHunterWoW_Dictionary_DE["untergrundkampfring"] = { word = "Untergrundkampfring", translation = "underground fighting ring", note = "" }
+WordHunterWoW_Dictionary_DE["unterholzes"] = { word = "Unterholzes", translation = "undergrowth", note = "" }
+WordHunterWoW_Dictionary_DE["unterkühlender"] = { word = "Unterkühlender", translation = "hypothermic", note = "" }
+WordHunterWoW_Dictionary_DE["unterlag"] = { word = "unterlag", translation = "succumbed", note = "" }
+WordHunterWoW_Dictionary_DE["unternehmerische"] = { word = "unternehmerische", translation = "entrepreneurial", note = "" }
+WordHunterWoW_Dictionary_DE["unterseebooten"] = { word = "Unterseebooten", translation = "submarines", note = "" }
+WordHunterWoW_Dictionary_DE["umbralsog"] = { word = "Umbralsog", translation = "umbral so-called", note = "" }
+WordHunterWoW_Dictionary_DE["umbralstrom"] = { word = "Umbralstrom", translation = "umbral current", note = "" }
+WordHunterWoW_Dictionary_DE["umbralverfall"] = { word = "Umbralverfall", translation = "umbral decay", note = "" }
+WordHunterWoW_Dictionary_DE["umbralzerstörung"] = { word = "Umbralzerstörung", translation = "umbral destruction", note = "" }
+WordHunterWoW_Dictionary_DE["umbrastrahlen"] = { word = "Umbrastrahlen", translation = "umbra rays", note = "" }
+WordHunterWoW_Dictionary_DE["umbrinoths"] = { word = "Umbrinoths", translation = "Umbrinoth's", note = "genitive of Umbrinoth" }
+WordHunterWoW_Dictionary_DE["umgangs"] = { word = "Umgangs", translation = "handling", note = "" }
+WordHunterWoW_Dictionary_DE["umgearbeiteter"] = { word = "umgearbeiteter", translation = "reworked", note = "" }
+WordHunterWoW_Dictionary_DE["umgebt"] = { word = "Umgebt", translation = "surrounded", note = "" }
+WordHunterWoW_Dictionary_DE["umgerüstet"] = { word = "umgerüstet", translation = "converted", note = "" }
+WordHunterWoW_Dictionary_DE["umgeschmiedet"] = { word = "umgeschmiedet", translation = "reforged", note = "" }
+WordHunterWoW_Dictionary_DE["umgeschmiedeter"] = { word = "Umgeschmiedeter", translation = "reforged", note = "" }
+WordHunterWoW_Dictionary_DE["umgestürzt"] = { word = "umgestürzt", translation = "overturned", note = "" }
+WordHunterWoW_Dictionary_DE["umgewandelte"] = { word = "umgewandelte", translation = "converted", note = "" }
+WordHunterWoW_Dictionary_DE["umhangsverzauberungen"] = { word = "Umhangsverzauberungen", translation = "cloak enchantments", note = "" }
+WordHunterWoW_Dictionary_DE["umhangvorlage"] = { word = "Umhangvorlage", translation = "cloak template", note = "" }
+WordHunterWoW_Dictionary_DE["umkreisende"] = { word = "Umkreisende", translation = "circumferential", note = "" }
+WordHunterWoW_Dictionary_DE["umnietbrillen"] = { word = "Umnietbrillen", translation = "rivet glasses", note = "" }
+WordHunterWoW_Dictionary_DE["umschaltposition"] = { word = "Umschaltposition", translation = "switch position", note = "" }
+WordHunterWoW_Dictionary_DE["umschlingender"] = { word = "umschlingender", translation = "more enveloping", note = "" }
+WordHunterWoW_Dictionary_DE["umschlingendes"] = { word = "umschlingendes", translation = "entwining", note = "" }
+WordHunterWoW_Dictionary_DE["umschlungener"] = { word = "Umschlungener", translation = "more entwined", note = "" }
+WordHunterWoW_Dictionary_DE["umschläge"] = { word = "Umschläge", translation = "envelopes", note = "" }
+WordHunterWoW_Dictionary_DE["umschnüren"] = { word = "umschnüren", translation = "lace up", note = "" }
+WordHunterWoW_Dictionary_DE["umstossen"] = { word = "umstoßen", translation = "knock over", note = "" }
+WordHunterWoW_Dictionary_DE["umstritten"] = { word = "umstritten", translation = "controversial", note = "" }
+WordHunterWoW_Dictionary_DE["umzuschalten"] = { word = "umzuschalten", translation = "to switch", note = "" }
+WordHunterWoW_Dictionary_DE["umzuändern"] = { word = "umzuändern", translation = "to change", note = "" }
+WordHunterWoW_Dictionary_DE["un'goro-erdhaufen"] = { word = "Un'Goro-Erdhaufen", translation = "Un'Goro dirt pile", note = "" }
+WordHunterWoW_Dictionary_DE["unbeirrbar"] = { word = "unbeirrbar", translation = "unwavering", note = "" }
+WordHunterWoW_Dictionary_DE["unterstützungsarmbänder"] = { word = "Unterstützungsarmbänder", translation = "support bracelets", note = "" }
+WordHunterWoW_Dictionary_DE["unterwasserströmungen"] = { word = "Unterwasserströmungen", translation = "underwater currents", note = "" }
+WordHunterWoW_Dictionary_DE["untotenkämpfer"] = { word = "Untotenkämpfer", translation = "undead fighters", note = "" }
+WordHunterWoW_Dictionary_DE["unverarbeitetem"] = { word = "unverarbeitetem", translation = "unprocessed", note = "" }
+WordHunterWoW_Dictionary_DE["unverbrüchlich"] = { word = "unverbrüchlich", translation = "inviolable", note = "" }
+WordHunterWoW_Dictionary_DE["unversehens"] = { word = "unversehens", translation = "unexpectedly", note = "" }
+WordHunterWoW_Dictionary_DE["unwuchtiger"] = { word = "Unwuchtiger", translation = "unbalanced", note = "" }
+WordHunterWoW_Dictionary_DE["urelementaren"] = { word = "Urelementaren", translation = "primal elementals", note = "" }
+WordHunterWoW_Dictionary_DE["urflechtengewänder"] = { word = "Urflechtengewänder", translation = "primordial lichen robes", note = "" }
+WordHunterWoW_Dictionary_DE["urgriff"] = { word = "Urgriff", translation = "primal grip", note = "" }
+WordHunterWoW_Dictionary_DE["urleopard"] = { word = "Urleopard", translation = "ancient leopard", note = "" }
+WordHunterWoW_Dictionary_DE["urquells"] = { word = "Urquells", translation = "original source", note = "" }
+WordHunterWoW_Dictionary_DE["ursas"] = { word = "Ursas", translation = "Ursa's", note = "genitive of Ursa" }
+WordHunterWoW_Dictionary_DE["urserafeder"] = { word = "Urserafeder", translation = "ursera feather", note = "" }
+WordHunterWoW_Dictionary_DE["urserahöhle"] = { word = "Urserahöhle", translation = "ursera cave", note = "" }
+WordHunterWoW_Dictionary_DE["urseraklaue"] = { word = "Urseraklaue", translation = "ursera Claw", note = "" }
+WordHunterWoW_Dictionary_DE["urseraklauen"] = { word = "Urseraklauen", translation = "ursera claws", note = "" }
+WordHunterWoW_Dictionary_DE["urseraknochen"] = { word = "Urseraknochen", translation = "ursera bones", note = "" }
+WordHunterWoW_Dictionary_DE["urseraplünderer"] = { word = "Urseraplünderer", translation = "ursera looters", note = "" }
+WordHunterWoW_Dictionary_DE["urseraschmalz"] = { word = "Urseraschmalz", translation = "ursera lard", note = "" }
+WordHunterWoW_Dictionary_DE["urserazahn"] = { word = "Urserazahn", translation = "ursera tooth", note = "" }
+WordHunterWoW_Dictionary_DE["urzeit"] = { word = "Urzeit", translation = "prehistoric times", note = "" }
+WordHunterWoW_Dictionary_DE["utheks"] = { word = "Utheks", translation = "Uthek's", note = "genitive of Uthek" }
+WordHunterWoW_Dictionary_DE["uthils"] = { word = "Uthils", translation = "Uthil's", note = "genitive of Uthil" }
+WordHunterWoW_Dictionary_DE["uunas"] = { word = "Uunas", translation = "Uuna's", note = "genitive of Uuna" }
+WordHunterWoW_Dictionary_DE["val'sharabenteuer"] = { word = "Val'sharabenteuer", translation = "Val'sharah adventure", note = "" }
+WordHunterWoW_Dictionary_DE["valdreds"] = { word = "Valdreds", translation = "Valdred's", note = "genitive of Valdred" }
+WordHunterWoW_Dictionary_DE["valennias"] = { word = "Valennias", translation = "Valennia's", note = "genitive of Valennia" }
+WordHunterWoW_Dictionary_DE["validieren"] = { word = "Validieren", translation = "validate", note = "" }
+WordHunterWoW_Dictionary_DE["vampirbischof"] = { word = "Vampirbischof", translation = "vampire bishop", note = "" }
+WordHunterWoW_Dictionary_DE["vampirischer"] = { word = "vampirischer", translation = "more vampiric", note = "" }
+WordHunterWoW_Dictionary_DE["vampirzähne"] = { word = "Vampirzähne", translation = "vampire fangs", note = "" }
+WordHunterWoW_Dictionary_DE["vanndir-lager"] = { word = "Vanndir-Lager", translation = "vanndir camp", note = "" }
+WordHunterWoW_Dictionary_DE["vashniks"] = { word = "Vashniks", translation = "Vashnik's", note = "genitive of Vashnik" }
+WordHunterWoW_Dictionary_DE["vehementer"] = { word = "Vehementer", translation = "more vehement", note = "" }
+WordHunterWoW_Dictionary_DE["veknis"] = { word = "Veknis", translation = "Vekni's", note = "genitive of Vekni" }
+WordHunterWoW_Dictionary_DE["ventilausstoss"] = { word = "Ventilausstoß", translation = "valve output", note = "" }
+WordHunterWoW_Dictionary_DE["ver-tretbaren"] = { word = "Ver-tretbaren", translation = "justifiable", note = "" }
+WordHunterWoW_Dictionary_DE["verachtet"] = { word = "verachtet", translation = "despised", note = "" }
+WordHunterWoW_Dictionary_DE["veraltete"] = { word = "Veraltete", translation = "obsolete", note = "" }
+WordHunterWoW_Dictionary_DE["verbarrikadieren"] = { word = "Verbarrikadieren", translation = "barricade", note = "" }
+WordHunterWoW_Dictionary_DE["verbrauchsfähiger"] = { word = "verbrauchsfähiger", translation = "more consumable", note = "" }
+WordHunterWoW_Dictionary_DE["verbrechensorganisation"] = { word = "Verbrechensorganisation", translation = "crime organization", note = "" }
+WordHunterWoW_Dictionary_DE["verbrennender"] = { word = "Verbrennender", translation = "burning one", note = "" }
+WordHunterWoW_Dictionary_DE["verbundarmschienen"] = { word = "Verbundarmschienen", translation = "composite bracers", note = "" }
+WordHunterWoW_Dictionary_DE["verbundgurt"] = { word = "Verbundgurt", translation = "composite belt", note = "" }
+WordHunterWoW_Dictionary_DE["verbundgürtelbund"] = { word = "Verbundgürtelbund", translation = "composite belt waistband", note = "" }
+WordHunterWoW_Dictionary_DE["verbundhalsberge"] = { word = "Verbundhalsberge", translation = "composite hauberk", note = "" }
+WordHunterWoW_Dictionary_DE["verbundhandgelenksschutz"] = { word = "Verbundhandgelenksschutz", translation = "composite wrist protection", note = "" }
+WordHunterWoW_Dictionary_DE["verbundhandschuhe"] = { word = "Verbundhandschuhe", translation = "composite gloves", note = "" }
+WordHunterWoW_Dictionary_DE["verbundhandschutz"] = { word = "Verbundhandschutz", translation = "composite hand protection", note = "" }
+WordHunterWoW_Dictionary_DE["verbundkettenarmschienen"] = { word = "Verbundkettenarmschienen", translation = "composite chain bracers", note = "" }
+WordHunterWoW_Dictionary_DE["verbundkettenbeinschützer"] = { word = "Verbundkettenbeinschützer", translation = "composite chain leg guards", note = "" }
+WordHunterWoW_Dictionary_DE["verbundkettenbrustharnisch"] = { word = "Verbundkettenbrustharnisch", translation = "composite chain breastplate", note = "" }
+WordHunterWoW_Dictionary_DE["verbundkettengamaschen"] = { word = "Verbundkettengamaschen", translation = "composite chain leggings", note = "" }
+WordHunterWoW_Dictionary_DE["verbundkettengurt"] = { word = "Verbundkettengurt", translation = "composite chain belt", note = "" }
+WordHunterWoW_Dictionary_DE["verbundkettengürtelbund"] = { word = "Verbundkettengürtelbund", translation = "composite chain belt waistband", note = "" }
+WordHunterWoW_Dictionary_DE["verbundkettenhandgelenksschutz"] = { word = "Verbundkettenhandgelenksschutz", translation = "composite chain wrist guard", note = "" }
+WordHunterWoW_Dictionary_DE["verbundkettenhelm"] = { word = "Verbundkettenhelm", translation = "composite chain helmet", note = "" }
+WordHunterWoW_Dictionary_DE["verbundkettenklemmen"] = { word = "Verbundkettenklemmen", translation = "composite chain clamps", note = "" }
+WordHunterWoW_Dictionary_DE["verbundkettenlaufschuhe"] = { word = "Verbundkettenlaufschuhe", translation = "composite track running shoes", note = "" }
+WordHunterWoW_Dictionary_DE["verbundkettenrüstung"] = { word = "Verbundkettenrüstung", translation = "composite chain armor", note = "" }
+WordHunterWoW_Dictionary_DE["verbundkettenschiftung"] = { word = "Verbundkettenschiftung", translation = "composite chain spaulders", note = "" }
+WordHunterWoW_Dictionary_DE["verbundkettenschulterstücke"] = { word = "Verbundkettenschulterstücke", translation = "composite chain pauldrons", note = "" }
+WordHunterWoW_Dictionary_DE["verbundkettenstiefel"] = { word = "Verbundkettenstiefel", translation = "composite chain boots", note = "" }
+WordHunterWoW_Dictionary_DE["verbundkettenstulpen"] = { word = "Verbundkettenstulpen", translation = "composite chain gauntlets", note = "" }
+WordHunterWoW_Dictionary_DE["verbundkopfschutz"] = { word = "Verbundkopfschutz", translation = "composite head protection", note = "" }
+WordHunterWoW_Dictionary_DE["verbundschienbeinschützer"] = { word = "Verbundschienbeinschützer", translation = "composite shin guards", note = "" }
+WordHunterWoW_Dictionary_DE["verbundschultern"] = { word = "Verbundschultern", translation = "composite shoulders", note = "" }
+WordHunterWoW_Dictionary_DE["verbundstiefel"] = { word = "Verbundstiefel", translation = "composite boots", note = "" }
+WordHunterWoW_Dictionary_DE["verbün"] = { word = "Verbün", translation = "verb", note = "" }
+WordHunterWoW_Dictionary_DE["verdammnisfeuers"] = { word = "Verdammnisfeuers", translation = "damnation fire", note = "" }
+WordHunterWoW_Dictionary_DE["verdammniskultivierung"] = { word = "Verdammniskultivierung", translation = "damnation cultivation", note = "" }
+WordHunterWoW_Dictionary_DE["verdammnissturm"] = { word = "Verdammnissturm", translation = "doomstorm", note = "" }
+WordHunterWoW_Dictionary_DE["verdauender"] = { word = "Verdauender", translation = "digestive", note = "" }
+WordHunterWoW_Dictionary_DE["verderbnisblitz"] = { word = "Verderbnisblitz", translation = "corruption Bolt", note = "" }
+WordHunterWoW_Dictionary_DE["verdunkelnder"] = { word = "Verdunkelnder", translation = "darkening", note = "" }
+WordHunterWoW_Dictionary_DE["verdunkeltes"] = { word = "Verdunkeltes", translation = "darkened", note = "" }
+WordHunterWoW_Dictionary_DE["verehrungswürdig"] = { word = "verehrungswürdig", translation = "venerable", note = "" }
+WordHunterWoW_Dictionary_DE["vereks"] = { word = "Vereks", translation = "Verek's", note = "genitive of Verek" }
+WordHunterWoW_Dictionary_DE["verfallerfüllter"] = { word = "verfallerfüllter", translation = "more dilapidated", note = "" }
+WordHunterWoW_Dictionary_DE["verfaulendes"] = { word = "Verfaulendes", translation = "rotting", note = "" }
+WordHunterWoW_Dictionary_DE["verfolgende"] = { word = "Verfolgende", translation = "persecutors", note = "" }
+WordHunterWoW_Dictionary_DE["vergiftungseffekte"] = { word = "Vergiftungseffekte", translation = "poisoning effects", note = "" }
+WordHunterWoW_Dictionary_DE["vergällten"] = { word = "vergällten", translation = "denatured", note = "" }
+WordHunterWoW_Dictionary_DE["vergärter"] = { word = "vergärter", translation = "fermenter", note = "" }
+WordHunterWoW_Dictionary_DE["verheerendsten"] = { word = "verheerendsten", translation = "most devastating", note = "" }
+WordHunterWoW_Dictionary_DE["verhexungpuppe"] = { word = "Verhexungpuppe", translation = "hex doll", note = "" }
+WordHunterWoW_Dictionary_DE["verhexungstor"] = { word = "Verhexungstor", translation = "hex Gate", note = "" }
+WordHunterWoW_Dictionary_DE["verhinderungsaura"] = { word = "Verhinderungsaura", translation = "prevention aura", note = "" }
+WordHunterWoW_Dictionary_DE["verhängnisvoller"] = { word = "Verhängnisvoller", translation = "more disastrous", note = "" }
+WordHunterWoW_Dictionary_DE["verhängnisvolles"] = { word = "Verhängnisvolles", translation = "fateful", note = "" }
+WordHunterWoW_Dictionary_DE["verhüttungsmethoden"] = { word = "Verhüttungsmethoden", translation = "smelting methods", note = "" }
+WordHunterWoW_Dictionary_DE["verigans"] = { word = "Verigans", translation = "Verigan's", note = "genitive of Verigan" }
+WordHunterWoW_Dictionary_DE["verimondes"] = { word = "Verimondes", translation = "Verimonde's", note = "genitive of Verimonde" }
+WordHunterWoW_Dictionary_DE["verkalkten"] = { word = "verkalkten", translation = "calcified", note = "" }
+WordHunterWoW_Dictionary_DE["verkalkter"] = { word = "Verkalkter", translation = "calcified", note = "" }
+WordHunterWoW_Dictionary_DE["verkleidungsset"] = { word = "Verkleidungsset", translation = "disguise set", note = "" }
+WordHunterWoW_Dictionary_DE["verklemmter"] = { word = "Verklemmter", translation = "more uptight", note = "" }
+WordHunterWoW_Dictionary_DE["verkloppt"] = { word = "Verkloppt", translation = "damn", note = "" }
+WordHunterWoW_Dictionary_DE["verknoteter"] = { word = "verknoteter", translation = "more knotted", note = "" }
+WordHunterWoW_Dictionary_DE["verkrümmten"] = { word = "verkrümmten", translation = "deformed", note = "" }
+WordHunterWoW_Dictionary_DE["verkrüpplungsagens"] = { word = "Verkrüpplungsagens", translation = "crippling agent", note = "" }
+WordHunterWoW_Dictionary_DE["verlagerung"] = { word = "Verlagerung", translation = "relocation", note = "" }
+WordHunterWoW_Dictionary_DE["verlangsamungsbegrenzung"] = { word = "Verlangsamungsbegrenzung", translation = "slowdown limitation", note = "" }
+WordHunterWoW_Dictionary_DE["verlasseneren"] = { word = "Verlasseneren", translation = "more deserted", note = "" }
+WordHunterWoW_Dictionary_DE["verlautet"] = { word = "verlautet", translation = "announced", note = "" }
+WordHunterWoW_Dictionary_DE["verlegtes"] = { word = "Verlegtes", translation = "misplaced", note = "" }
+WordHunterWoW_Dictionary_DE["verlieht"] = { word = "verlieht", translation = "awarded", note = "" }
+WordHunterWoW_Dictionary_DE["verliesaufsehers"] = { word = "Verliesaufsehers", translation = "dungeon overseer", note = "" }
+WordHunterWoW_Dictionary_DE["verliest"] = { word = "Verliest", translation = "lost", note = "" }
+WordHunterWoW_Dictionary_DE["vermummten"] = { word = "Vermummten", translation = "masked people", note = "" }
+WordHunterWoW_Dictionary_DE["vermächtnisruf"] = { word = "Vermächtnisruf", translation = "legacy Call", note = "" }
+WordHunterWoW_Dictionary_DE["vermächtnisrufbelohnung"] = { word = "Vermächtnisrufbelohnung", translation = "legacy reputation reward", note = "" }
+WordHunterWoW_Dictionary_DE["vermächtnisstrecke"] = { word = "Vermächtnisstrecke", translation = "legacy route", note = "" }
+WordHunterWoW_Dictionary_DE["vermählt"] = { word = "vermählt", translation = "married", note = "" }
+WordHunterWoW_Dictionary_DE["vernichterweste"] = { word = "Vernichterweste", translation = "annihilator Vest", note = "" }
+WordHunterWoW_Dictionary_DE["vernichtungsattrappe"] = { word = "Vernichtungsattrappe", translation = "destruction dummy", note = "" }
+WordHunterWoW_Dictionary_DE["vernichtungsstrahl"] = { word = "Vernichtungsstrahl", translation = "annihilation Ray", note = "" }
+WordHunterWoW_Dictionary_DE["vernichtungsturm"] = { word = "Vernichtungsturm", translation = "tower of Annihilation", note = "" }
+WordHunterWoW_Dictionary_DE["verpflichtendem"] = { word = "verpflichtendem", translation = "mandatory", note = "" }
+WordHunterWoW_Dictionary_DE["verratenen"] = { word = "verratenen", translation = "betrayed", note = "" }
+WordHunterWoW_Dictionary_DE["verrottens"] = { word = "Verrottens", translation = "rotting", note = "" }
+WordHunterWoW_Dictionary_DE["verrottungsschlag"] = { word = "Verrottungsschlag", translation = "rotting blow", note = "" }
+WordHunterWoW_Dictionary_DE["versammelndes"] = { word = "Versammelndes", translation = "gathering", note = "" }
+WordHunterWoW_Dictionary_DE["versandetikett"] = { word = "Versandetikett", translation = "shipping label", note = "" }
+WordHunterWoW_Dictionary_DE["versandgeschäft"] = { word = "Versandgeschäft", translation = "shipping business", note = "" }
+WordHunterWoW_Dictionary_DE["versandkosten"] = { word = "Versandkosten", translation = "shipping costs", note = "" }
+WordHunterWoW_Dictionary_DE["verschlafenen"] = { word = "verschlafenen", translation = "sleepy", note = "" }
+WordHunterWoW_Dictionary_DE["verschleiernder"] = { word = "Verschleiernder", translation = "more obfuscating", note = "" }
+WordHunterWoW_Dictionary_DE["verschleierungszauber"] = { word = "Verschleierungszauber", translation = "concealment spells", note = "" }
+WordHunterWoW_Dictionary_DE["verschleissspuren"] = { word = "Verschleißspuren", translation = "traces of wear", note = "" }
+WordHunterWoW_Dictionary_DE["verschmelzungskammer"] = { word = "Verschmelzungskammer", translation = "fusion chamber", note = "" }
+WordHunterWoW_Dictionary_DE["verschrammte"] = { word = "Verschrammte", translation = "scratched ones", note = "" }
+WordHunterWoW_Dictionary_DE["verschrottungslied"] = { word = "Verschrottungslied", translation = "scrapping song", note = "" }
+WordHunterWoW_Dictionary_DE["verschwiegenen"] = { word = "verschwiegenen", translation = "secretive", note = "" }
+WordHunterWoW_Dictionary_DE["verschwitztes"] = { word = "verschwitztes", translation = "sweaty", note = "" }
+WordHunterWoW_Dictionary_DE["versehentlichen"] = { word = "versehentlichen", translation = "accidental", note = "" }
+WordHunterWoW_Dictionary_DE["versiegelnde"] = { word = "versiegelnde", translation = "sealing", note = "" }
+WordHunterWoW_Dictionary_DE["versift"] = { word = "Versift", translation = "filthy; grimy", note = "colloquial spelling of versifft" }
+WordHunterWoW_Dictionary_DE["versilberten"] = { word = "versilberten", translation = "silver plated", note = "" }
+WordHunterWoW_Dictionary_DE["versilberter"] = { word = "Versilberter", translation = "silver plated", note = "" }
+WordHunterWoW_Dictionary_DE["versilbertes"] = { word = "Versilbertes", translation = "silver plated", note = "" }
+WordHunterWoW_Dictionary_DE["versorgungsnetzwerk"] = { word = "Versorgungsnetzwerk", translation = "supply network", note = "" }
+WordHunterWoW_Dictionary_DE["verstandswieder"] = { word = "Verstandswieder", translation = "mind again", note = "" }
+WordHunterWoW_Dictionary_DE["verstarb"] = { word = "verstarb", translation = "died", note = "" }
+WordHunterWoW_Dictionary_DE["verstaubtes"] = { word = "Verstaubtes", translation = "dusty things", note = "" }
+WordHunterWoW_Dictionary_DE["versteinernder"] = { word = "versteinernder", translation = "more petrifying", note = "" }
+WordHunterWoW_Dictionary_DE["versteinerndes"] = { word = "versteinerndes", translation = "petrifying", note = "" }
+WordHunterWoW_Dictionary_DE["verstoffwechselt"] = { word = "verstoffwechselt", translation = "metabolized", note = "" }
+WordHunterWoW_Dictionary_DE["verstreutes"] = { word = "Verstreutes", translation = "scattered", note = "" }
+WordHunterWoW_Dictionary_DE["verstrickung"] = { word = "Verstrickung", translation = "entanglement", note = "" }
+WordHunterWoW_Dictionary_DE["verständlichkeit"] = { word = "Verständlichkeit", translation = "understandability", note = "" }
+WordHunterWoW_Dictionary_DE["verständnisfähigkeit"] = { word = "Verständnisfähigkeit", translation = "comprehension; ability to understand", note = "" }
+WordHunterWoW_Dictionary_DE["verständnisproblem"] = { word = "Verständnisproblem", translation = "understanding problem", note = "" }
+WordHunterWoW_Dictionary_DE["verstärkungsportal"] = { word = "Verstärkungsportal", translation = "reinforcement portal", note = "" }
+WordHunterWoW_Dictionary_DE["verstärkungsrelais"] = { word = "Verstärkungsrelais", translation = "amplification relay", note = "" }
+WordHunterWoW_Dictionary_DE["verstärkungsverzauberungen"] = { word = "Verstärkungsverzauberungen", translation = "enhancement enchantments", note = "" }
+WordHunterWoW_Dictionary_DE["verstörendere"] = { word = "verstörendere", translation = "more disturbing", note = "" }
+WordHunterWoW_Dictionary_DE["verstörendste"] = { word = "verstörendste", translation = "most disturbing", note = "" }
+WordHunterWoW_Dictionary_DE["versuchsobjektbehälter"] = { word = "Versuchsobjektbehälter", translation = "test object container", note = "" }
+WordHunterWoW_Dictionary_DE["vertiefendes"] = { word = "Vertiefendes", translation = "deepening", note = "" }
+WordHunterWoW_Dictionary_DE["vertigo"] = { word = "Vertigo", translation = "vertigo", note = "" }
+WordHunterWoW_Dictionary_DE["verträgen"] = { word = "Verträgen", translation = "contracts", note = "" }
+WordHunterWoW_Dictionary_DE["veruntreuung"] = { word = "Veruntreuung", translation = "embezzlement", note = "" }
+WordHunterWoW_Dictionary_DE["vervielfältigen"] = { word = "vervielfältigen", translation = "reproduce", note = "" }
+WordHunterWoW_Dictionary_DE["verwandlungsexperimenten"] = { word = "Verwandlungsexperimenten", translation = "transformation experiments", note = "" }
+WordHunterWoW_Dictionary_DE["verwandlungsgeode"] = { word = "Verwandlungsgeode", translation = "transformation geode", note = "" }
+WordHunterWoW_Dictionary_DE["verwegenen"] = { word = "verwegenen", translation = "daring", note = "" }
+WordHunterWoW_Dictionary_DE["verwerfungslinie"] = { word = "Verwerfungslinie", translation = "fault line", note = "" }
+WordHunterWoW_Dictionary_DE["verweste"] = { word = "Verweste", translation = "decay", note = "" }
+WordHunterWoW_Dictionary_DE["verwinkelt"] = { word = "verwinkelt", translation = "twisted", note = "" }
+WordHunterWoW_Dictionary_DE["verwirbelten"] = { word = "verwirbelten", translation = "swirled", note = "" }
+WordHunterWoW_Dictionary_DE["verwüstender"] = { word = "Verwüstender", translation = "more devastating", note = "" }
+WordHunterWoW_Dictionary_DE["verwüsterbombardement"] = { word = "Verwüsterbombardement", translation = "devastator Bombardment", note = "" }
+WordHunterWoW_Dictionary_DE["verwüstergeschoss"] = { word = "Verwüstergeschoss", translation = "ravager Bullet", note = "" }
+WordHunterWoW_Dictionary_DE["verwüstergeschütz"] = { word = "Verwüstergeschütz", translation = "devastator Cannon", note = "" }
+WordHunterWoW_Dictionary_DE["verwüsterkanone"] = { word = "Verwüsterkanone", translation = "devastator Cannon", note = "" }
+WordHunterWoW_Dictionary_DE["verzauberkunstfertigkeit"] = { word = "Verzauberkunstfertigkeit", translation = "enchanting Skill", note = "" }
+WordHunterWoW_Dictionary_DE["verzauberkunstringe"] = { word = "Verzauberkunstringe", translation = "enchanting rings", note = "" }
+WordHunterWoW_Dictionary_DE["verzauberkunstruten"] = { word = "Verzauberkunstruten", translation = "enchanting rods", note = "" }
+WordHunterWoW_Dictionary_DE["verzauberkunstschild"] = { word = "Verzauberkunstschild", translation = "enchanting Shield", note = "" }
+WordHunterWoW_Dictionary_DE["verzauberkunstwaren"] = { word = "Verzauberkunstwaren", translation = "enchanting art goods", note = "" }
+WordHunterWoW_Dictionary_DE["verzauberungsformeln"] = { word = "Verzauberungsformeln", translation = "enchantment formulas", note = "" }
+WordHunterWoW_Dictionary_DE["verzauberungshingaben"] = { word = "Verzauberungshingaben", translation = "enchantment Devotions", note = "" }
+WordHunterWoW_Dictionary_DE["verzauberungskunstressourcen"] = { word = "Verzauberungskunstressourcen", translation = "enchanting Arts Resources", note = "" }
+WordHunterWoW_Dictionary_DE["verzauberungsmatrizen"] = { word = "Verzauberungsmatrizen", translation = "enchantment Matrices", note = "" }
+WordHunterWoW_Dictionary_DE["verzauberungsverfügungen"] = { word = "Verzauberungsverfügungen", translation = "enchantment Injunctions", note = "" }
+WordHunterWoW_Dictionary_DE["verzauberungsvorlagen"] = { word = "Verzauberungsvorlagen", translation = "enchantment templates", note = "" }
+WordHunterWoW_Dictionary_DE["verzierungsreagenzien"] = { word = "Verzierungsreagenzien", translation = "decorating reagents", note = "" }
+WordHunterWoW_Dictionary_DE["veröffentlichungsfeierlichkeiten"] = { word = "Veröffentlichungsfeierlichkeiten", translation = "release celebrations", note = "" }
+WordHunterWoW_Dictionary_DE["videosequenz"] = { word = "Videosequenz", translation = "video sequence", note = "" }
+WordHunterWoW_Dictionary_DE["viehhaltung"] = { word = "Viehhaltung", translation = "livestock farming", note = "" }
+WordHunterWoW_Dictionary_DE["vielflieger"] = { word = "Vielflieger", translation = "frequent flyer", note = "" }
+WordHunterWoW_Dictionary_DE["vielzähligen"] = { word = "vielzähligen", translation = "numerous", note = "" }
+WordHunterWoW_Dictionary_DE["vierfachkopter"] = { word = "Vierfachkopter", translation = "quadcopter", note = "" }
+WordHunterWoW_Dictionary_DE["vierfachrakete"] = { word = "Vierfachrakete", translation = "quad rocket", note = "" }
+WordHunterWoW_Dictionary_DE["viertelmonds"] = { word = "Viertelmonds", translation = "quarter moon", note = "" }
+WordHunterWoW_Dictionary_DE["vignetten-intro"] = { word = "Vignetten-Intro", translation = "vignette intro", note = "" }
+WordHunterWoW_Dictionary_DE["vindaels"] = { word = "Vindaels", translation = "Vindael's", note = "genitive of Vindael" }
+WordHunterWoW_Dictionary_DE["vipernwindgötze"] = { word = "Vipernwindgötze", translation = "viper wind idol", note = "" }
+WordHunterWoW_Dictionary_DE["viridiangrüner"] = { word = "Viridiangrüner", translation = "viridian greener", note = "" }
+WordHunterWoW_Dictionary_DE["visiers"] = { word = "Visiers", translation = "visor", note = "" }
+WordHunterWoW_Dictionary_DE["vitalpunkt"] = { word = "Vitalpunkt", translation = "vital point", note = "" }
+WordHunterWoW_Dictionary_DE["voldunaibanner"] = { word = "Voldunaibanner", translation = "voldunai banner", note = "" }
+WordHunterWoW_Dictionary_DE["volkseinführung"] = { word = "Volkseinführung", translation = "popular introduction", note = "" }
+WordHunterWoW_Dictionary_DE["volldampf"] = { word = "Volldampf", translation = "full steam ahead", note = "" }
+WordHunterWoW_Dictionary_DE["vollgepumpt"] = { word = "vollgepumpt", translation = "pumped full", note = "" }
+WordHunterWoW_Dictionary_DE["vollkommenes"] = { word = "vollkommenes", translation = "perfect", note = "" }
+WordHunterWoW_Dictionary_DE["voltaischer"] = { word = "Voltaischer", translation = "voltaic", note = "" }
+WordHunterWoW_Dictionary_DE["voltaisches"] = { word = "Voltaisches", translation = "voltaic", note = "" }
+WordHunterWoW_Dictionary_DE["voodoobeutel"] = { word = "Voodoobeutel", translation = "voodoo bag", note = "" }
+WordHunterWoW_Dictionary_DE["voodooerfülltes"] = { word = "Voodooerfülltes", translation = "voodoo filled", note = "" }
+WordHunterWoW_Dictionary_DE["voodoopirschers"] = { word = "Voodoopirschers", translation = "voodoo stalker", note = "" }
+WordHunterWoW_Dictionary_DE["voodoosiegel"] = { word = "Voodoosiegel", translation = "voodoo seal", note = "" }
+WordHunterWoW_Dictionary_DE["vorarbeiterhelm"] = { word = "Vorarbeiterhelm", translation = "foreman helmet", note = "" }
+WordHunterWoW_Dictionary_DE["vorbereitetes"] = { word = "vorbereitetes", translation = "prepared", note = "" }
+WordHunterWoW_Dictionary_DE["vorbereitungsteleport"] = { word = "Vorbereitungsteleport", translation = "preparation teleport", note = "" }
+WordHunterWoW_Dictionary_DE["vord'anaargefängnis"] = { word = "Vord'anaargefängnis", translation = "vord'anaar prison", note = "" }
+WordHunterWoW_Dictionary_DE["vorfahren-mantel"] = { word = "Vorfahren-Mantel", translation = "ancestral coat", note = "" }
+WordHunterWoW_Dictionary_DE["vorgetäuschten"] = { word = "vorgetäuschten", translation = "pretended", note = "" }
+WordHunterWoW_Dictionary_DE["vorherrschaftsanhänger"] = { word = "Vorherrschaftsanhänger", translation = "supremacy Followers", note = "" }
+WordHunterWoW_Dictionary_DE["vorherrschaftsarmwickel"] = { word = "Vorherrschaftsarmwickel", translation = "supremacy arm wraps", note = "" }
+WordHunterWoW_Dictionary_DE["vorherrschaftsgürtel"] = { word = "Vorherrschaftsgürtel", translation = "supremacy Belt", note = "" }
+WordHunterWoW_Dictionary_DE["vorherrschaftskordel"] = { word = "Vorherrschaftskordel", translation = "supremacy Cord", note = "" }
+WordHunterWoW_Dictionary_DE["vorherrschaftsstiefel"] = { word = "Vorherrschaftsstiefel", translation = "domination Boots", note = "" }
+WordHunterWoW_Dictionary_DE["vorratsranzen"] = { word = "Vorratsranzen", translation = "storage bag", note = "" }
+WordHunterWoW_Dictionary_DE["vorratsrouten"] = { word = "Vorratsrouten", translation = "supply routes", note = "" }
+WordHunterWoW_Dictionary_DE["vorratssammlung"] = { word = "Vorratssammlung", translation = "stock collection", note = "" }
+WordHunterWoW_Dictionary_DE["vorreiterringe"] = { word = "Vorreiterringe", translation = "pioneer rings", note = "" }
+WordHunterWoW_Dictionary_DE["vorrunde"] = { word = "Vorrunde", translation = "preliminary round", note = "" }
+WordHunterWoW_Dictionary_DE["vorwände"] = { word = "Vorwände", translation = "pretexts", note = "" }
+WordHunterWoW_Dictionary_DE["vorzauber"] = { word = "Vorzauber", translation = "prelude", note = "" }
+WordHunterWoW_Dictionary_DE["vrykulkönige"] = { word = "Vrykulkönige", translation = "Vrykul Kings", note = "" }
+WordHunterWoW_Dictionary_DE["vrykulscher"] = { word = "vrykulscher", translation = "vrykul", note = "adjective derived from Vrykul" }
+WordHunterWoW_Dictionary_DE["vrykulstatue"] = { word = "Vrykulstatue", translation = "Vrykul statue", note = "" }
+WordHunterWoW_Dictionary_DE["vrykultradition"] = { word = "Vrykultradition", translation = "Vrykul tradition", note = "" }
+WordHunterWoW_Dictionary_DE["vrykultstatus"] = { word = "Vrykultstatus", translation = "vrycult status", note = "" }
+WordHunterWoW_Dictionary_DE["vuldren-tierhautarmschienen"] = { word = "Vuldren-Tierhautarmschienen", translation = "vuldren hide bracers", note = "" }
+WordHunterWoW_Dictionary_DE["vuldrenalpha"] = { word = "Vuldrenalpha", translation = "vuldren alpha", note = "" }
+WordHunterWoW_Dictionary_DE["vuldrenalphas"] = { word = "Vuldrenalphas", translation = "Vuldrenalpha's", note = "genitive of Vuldrenalpha" }
+WordHunterWoW_Dictionary_DE["vulgaras"] = { word = "Vulgaras", translation = "Vulgara's", note = "genitive of Vulgara" }
+WordHunterWoW_Dictionary_DE["vulkangeysir"] = { word = "Vulkangeysir", translation = "volcano geyser", note = "" }
+WordHunterWoW_Dictionary_DE["vulkantotem"] = { word = "Vulkantotem", translation = "volcano totem", note = "" }
+WordHunterWoW_Dictionary_DE["völkerball"] = { word = "Völkerball", translation = "dodgeball", note = "" }
+WordHunterWoW_Dictionary_DE["völlerei"] = { word = "Völlerei", translation = "gluttony", note = "" }
+WordHunterWoW_Dictionary_DE["wabenkammer"] = { word = "Wabenkammer", translation = "honeycomb chamber", note = "" }
+WordHunterWoW_Dictionary_DE["wachsbildnis"] = { word = "Wachsbildnis", translation = "wax portrait", note = "" }
+WordHunterWoW_Dictionary_DE["wachsbildnisse"] = { word = "Wachsbildnisse", translation = "wax effigies", note = "" }
+WordHunterWoW_Dictionary_DE["wachsbildnissen"] = { word = "Wachsbildnissen", translation = "wax portraits", note = "" }
+WordHunterWoW_Dictionary_DE["wachstumsleiste"] = { word = "Wachstumsleiste", translation = "growth bar", note = "" }
+WordHunterWoW_Dictionary_DE["waffenfertigkeitswerten"] = { word = "Waffenfertigkeitswerten", translation = "weapon skill values", note = "" }
+WordHunterWoW_Dictionary_DE["waffenscheide"] = { word = "Waffenscheide", translation = "weapon scabbard", note = "" }
+WordHunterWoW_Dictionary_DE["waffensteinen"] = { word = "Waffensteinen", translation = "weapon stones", note = "" }
+WordHunterWoW_Dictionary_DE["waffensystemen"] = { word = "Waffensystemen", translation = "weapon systems", note = "" }
+WordHunterWoW_Dictionary_DE["waffentechnik"] = { word = "Waffentechnik", translation = "weapons technology", note = "" }
+WordHunterWoW_Dictionary_DE["wahnsinnshändler"] = { word = "Wahnsinnshändler", translation = "insanity dealer", note = "" }
+WordHunterWoW_Dictionary_DE["wahrheitssuchers"] = { word = "Wahrheitssuchers", translation = "truth seeker", note = "" }
+WordHunterWoW_Dictionary_DE["wahrlieds"] = { word = "Wahrlieds", translation = "true Song", note = "" }
+WordHunterWoW_Dictionary_DE["waldemar"] = { word = "Waldemar", translation = "Waldemar", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["waldgrün"] = { word = "Waldgrün", translation = "forest green", note = "" }
+WordHunterWoW_Dictionary_DE["waldlanddach"] = { word = "Waldlanddach", translation = "woodland roof", note = "" }
+WordHunterWoW_Dictionary_DE["waldlederhelm"] = { word = "Waldlederhelm", translation = "forest leather helmet", note = "" }
+WordHunterWoW_Dictionary_DE["waldlords"] = { word = "Waldlords", translation = "forest Lords", note = "" }
+WordHunterWoW_Dictionary_DE["waldläufercaptain"] = { word = "Waldläufercaptain", translation = "ranger Captain", note = "" }
+WordHunterWoW_Dictionary_DE["waldläuferdolch"] = { word = "Waldläuferdolch", translation = "ranger Dagger", note = "" }
+WordHunterWoW_Dictionary_DE["waldläuferlehrlingsumhang"] = { word = "Waldläuferlehrlingsumhang", translation = "apprentice Ranger Cloak", note = "" }
+WordHunterWoW_Dictionary_DE["waldorakelumhang"] = { word = "Waldorakelumhang", translation = "forest oracle cloak", note = "" }
+WordHunterWoW_Dictionary_DE["waldpilz"] = { word = "Waldpilz", translation = "forest mushroom", note = "" }
+WordHunterWoW_Dictionary_DE["waldseiden-handschuhe"] = { word = "Waldseiden-Handschuhe", translation = "forest silk gloves", note = "" }
+WordHunterWoW_Dictionary_DE["waldseidenhandschuhe"] = { word = "Waldseidenhandschuhe", translation = "forest silk gloves", note = "" }
+WordHunterWoW_Dictionary_DE["waldtrollgamaschen"] = { word = "Waldtrollgamaschen", translation = "forest troll leggings", note = "" }
+WordHunterWoW_Dictionary_DE["waldverteidigers"] = { word = "Waldverteidigers", translation = "forest defenders", note = "" }
+WordHunterWoW_Dictionary_DE["waldweberschlitzer"] = { word = "Waldweberschlitzer", translation = "forest Weaver Slasher", note = "" }
+WordHunterWoW_Dictionary_DE["waldwind"] = { word = "Waldwind", translation = "forest wind", note = "" }
+WordHunterWoW_Dictionary_DE["waldwolfes"] = { word = "Waldwolfes", translation = "forest wolf", note = "" }
+WordHunterWoW_Dictionary_DE["wallendes"] = { word = "Wallendes", translation = "walling", note = "" }
+WordHunterWoW_Dictionary_DE["wals"] = { word = "Wals", translation = "Wal's", note = "genitive of Wal" }
+WordHunterWoW_Dictionary_DE["waltons"] = { word = "Waltons", translation = "Walton's", note = "genitive of Walton" }
+WordHunterWoW_Dictionary_DE["wandererbreitschwert"] = { word = "Wandererbreitschwert", translation = "wanderer's broadsword", note = "" }
+WordHunterWoW_Dictionary_DE["wanderstiefel"] = { word = "Wanderstiefel", translation = "hiking boots", note = "" }
+WordHunterWoW_Dictionary_DE["wandlergürtel"] = { word = "Wandlergürtel", translation = "transducer belt", note = "" }
+WordHunterWoW_Dictionary_DE["warcrafts"] = { word = "Warcrafts", translation = "Warcraft's", note = "genitive of Warcraft" }
+WordHunterWoW_Dictionary_DE["warnten"] = { word = "warnten", translation = "warned", note = "" }
+WordHunterWoW_Dictionary_DE["warsongklans"] = { word = "Warsongklans", translation = "Warsong Clan", note = "" }
+WordHunterWoW_Dictionary_DE["wartender"] = { word = "Wartender", translation = "waiter", note = "" }
+WordHunterWoW_Dictionary_DE["wartungsschock"] = { word = "Wartungsschock", translation = "maintenance shock", note = "" }
+WordHunterWoW_Dictionary_DE["waschechter"] = { word = "Waschechter", translation = "washable", note = "" }
+WordHunterWoW_Dictionary_DE["wasserartige"] = { word = "wasserartige", translation = "water-like", note = "" }
+WordHunterWoW_Dictionary_DE["wasserband"] = { word = "Wasserband", translation = "water band", note = "" }
+WordHunterWoW_Dictionary_DE["wasserblitzsalve"] = { word = "Wasserblitzsalve", translation = "water Lightning Volley", note = "" }
+WordHunterWoW_Dictionary_DE["wasserblüte"] = { word = "Wasserblüte", translation = "water blossom", note = "" }
+WordHunterWoW_Dictionary_DE["wassergefährten"] = { word = "Wassergefährten", translation = "water companions", note = "" }
+WordHunterWoW_Dictionary_DE["wasserkanalisierung"] = { word = "Wasserkanalisierung", translation = "water canalization", note = "" }
+WordHunterWoW_Dictionary_DE["wasserkämpfer"] = { word = "Wasserkämpfer", translation = "water fighter", note = "" }
+WordHunterWoW_Dictionary_DE["wassernova"] = { word = "Wassernova", translation = "water Nova", note = "" }
+WordHunterWoW_Dictionary_DE["wasserschlag"] = { word = "Wasserschlag", translation = "water hammer", note = "" }
+WordHunterWoW_Dictionary_DE["wasserschreiters"] = { word = "Wasserschreiters", translation = "water strider", note = "" }
+WordHunterWoW_Dictionary_DE["wasserschusssalve"] = { word = "Wasserschusssalve", translation = "water shot volley", note = "" }
+WordHunterWoW_Dictionary_DE["wasserseele"] = { word = "Wasserseele", translation = "water soul", note = "" }
+WordHunterWoW_Dictionary_DE["wasserspielzeug"] = { word = "Wasserspielzeug", translation = "water toys", note = "" }
+WordHunterWoW_Dictionary_DE["wasserspritzer"] = { word = "Wasserspritzer", translation = "water splashes", note = "" }
+WordHunterWoW_Dictionary_DE["wasserwalzer"] = { word = "Wasserwalzer", translation = "water Waltz", note = "" }
+WordHunterWoW_Dictionary_DE["wasserwand"] = { word = "Wasserwand", translation = "water wall", note = "" }
+WordHunterWoW_Dictionary_DE["weazels"] = { word = "Weazels", translation = "Weazel's", note = "genitive of Weazel" }
+WordHunterWoW_Dictionary_DE["webspule"] = { word = "Webspule", translation = "weaving spool", note = "" }
+WordHunterWoW_Dictionary_DE["wechselhafte"] = { word = "Wechselhafte", translation = "changeable", note = "" }
+WordHunterWoW_Dictionary_DE["wechselkurses"] = { word = "Wechselkurses", translation = "exchange rate", note = "" }
+WordHunterWoW_Dictionary_DE["weeglis"] = { word = "Weeglis", translation = "Weegli's", note = "genitive of Weegli" }
+WordHunterWoW_Dictionary_DE["wegspülen"] = { word = "Wegspülen", translation = "wash away", note = "" }
+WordHunterWoW_Dictionary_DE["wegweisung"] = { word = "Wegweisung", translation = "directions", note = "" }
+WordHunterWoW_Dictionary_DE["wegwächters"] = { word = "Wegwächters", translation = "waykeepers", note = "" }
+WordHunterWoW_Dictionary_DE["wehende"] = { word = "Wehende", translation = "weaving", note = "" }
+WordHunterWoW_Dictionary_DE["wehtat"] = { word = "wehtat", translation = "hurt", note = "" }
+WordHunterWoW_Dictionary_DE["weichlederkappe"] = { word = "Weichlederkappe", translation = "soft leather cap", note = "" }
+WordHunterWoW_Dictionary_DE["weihnacht"] = { word = "Weihnacht", translation = "christmas", note = "" }
+WordHunterWoW_Dictionary_DE["weingläsern"] = { word = "Weingläsern", translation = "wine glasses", note = "" }
+WordHunterWoW_Dictionary_DE["weitschreiterjunges"] = { word = "Weitschreiterjunges", translation = "farstrider Cub", note = "" }
+WordHunterWoW_Dictionary_DE["weitschreiterruf"] = { word = "Weitschreiterruf", translation = "farstrider call", note = "" }
+WordHunterWoW_Dictionary_DE["weitschreiterschnabel"] = { word = "Weitschreiterschnabel", translation = "long-strider's beak", note = "" }
+WordHunterWoW_Dictionary_DE["welkbissarmschienen"] = { word = "Welkbissarmschienen", translation = "witherbite Bracers", note = "" }
+WordHunterWoW_Dictionary_DE["welkender"] = { word = "Welkender", translation = "withering", note = "" }
+WordHunterWoW_Dictionary_DE["welkschlunds"] = { word = "Welkschlunds", translation = "withering Maws", note = "" }
+WordHunterWoW_Dictionary_DE["wellenformers"] = { word = "Wellenformers", translation = "waveformer", note = "" }
+WordHunterWoW_Dictionary_DE["wellenreiterschuhe"] = { word = "Wellenreiterschuhe", translation = "surfing shoes", note = "" }
+WordHunterWoW_Dictionary_DE["wellenschmettern"] = { word = "Wellenschmettern", translation = "wave crashing", note = "" }
+WordHunterWoW_Dictionary_DE["wellensprecherarmbänder"] = { word = "Wellensprecherarmbänder", translation = "wave speaker bracelets", note = "" }
+WordHunterWoW_Dictionary_DE["wellensprecherband"] = { word = "Wellensprecherband", translation = "wave speaker band", note = "" }
+WordHunterWoW_Dictionary_DE["wellensprecherbeinwickel"] = { word = "Wellensprecherbeinwickel", translation = "wave speaker leg wraps", note = "" }
+WordHunterWoW_Dictionary_DE["wellensprechergötze"] = { word = "Wellensprechergötze", translation = "wave speaker idol", note = "" }
+WordHunterWoW_Dictionary_DE["wellensprechergürtel"] = { word = "Wellensprechergürtel", translation = "wave speaker belt", note = "" }
+WordHunterWoW_Dictionary_DE["wellensprecherhandschuhe"] = { word = "Wellensprecherhandschuhe", translation = "wavespeaker Gloves", note = "" }
+WordHunterWoW_Dictionary_DE["wellensprecherkappe"] = { word = "Wellensprecherkappe", translation = "wave speaker cap", note = "" }
+WordHunterWoW_Dictionary_DE["wellensprecherring"] = { word = "Wellensprecherring", translation = "wave speaker ring", note = "" }
+WordHunterWoW_Dictionary_DE["wellensprecherschulterstücke"] = { word = "Wellensprecherschulterstücke", translation = "wavespeaker Pauldrons", note = "" }
+WordHunterWoW_Dictionary_DE["wellensprecherstein"] = { word = "Wellensprecherstein", translation = "wavespeaker Stone", note = "" }
+WordHunterWoW_Dictionary_DE["wellensprecherstiefel"] = { word = "Wellensprecherstiefel", translation = "wavespeaker Boots", note = "" }
+WordHunterWoW_Dictionary_DE["wellensprechertunika"] = { word = "Wellensprechertunika", translation = "wavespeaker tunic", note = "" }
+WordHunterWoW_Dictionary_DE["wellensprecherumhang"] = { word = "Wellensprecherumhang", translation = "wavespeaker Cloak", note = "" }
+WordHunterWoW_Dictionary_DE["welpenfeuerzauberstab"] = { word = "Welpenfeuerzauberstab", translation = "puppy Fire Wand", note = "" }
+WordHunterWoW_Dictionary_DE["welpenschuppenhalskette"] = { word = "Welpenschuppenhalskette", translation = "puppy shed necklace", note = "" }
+WordHunterWoW_Dictionary_DE["welt-pvp-areal"] = { word = "Welt-PvP-Areal", translation = "world PvP area", note = "" }
+WordHunterWoW_Dictionary_DE["welt-pvp-erfolge"] = { word = "Welt-PvP-Erfolge", translation = "world PvP Achievements", note = "" }
+WordHunterWoW_Dictionary_DE["welt-pvp-weltquests"] = { word = "Welt-PvP-Weltquests", translation = "world PvP world quests", note = "" }
+WordHunterWoW_Dictionary_DE["weltenentweihers"] = { word = "Weltenentweihers", translation = "world Defiler", note = "" }
+WordHunterWoW_Dictionary_DE["weltenseelenaegis"] = { word = "Weltenseelenaegis", translation = "world Soul Aegis", note = "" }
+WordHunterWoW_Dictionary_DE["weltenseelenwerk"] = { word = "Weltenseelenwerk", translation = "world soul work", note = "" }
+WordHunterWoW_Dictionary_DE["werbelizenzantrag"] = { word = "Werbelizenzantrag", translation = "advertising License Application", note = "" }
+WordHunterWoW_Dictionary_DE["werkzeugstehlenden"] = { word = "werkzeugstehlenden", translation = "tool stealers", note = "" }
+WordHunterWoW_Dictionary_DE["werkzeugsteinen"] = { word = "Werkzeugsteinen", translation = "tool stones", note = "" }
+WordHunterWoW_Dictionary_DE["westpoint-turm"] = { word = "Westpoint-Turm", translation = "westpoint Tower", note = "" }
+WordHunterWoW_Dictionary_DE["westsäule"] = { word = "Westsäule", translation = "west column", note = "" }
+WordHunterWoW_Dictionary_DE["wettbewerbsmünze"] = { word = "Wettbewerbsmünze", translation = "competition coin", note = "" }
+WordHunterWoW_Dictionary_DE["wetterfester"] = { word = "wetterfester", translation = "more weatherproof", note = "" }
+WordHunterWoW_Dictionary_DE["wetterhahn"] = { word = "Wetterhahn", translation = "weathercock", note = "" }
+WordHunterWoW_Dictionary_DE["wettermaschine"] = { word = "Wettermaschine", translation = "weather machine", note = "" }
+WordHunterWoW_Dictionary_DE["wetters"] = { word = "Wetters", translation = "weather", note = "" }
+WordHunterWoW_Dictionary_DE["wheelers"] = { word = "Wheelers", translation = "Wheeler's", note = "genitive of Wheeler" }
+WordHunterWoW_Dictionary_DE["whipfangs"] = { word = "Whipfangs", translation = "Whipfang's", note = "genitive of Whipfang" }
+WordHunterWoW_Dictionary_DE["whipple-besitz"] = { word = "Whipple-Besitz", translation = "whipple ownership", note = "" }
+WordHunterWoW_Dictionary_DE["whirleygigs"] = { word = "Whirleygigs", translation = "whirley gigs", note = "" }
+WordHunterWoW_Dictionary_DE["whitemanes"] = { word = "Whitemanes", translation = "Whitemane's", note = "genitive of Whitemane" }
+WordHunterWoW_Dictionary_DE["wichtelhexers"] = { word = "Wichtelhexers", translation = "imp Witcher", note = "" }
+WordHunterWoW_Dictionary_DE["wichtelhorde"] = { word = "Wichtelhorde", translation = "Gnome horde", note = "" }
+WordHunterWoW_Dictionary_DE["wichtelige"] = { word = "Wichtelige", translation = "important ones", note = "" }
+WordHunterWoW_Dictionary_DE["wichtlus"] = { word = "Wichtlus", translation = "wight", note = "" }
+WordHunterWoW_Dictionary_DE["widerborstigen"] = { word = "widerborstigen", translation = "stubborn", note = "" }
+WordHunterWoW_Dictionary_DE["widersinniger"] = { word = "Widersinniger", translation = "more absurd", note = "" }
+WordHunterWoW_Dictionary_DE["widersprach"] = { word = "widersprach", translation = "contradicted", note = "" }
+WordHunterWoW_Dictionary_DE["widersprüchlicher"] = { word = "Widersprüchlicher", translation = "more contradictory", note = "" }
+WordHunterWoW_Dictionary_DE["widerstandsbrechers"] = { word = "Widerstandsbrechers", translation = "resistance breaker", note = "" }
+WordHunterWoW_Dictionary_DE["widerstrebender"] = { word = "Widerstrebender", translation = "more reluctant", note = "" }
+WordHunterWoW_Dictionary_DE["widerstreitenden"] = { word = "widerstreitenden", translation = "conflicting", note = "" }
+WordHunterWoW_Dictionary_DE["widertauglicher"] = { word = "Widertauglicher", translation = "more unsuitable", note = "" }
+WordHunterWoW_Dictionary_DE["widerwillige"] = { word = "widerwillige", translation = "reluctant", note = "" }
+WordHunterWoW_Dictionary_DE["widmung"] = { word = "Widmung", translation = "dedication", note = "" }
+WordHunterWoW_Dictionary_DE["wiederaufgewerteter"] = { word = "Wiederaufgewerteter", translation = "refurbished", note = "" }
+WordHunterWoW_Dictionary_DE["wiederaufladbare"] = { word = "wiederaufladbare", translation = "rechargeable", note = "" }
+WordHunterWoW_Dictionary_DE["wiederbestelltes"] = { word = "wiederbestelltes", translation = "reordered", note = "" }
+WordHunterWoW_Dictionary_DE["wiedererstandene"] = { word = "Wiedererstandene", translation = "resurrected", note = "" }
+WordHunterWoW_Dictionary_DE["wiedergeburten"] = { word = "Wiedergeburten", translation = "rebirths", note = "" }
+WordHunterWoW_Dictionary_DE["wiedergutmachungsring"] = { word = "Wiedergutmachungsring", translation = "reparation ring", note = "" }
+WordHunterWoW_Dictionary_DE["wiedergängerblut"] = { word = "Wiedergängerblut", translation = "revenant blood", note = "" }
+WordHunterWoW_Dictionary_DE["wiederhallende"] = { word = "Wiederhallende", translation = "reverberating", note = "" }
+WordHunterWoW_Dictionary_DE["wiederhergestelltes"] = { word = "Wiederhergestelltes", translation = "restored", note = "" }
+WordHunterWoW_Dictionary_DE["wiederherstellungstrank"] = { word = "Wiederherstellungstrank", translation = "restoration Potion", note = "" }
+WordHunterWoW_Dictionary_DE["wiederholbar"] = { word = "wiederholbar", translation = "repeatable", note = "" }
+WordHunterWoW_Dictionary_DE["wiedernehmen"] = { word = "wiedernehmen", translation = "resume", note = "" }
+WordHunterWoW_Dictionary_DE["wiederverwerters"] = { word = "Wiederverwerters", translation = "recycler", note = "" }
+WordHunterWoW_Dictionary_DE["wildaroma"] = { word = "Wildaroma", translation = "wild aroma", note = "" }
+WordHunterWoW_Dictionary_DE["wildblume"] = { word = "Wildblume", translation = "wildflower", note = "" }
+WordHunterWoW_Dictionary_DE["wildblüte"] = { word = "Wildblüte", translation = "wildflower", note = "" }
+WordHunterWoW_Dictionary_DE["wildererstiefel"] = { word = "Wildererstiefel", translation = "poacher's boots", note = "" }
+WordHunterWoW_Dictionary_DE["wildfang"] = { word = "Wildfang", translation = "tomboy", note = "" }
+WordHunterWoW_Dictionary_DE["wildfleischstück"] = { word = "Wildfleischstück", translation = "piece of game meat", note = "" }
+WordHunterWoW_Dictionary_DE["wildgores"] = { word = "Wildgores", translation = "Wildgore's", note = "genitive of Wildgore" }
+WordHunterWoW_Dictionary_DE["wildhammersoldaten"] = { word = "Wildhammersoldaten", translation = "wildhammer Soldiers", note = "" }
+WordHunterWoW_Dictionary_DE["wildhonig"] = { word = "Wildhonig", translation = "wild honey", note = "" }
+WordHunterWoW_Dictionary_DE["wildkräutern"] = { word = "Wildkräutern", translation = "wild herbs", note = "" }
+WordHunterWoW_Dictionary_DE["wildlederarmschienen"] = { word = "Wildlederarmschienen", translation = "suede bracers", note = "" }
+WordHunterWoW_Dictionary_DE["wildledergürtel"] = { word = "Wildledergürtel", translation = "suede belt", note = "" }
+WordHunterWoW_Dictionary_DE["wildlederhandschuhe"] = { word = "Wildlederhandschuhe", translation = "suede gloves", note = "" }
+WordHunterWoW_Dictionary_DE["wildlederhose"] = { word = "Wildlederhose", translation = "suede pants", note = "" }
+WordHunterWoW_Dictionary_DE["wildlederhut"] = { word = "Wildlederhut", translation = "suede hat", note = "" }
+WordHunterWoW_Dictionary_DE["wildlederrüstungsset"] = { word = "Wildlederrüstungsset", translation = "suede armor set", note = "" }
+WordHunterWoW_Dictionary_DE["wildlederschuhe"] = { word = "Wildlederschuhe", translation = "suede shoes", note = "" }
+WordHunterWoW_Dictionary_DE["wildlederschulterstücke"] = { word = "Wildlederschulterstücke", translation = "suede pauldrons", note = "" }
+WordHunterWoW_Dictionary_DE["wildling"] = { word = "Wildling", translation = "wildling", note = "" }
+WordHunterWoW_Dictionary_DE["wildnisgestalt"] = { word = "Wildnisgestalt", translation = "wilderness shape", note = "" }
+WordHunterWoW_Dictionary_DE["wildnishofes"] = { word = "Wildnishofes", translation = "wilderness farm", note = "" }
+WordHunterWoW_Dictionary_DE["wildniskönig"] = { word = "Wildniskönig", translation = "wilderness King", note = "" }
+WordHunterWoW_Dictionary_DE["wildniskönigs"] = { word = "Wildniskönigs", translation = "wilderness King", note = "" }
+WordHunterWoW_Dictionary_DE["wildnislager"] = { word = "Wildnislager", translation = "wilderness camp", note = "" }
+WordHunterWoW_Dictionary_DE["wildniswahrnehmung"] = { word = "Wildniswahrnehmung", translation = "wilderness perception", note = "" }
+WordHunterWoW_Dictionary_DE["wildpfotengrat"] = { word = "Wildpfotengrat", translation = "wildpaw Ridge", note = "" }
+WordHunterWoW_Dictionary_DE["wildtierheilers"] = { word = "Wildtierheilers", translation = "wildlife healer", note = "" }
+WordHunterWoW_Dictionary_DE["wildtierkämpfer"] = { word = "Wildtierkämpfer", translation = "wildlife fighter", note = "" }
+WordHunterWoW_Dictionary_DE["wildtierschlächters"] = { word = "Wildtierschlächters", translation = "wild animal slaughterer", note = "" }
+WordHunterWoW_Dictionary_DE["wildtiertötens"] = { word = "Wildtiertötens", translation = "killing wild animals", note = "" }
+WordHunterWoW_Dictionary_DE["wildwuchsbändigers"] = { word = "Wildwuchsbändigers", translation = "wild growth tamer", note = "" }
+WordHunterWoW_Dictionary_DE["wildwurzelweben"] = { word = "Wildwurzelweben", translation = "wild root weaving", note = "" }
+WordHunterWoW_Dictionary_DE["willensstarker"] = { word = "Willensstarker", translation = "stronger willed", note = "" }
+WordHunterWoW_Dictionary_DE["windabgenutzte"] = { word = "Windabgenutzte", translation = "wind worn", note = "" }
+WordHunterWoW_Dictionary_DE["windbrunnen"] = { word = "Windbrunnen", translation = "wind fountain", note = "" }
+WordHunterWoW_Dictionary_DE["winddurchfluteter"] = { word = "Winddurchfluteter", translation = "wind-drenched", note = "" }
+WordHunterWoW_Dictionary_DE["windgebundener"] = { word = "Windgebundener", translation = "windbound", note = "" }
+WordHunterWoW_Dictionary_DE["windgeformter"] = { word = "Windgeformter", translation = "wind-shaped", note = "" }
+WordHunterWoW_Dictionary_DE["windgepeitscht"] = { word = "Windgepeitscht", translation = "windswept", note = "" }
+WordHunterWoW_Dictionary_DE["windgeschmiedete"] = { word = "Windgeschmiedete", translation = "windforged", note = "" }
+WordHunterWoW_Dictionary_DE["windgesegnet"] = { word = "Windgesegnet", translation = "wind blessed", note = "" }
+WordHunterWoW_Dictionary_DE["windgetragenen"] = { word = "windgetragenen", translation = "wind-borne", note = "" }
+WordHunterWoW_Dictionary_DE["windgewickelte"] = { word = "windgewickelte", translation = "wind-wrapped", note = "" }
+WordHunterWoW_Dictionary_DE["windgewickeltes"] = { word = "windgewickeltes", translation = "wind-wrapped", note = "" }
+WordHunterWoW_Dictionary_DE["windhieb"] = { word = "Windhieb", translation = "wind slash", note = "" }
+WordHunterWoW_Dictionary_DE["windhohlessenz"] = { word = "Windhohlessenz", translation = "wind Hollow Essence", note = "" }
+WordHunterWoW_Dictionary_DE["windhülle"] = { word = "Windhülle", translation = "wind cover", note = "" }
+WordHunterWoW_Dictionary_DE["windkanalisierung"] = { word = "Windkanalisierung", translation = "wind tunneling", note = "" }
+WordHunterWoW_Dictionary_DE["windlauf"] = { word = "Windlauf", translation = "wind run", note = "" }
+WordHunterWoW_Dictionary_DE["windles"] = { word = "Windles", translation = "Windle's", note = "genitive of Windle" }
+WordHunterWoW_Dictionary_DE["windmeisterin"] = { word = "Windmeisterin", translation = "wind Master", note = "" }
+WordHunterWoW_Dictionary_DE["windnatterschuppenumhang"] = { word = "Windnatterschuppenumhang", translation = "windsnake Scale Cloak", note = "" }
+WordHunterWoW_Dictionary_DE["windrausch"] = { word = "Windrausch", translation = "wind rush", note = "" }
+WordHunterWoW_Dictionary_DE["windschnitterschienbeinschützer"] = { word = "Windschnitterschienbeinschützer", translation = "windreaver Greaves", note = "" }
+WordHunterWoW_Dictionary_DE["windschreiterkranich"] = { word = "Windschreiterkranich", translation = "wind striding crane", note = "" }
+WordHunterWoW_Dictionary_DE["windschreiterküken"] = { word = "Windschreiterküken", translation = "windstrider chicks", note = "" }
+WordHunterWoW_Dictionary_DE["windschreitern"] = { word = "Windschreitern", translation = "windstriders", note = "" }
+WordHunterWoW_Dictionary_DE["windschreiterreiten"] = { word = "Windschreiterreiten", translation = "windstrider riding", note = "" }
+WordHunterWoW_Dictionary_DE["winterwolfbeschwörung"] = { word = "Winterwolfbeschwörung", translation = "winter Wolf Summoning", note = "" }
+WordHunterWoW_Dictionary_DE["winzing"] = { word = "Winzing", translation = "tiny one", note = "playful form of winzig (tiny)" }
+WordHunterWoW_Dictionary_DE["wirbelschlag"] = { word = "Wirbelschlag", translation = "whirlwind", note = "" }
+WordHunterWoW_Dictionary_DE["wirbelschwingenbecken"] = { word = "Wirbelschwingenbecken", translation = "vortex swing cymbal", note = "" }
+WordHunterWoW_Dictionary_DE["wirbelstoss"] = { word = "Wirbelstoß", translation = "spinal shock", note = "" }
+WordHunterWoW_Dictionary_DE["wirbelwasser"] = { word = "Wirbelwasser", translation = "swirl water", note = "" }
+WordHunterWoW_Dictionary_DE["wirbelwindsäbel"] = { word = "Wirbelwindsäbel", translation = "whirlwind Saber", note = "" }
+WordHunterWoW_Dictionary_DE["wirkungsloser"] = { word = "Wirkungsloser", translation = "more ineffective", note = "" }
+WordHunterWoW_Dictionary_DE["wirkungsweisen"] = { word = "Wirkungsweisen", translation = "modes of action", note = "" }
+WordHunterWoW_Dictionary_DE["wirrer"] = { word = "Wirrer", translation = "confused", note = "" }
+WordHunterWoW_Dictionary_DE["wirrungen"] = { word = "Wirrungen", translation = "troubles", note = "" }
+WordHunterWoW_Dictionary_DE["wirtschaftlicher"] = { word = "wirtschaftlicher", translation = "more economical", note = "" }
+WordHunterWoW_Dictionary_DE["wirtshaus"] = { word = "Wirtshaus", translation = "inn", note = "" }
+WordHunterWoW_Dictionary_DE["wisperndes"] = { word = "Wisperndes", translation = "whispering", note = "" }
+WordHunterWoW_Dictionary_DE["wissenspunkt"] = { word = "Wissenspunkt", translation = "knowledge point", note = "" }
+WordHunterWoW_Dictionary_DE["witherbarkhöhlen"] = { word = "Witherbarkhöhlen", translation = "witherbark Caves", note = "" }
+WordHunterWoW_Dictionary_DE["witwenjäger"] = { word = "Witwenjäger", translation = "widow Hunter", note = "" }
+WordHunterWoW_Dictionary_DE["witziger"] = { word = "Witziger", translation = "funnier", note = "" }
+WordHunterWoW_Dictionary_DE["wizlos"] = { word = "Wizlos", translation = "wizless", note = "" }
+WordHunterWoW_Dictionary_DE["wohlgezielter"] = { word = "wohlgezielter", translation = "more well-targeted", note = "" }
+WordHunterWoW_Dictionary_DE["wolf-beschwörung"] = { word = "Wolf-Beschwörung", translation = "wolf summoning", note = "" }
+WordHunterWoW_Dictionary_DE["wolfpfeife"] = { word = "Wolfpfeife", translation = "wolf whistle", note = "" }
+WordHunterWoW_Dictionary_DE["wolfsbalggürtel"] = { word = "Wolfsbalggürtel", translation = "wolf hide belt", note = "" }
+WordHunterWoW_Dictionary_DE["wolfsfell"] = { word = "Wolfsfell", translation = "wolfskin", note = "" }
+WordHunterWoW_Dictionary_DE["wolfsorgane"] = { word = "Wolfsorgane", translation = "wolf organs", note = "" }
+WordHunterWoW_Dictionary_DE["wolfsreiters"] = { word = "Wolfsreiters", translation = "wolfsreiter", note = "" }
+WordHunterWoW_Dictionary_DE["wolkenblaue"] = { word = "Wolkenblaue", translation = "cloud blue", note = "" }
+WordHunterWoW_Dictionary_DE["wolkenblauen"] = { word = "wolkenblauen", translation = "cloud blue", note = "" }
+WordHunterWoW_Dictionary_DE["wolkenblauer"] = { word = "Wolkenblauer", translation = "cloud bluer", note = "" }
+WordHunterWoW_Dictionary_DE["wolkenblaues"] = { word = "Wolkenblaues", translation = "cloud blue", note = "" }
+WordHunterWoW_Dictionary_DE["windschreiters"] = { word = "Windschreiters", translation = "windstrider", note = "" }
+WordHunterWoW_Dictionary_DE["windschreitertrockenfleisch"] = { word = "Windschreitertrockenfleisch", translation = "windstrider Jerky", note = "" }
+WordHunterWoW_Dictionary_DE["windsongarmreif"] = { word = "Windsongarmreif", translation = "windsong bangle", note = "" }
+WordHunterWoW_Dictionary_DE["windsongkriecherfleisch"] = { word = "Windsongkriecherfleisch", translation = "windsong Crawlflesh", note = "" }
+WordHunterWoW_Dictionary_DE["windspalter"] = { word = "Windspalter", translation = "windsplitter", note = "" }
+WordHunterWoW_Dictionary_DE["windstachel"] = { word = "Windstachel", translation = "wind Stinger", note = "" }
+WordHunterWoW_Dictionary_DE["windsteinamulett"] = { word = "Windsteinamulett", translation = "windstone amulet", note = "" }
+WordHunterWoW_Dictionary_DE["windsteinformationen"] = { word = "Windsteinformationen", translation = "windstone formations", note = "" }
+WordHunterWoW_Dictionary_DE["windstille"] = { word = "Windstille", translation = "calm wind", note = "" }
+WordHunterWoW_Dictionary_DE["windstosspfeil"] = { word = "Windstoßpfeil", translation = "wind gust arrow", note = "" }
+WordHunterWoW_Dictionary_DE["windtunnel"] = { word = "Windtunnel", translation = "wind tunnel", note = "" }
+WordHunterWoW_Dictionary_DE["windwandeln"] = { word = "Windwandeln", translation = "windwalking", note = "" }
+WordHunterWoW_Dictionary_DE["windweisenkriecher"] = { word = "Windweisenkriecher", translation = "windsage Creeper", note = "" }
+WordHunterWoW_Dictionary_DE["windweisenkriecherfleisch"] = { word = "Windweisenkriecherfleisch", translation = "windsagecrawler flesh", note = "" }
+WordHunterWoW_Dictionary_DE["windweisenkriechern"] = { word = "Windweisenkriechern", translation = "windwise Creepers", note = "" }
+WordHunterWoW_Dictionary_DE["windweisenkriechers"] = { word = "Windweisenkriechers", translation = "windwise Crawler", note = "" }
+WordHunterWoW_Dictionary_DE["winter-panzerarmschienen"] = { word = "Winter-Panzerarmschienen", translation = "winter Mail Bracers", note = "" }
+WordHunterWoW_Dictionary_DE["winter-panzergamaschen"] = { word = "Winter-Panzergamaschen", translation = "winter armored leggings", note = "" }
+WordHunterWoW_Dictionary_DE["winter-panzerhandschuhe"] = { word = "Winter-Panzerhandschuhe", translation = "winter gauntlets", note = "" }
+WordHunterWoW_Dictionary_DE["winter-panzerhelmkappe"] = { word = "Winter-Panzerhelmkappe", translation = "winter armored helmet cap", note = "" }
+WordHunterWoW_Dictionary_DE["winter-panzerstiefel"] = { word = "Winter-Panzerstiefel", translation = "winter armor boots", note = "" }
+WordHunterWoW_Dictionary_DE["winterhauchpulli"] = { word = "Winterhauchpulli", translation = "winter veil sweater", note = "" }
+WordHunterWoW_Dictionary_DE["wintern"] = { word = "Wintern", translation = "wintering", note = "" }
+WordHunterWoW_Dictionary_DE["winterquellschleier"] = { word = "Winterquellschleier", translation = "winter spring veil", note = "" }
+WordHunterWoW_Dictionary_DE["winterquellverschleierung"] = { word = "Winterquellverschleierung", translation = "winter spring concealment", note = "" }
+WordHunterWoW_Dictionary_DE["winterspinnen"] = { word = "Winterspinnen", translation = "winter spiders", note = "" }
+WordHunterWoW_Dictionary_DE["winterspringeulenfeder"] = { word = "Winterspringeulenfeder", translation = "winter spring owl feather", note = "" }
+WordHunterWoW_Dictionary_DE["wintersäbler"] = { word = "Wintersäbler", translation = "winter saber", note = "" }
+WordHunterWoW_Dictionary_DE["wintersäblerfell"] = { word = "Wintersäblerfell", translation = "winter saber fur", note = "" }
+WordHunterWoW_Dictionary_DE["winterurlaub"] = { word = "Winterurlaub", translation = "winter vacation", note = "" }
+WordHunterWoW_Dictionary_DE["wolkenschlags"] = { word = "Wolkenschlags", translation = "cloud strike", note = "" }
+WordHunterWoW_Dictionary_DE["wollabschnürbinde"] = { word = "Wollabschnürbinde", translation = "wool tie", note = "" }
+WordHunterWoW_Dictionary_DE["wollmantel"] = { word = "Wollmantel", translation = "wool coat", note = "" }
+WordHunterWoW_Dictionary_DE["wollnahtgurt"] = { word = "Wollnahtgurt", translation = "wool seam strap", note = "" }
+WordHunterWoW_Dictionary_DE["wollreagenzientasche"] = { word = "Wollreagenzientasche", translation = "wool reagent bag", note = "" }
+WordHunterWoW_Dictionary_DE["wolvarlümmel"] = { word = "Wolvarlümmel", translation = "wolvarlout", note = "" }
+WordHunterWoW_Dictionary_DE["womp"] = { word = "Womp", translation = "Womp", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["worgbinders"] = { word = "Worgbinders", translation = "Worgbinder's", note = "genitive of Worgbinder" }
+WordHunterWoW_Dictionary_DE["worgenbann"] = { word = "Worgenbann", translation = "worgenbane", note = "" }
+WordHunterWoW_Dictionary_DE["worgenbann-talisman"] = { word = "Worgenbann-Talisman", translation = "worgenbane talisman", note = "" }
+WordHunterWoW_Dictionary_DE["worgenform"] = { word = "Worgenform", translation = "Worgen form", note = "" }
+WordHunterWoW_Dictionary_DE["worgenstückchen"] = { word = "Worgenstückchen", translation = "Worgen pieces", note = "" }
+WordHunterWoW_Dictionary_DE["worgentransformation"] = { word = "Worgentransformation", translation = "Worgen transformation", note = "" }
+WordHunterWoW_Dictionary_DE["worgflanke"] = { word = "Worgflanke", translation = "worg flank", note = "" }
+WordHunterWoW_Dictionary_DE["worgpelzgamaschen"] = { word = "Worgpelzgamaschen", translation = "worgfur leggings", note = "" }
+WordHunterWoW_Dictionary_DE["wucherborkenarmschienen"] = { word = "Wucherborkenarmschienen", translation = "overgrowth Bracers", note = "" }
+WordHunterWoW_Dictionary_DE["wuchses"] = { word = "Wuchses", translation = "growth", note = "" }
+WordHunterWoW_Dictionary_DE["wuchthammer"] = { word = "Wuchthammer", translation = "balancing hammer", note = "" }
+WordHunterWoW_Dictionary_DE["wuchtige"] = { word = "Wuchtige", translation = "mighty ones", note = "" }
+WordHunterWoW_Dictionary_DE["wuchtiges"] = { word = "Wuchtiges", translation = "massive", note = "" }
+WordHunterWoW_Dictionary_DE["wurfsachen"] = { word = "Wurfsachen", translation = "throwing things", note = "" }
+WordHunterWoW_Dictionary_DE["wurfunfälle"] = { word = "Wurfunfälle", translation = "throwing accidents", note = "" }
+WordHunterWoW_Dictionary_DE["wurmgalle"] = { word = "Wurmgalle", translation = "worm gall", note = "" }
+WordHunterWoW_Dictionary_DE["wurmknolle"] = { word = "Wurmknolle", translation = "worm tuber", note = "" }
+WordHunterWoW_Dictionary_DE["wurmlochteleport"] = { word = "Wurmlochteleport", translation = "wormhole teleport", note = "" }
+WordHunterWoW_Dictionary_DE["wurmtheorie"] = { word = "Wurmtheorie", translation = "worm theory", note = "" }
+WordHunterWoW_Dictionary_DE["wurzelbinders"] = { word = "Wurzelbinders", translation = "root binder", note = "" }
+WordHunterWoW_Dictionary_DE["wurzelgebundene"] = { word = "Wurzelgebundene", translation = "root bound", note = "" }
+WordHunterWoW_Dictionary_DE["wurzelholz"] = { word = "Wurzelholz", translation = "burl wood", note = "" }
+WordHunterWoW_Dictionary_DE["wurzelkappe"] = { word = "Wurzelkappe", translation = "root cap", note = "" }
+WordHunterWoW_Dictionary_DE["wurzelkern"] = { word = "Wurzelkern", translation = "root core", note = "" }
+WordHunterWoW_Dictionary_DE["wurzeltee"] = { word = "Wurzeltee", translation = "root tea", note = "" }
+WordHunterWoW_Dictionary_DE["wurzelwandeln"] = { word = "Wurzelwandeln", translation = "root walking", note = "" }
+WordHunterWoW_Dictionary_DE["wutanfälle"] = { word = "Wutanfälle", translation = "tantrums", note = "" }
+WordHunterWoW_Dictionary_DE["wutverlust"] = { word = "Wutverlust", translation = "loss of anger", note = "" }
+WordHunterWoW_Dictionary_DE["wyrmaks"] = { word = "Wyrmaks", translation = "Wyrmak's", note = "genitive of Wyrmak" }
+WordHunterWoW_Dictionary_DE["wyrmbalgarmschützer"] = { word = "Wyrmbalgarmschützer", translation = "wyrmhide Guards", note = "" }
+WordHunterWoW_Dictionary_DE["wyrmbalgbrustharnisch"] = { word = "Wyrmbalgbrustharnisch", translation = "wyrmhide breastplate", note = "" }
+WordHunterWoW_Dictionary_DE["wyrmbalggamaschen"] = { word = "Wyrmbalggamaschen", translation = "wyrmhide Leggings", note = "" }
+WordHunterWoW_Dictionary_DE["wyrmbalggürtelbund"] = { word = "Wyrmbalggürtelbund", translation = "wyrmhide Belt Covenant", note = "" }
+WordHunterWoW_Dictionary_DE["wyrmbalghalsberge"] = { word = "Wyrmbalghalsberge", translation = "wyrmhide hauberk", note = "" }
+WordHunterWoW_Dictionary_DE["wyrmbalgkopfschutz"] = { word = "Wyrmbalgkopfschutz", translation = "wyrmhide headguard", note = "" }
+WordHunterWoW_Dictionary_DE["wyrmbalgschulterklappen"] = { word = "Wyrmbalgschulterklappen", translation = "wyrmhide shoulder boards", note = "" }
+WordHunterWoW_Dictionary_DE["wyrmbalgstulpen"] = { word = "Wyrmbalgstulpen", translation = "wyrmhide Gauntlets", note = "" }
+WordHunterWoW_Dictionary_DE["wyrmbalgtreter"] = { word = "Wyrmbalgtreter", translation = "wyrmhide Treader", note = "" }
+WordHunterWoW_Dictionary_DE["wyrmthalaks"] = { word = "Wyrmthalaks", translation = "Wyrmthalak's", note = "genitive of Wyrmthalak" }
+WordHunterWoW_Dictionary_DE["wächterbot"] = { word = "Wächterbot", translation = "guardian bot", note = "" }
+WordHunterWoW_Dictionary_DE["wächterinnengleve"] = { word = "Wächterinnengleve", translation = "guardian Glaive", note = "" }
+WordHunterWoW_Dictionary_DE["wächterkern"] = { word = "Wächterkern", translation = "guardian Core", note = "" }
+WordHunterWoW_Dictionary_DE["wächterkonstrukt"] = { word = "Wächterkonstrukt", translation = "guardian construct", note = "" }
+WordHunterWoW_Dictionary_DE["wächtersiegel"] = { word = "Wächtersiegel", translation = "guardian Seal", note = "" }
+WordHunterWoW_Dictionary_DE["wächtersphäre"] = { word = "Wächtersphäre", translation = "guardian Sphere", note = "" }
+WordHunterWoW_Dictionary_DE["wächterstab"] = { word = "Wächterstab", translation = "guardian staff", note = "" }
+WordHunterWoW_Dictionary_DE["wächterstrahl"] = { word = "Wächterstrahl", translation = "guardian Beam", note = "" }
+WordHunterWoW_Dictionary_DE["währungsbetrag"] = { word = "Währungsbetrag", translation = "currency amount", note = "" }
+WordHunterWoW_Dictionary_DE["währungsbeträge"] = { word = "Währungsbeträge", translation = "currency amounts", note = "" }
+WordHunterWoW_Dictionary_DE["würgerebe"] = { word = "Würgerebe", translation = "stranglervine", note = "" }
+WordHunterWoW_Dictionary_DE["würgewurzeln"] = { word = "Würgewurzeln", translation = "strangling roots", note = "" }
+WordHunterWoW_Dictionary_DE["würmchen"] = { word = "Würmchen", translation = "worms", note = "" }
+WordHunterWoW_Dictionary_DE["wüstengebieten"] = { word = "Wüstengebieten", translation = "desert areas", note = "" }
+WordHunterWoW_Dictionary_DE["wüstenkriecherklaue"] = { word = "Wüstenkriecherklaue", translation = "desert Creeperclaw", note = "" }
+WordHunterWoW_Dictionary_DE["wüstenläufergugel"] = { word = "Wüstenläufergugel", translation = "desert Runner Cowl", note = "" }
+WordHunterWoW_Dictionary_DE["wüstenläufern"] = { word = "Wüstenläufern", translation = "desert runners", note = "" }
+WordHunterWoW_Dictionary_DE["wüstenläuferproviant"] = { word = "Wüstenläuferproviant", translation = "desert Runner Provisions", note = "" }
+WordHunterWoW_Dictionary_DE["wüstenrose"] = { word = "Wüstenrose", translation = "desert rose", note = "" }
+WordHunterWoW_Dictionary_DE["wüstenschutt"] = { word = "Wüstenschutt", translation = "desert debris", note = "" }
+WordHunterWoW_Dictionary_DE["wüstenzikkuratumhang"] = { word = "Wüstenzikkuratumhang", translation = "desert ziggurat cloak", note = "" }
+WordHunterWoW_Dictionary_DE["yaelys"] = { word = "Yaelys", translation = "Yaely's", note = "genitive of Yaely" }
+WordHunterWoW_Dictionary_DE["yashiros"] = { word = "Yashiros", translation = "Yashiro's", note = "" }
+WordHunterWoW_Dictionary_DE["yetibalgstampfer"] = { word = "Yetibalgstampfer", translation = "yeti Bellows Masher", note = "" }
+WordHunterWoW_Dictionary_DE["yetihäuter"] = { word = "Yetihäuter", translation = "yeti skinner", note = "" }
+WordHunterWoW_Dictionary_DE["yngwes"] = { word = "Yngwes", translation = "Yngwe's", note = "genitive of Yngwe" }
+WordHunterWoW_Dictionary_DE["yo-ho"] = { word = "Yo-ho", translation = "Yo-ho", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["ysergel"] = { word = "Ysergel", translation = "Ysergel", note = "", status = "ignored" }
+WordHunterWoW_Dictionary_DE["zackenkrähenfüsse"] = { word = "Zackenkrähenfüße", translation = "serrated crow's feet", note = "" }
+WordHunterWoW_Dictionary_DE["zackenriemen"] = { word = "Zackenriemen", translation = "serrated straps", note = "" }
+WordHunterWoW_Dictionary_DE["zackiger"] = { word = "zackiger", translation = "jaggeder", note = "" }
+WordHunterWoW_Dictionary_DE["zacs"] = { word = "Zacs", translation = "Zac's", note = "genitive of Zac" }
+WordHunterWoW_Dictionary_DE["zahlte"] = { word = "zahlte", translation = "paid", note = "" }
+WordHunterWoW_Dictionary_DE["zahnradreagenzien"] = { word = "Zahnradreagenzien", translation = "gear reagents", note = "" }
+WordHunterWoW_Dictionary_DE["zalashjis"] = { word = "Zalashjis", translation = "Zalashji's", note = "genitive of Zalashji" }
+WordHunterWoW_Dictionary_DE["zandalarimagie"] = { word = "Zandalarimagie", translation = "Zandalari magic", note = "" }
+WordHunterWoW_Dictionary_DE["zanes-auge-krater"] = { word = "Zanes-Auge-Krater", translation = "zane's Eye Crater", note = "" }
+WordHunterWoW_Dictionary_DE["zangenhappen"] = { word = "Zangenhappen", translation = "plier bite", note = "" }
+WordHunterWoW_Dictionary_DE["zarlas"] = { word = "Zarlas", translation = "Zarla's", note = "genitive of Zarla" }
+WordHunterWoW_Dictionary_DE["zarmoks"] = { word = "Zarmoks", translation = "Zarmok's", note = "genitive of Zarmok" }
+WordHunterWoW_Dictionary_DE["zauber-spezialisierung"] = { word = "Zauber-Spezialisierung", translation = "spell specialization", note = "" }
+WordHunterWoW_Dictionary_DE["zauberbrechen"] = { word = "Zauberbrechen", translation = "spell Breaking", note = "" }
+WordHunterWoW_Dictionary_DE["zauberdurchdringung"] = { word = "Zauberdurchdringung", translation = "spell Penetration", note = "" }
+WordHunterWoW_Dictionary_DE["zaubererhalsband"] = { word = "Zaubererhalsband", translation = "wizard collar", note = "" }
+WordHunterWoW_Dictionary_DE["zauberfeuerzusammenfluss"] = { word = "Zauberfeuerzusammenfluss", translation = "magic fire confluence", note = "" }
+WordHunterWoW_Dictionary_DE["zauberformers"] = { word = "Zauberformers", translation = "spellshaper", note = "" }
+WordHunterWoW_Dictionary_DE["zauberfäden"] = { word = "Zauberfäden", translation = "magic threads", note = "" }
+WordHunterWoW_Dictionary_DE["zauberhaften"] = { word = "zauberhaften", translation = "magical", note = "" }
+WordHunterWoW_Dictionary_DE["zauberlehrlings"] = { word = "Zauberlehrlings", translation = "sorcerer's Apprentice", note = "" }
+WordHunterWoW_Dictionary_DE["zauberschadenskoeffizienten"] = { word = "Zauberschadenskoeffizienten", translation = "spell damage coefficients", note = "" }
+WordHunterWoW_Dictionary_DE["zauberschriftrolle"] = { word = "Zauberschriftrolle", translation = "magic scroll", note = "" }
+WordHunterWoW_Dictionary_DE["zaubertrenner"] = { word = "Zaubertrenner", translation = "magic separator", note = "" }
+WordHunterWoW_Dictionary_DE["zaubertrennerarmbrust"] = { word = "Zaubertrennerarmbrust", translation = "spellseparator crossbow", note = "" }
+WordHunterWoW_Dictionary_DE["zauberwachenschulterstücke"] = { word = "Zauberwachenschulterstücke", translation = "magic Guard Pauldrons", note = "" }
+WordHunterWoW_Dictionary_DE["zauberwarnung"] = { word = "Zauberwarnung", translation = "spell warning", note = "" }
+WordHunterWoW_Dictionary_DE["zauberwarteschlange"] = { word = "Zauberwarteschlange", translation = "spell Queue", note = "" }
+WordHunterWoW_Dictionary_DE["zedernbaums"] = { word = "Zedernbaums", translation = "cedar tree", note = "" }
+WordHunterWoW_Dictionary_DE["zedernzweige"] = { word = "Zedernzweige", translation = "cedar branches", note = "" }
+WordHunterWoW_Dictionary_DE["zehenring"] = { word = "Zehenring", translation = "toe ring", note = "" }
+WordHunterWoW_Dictionary_DE["zehner"] = { word = "Zehner", translation = "tens", note = "" }
+WordHunterWoW_Dictionary_DE["zehrendes"] = { word = "zehrendes", translation = "consuming", note = "" }
+WordHunterWoW_Dictionary_DE["zeitengefüge"] = { word = "Zeitengefüge", translation = "time structure", note = "" }
+WordHunterWoW_Dictionary_DE["zeitfallen"] = { word = "Zeitfallen", translation = "time traps", note = "" }
+WordHunterWoW_Dictionary_DE["zeitfluxus"] = { word = "Zeitfluxus", translation = "time flux", note = "" }
+WordHunterWoW_Dictionary_DE["zeitlinienkonflux"] = { word = "Zeitlinienkonflux", translation = "timeline conflux", note = "" }
+WordHunterWoW_Dictionary_DE["zeitlinienschutz"] = { word = "Zeitlinienschutz", translation = "timeline protection", note = "" }
+WordHunterWoW_Dictionary_DE["zeitlinienversetzten"] = { word = "zeitlinienversetzten", translation = "time line offset", note = "" }
+WordHunterWoW_Dictionary_DE["zeitlord"] = { word = "Zeitlord", translation = "time Lord", note = "" }
+WordHunterWoW_Dictionary_DE["zeitraums"] = { word = "Zeitraums", translation = "period", note = "" }
+WordHunterWoW_Dictionary_DE["zeitreissen"] = { word = "Zeitreißen", translation = "time tear", note = "" }
+WordHunterWoW_Dictionary_DE["zeitspirale"] = { word = "Zeitspirale", translation = "time spiral", note = "" }
+WordHunterWoW_Dictionary_DE["zeitvergessene"] = { word = "Zeitvergessene", translation = "time-forgotten ones", note = "" }
+WordHunterWoW_Dictionary_DE["zeitwanderungsmarkierung"] = { word = "Zeitwanderungsmarkierung", translation = "timewalking marker", note = "" }
+WordHunterWoW_Dictionary_DE["zekvirs"] = { word = "Zekvirs", translation = "Zekvir's", note = "genitive of Zekvir" }
+WordHunterWoW_Dictionary_DE["zellwärters"] = { word = "Zellwärters", translation = "cell guard", note = "" }
+WordHunterWoW_Dictionary_DE["zelotenplatte"] = { word = "Zelotenplatte", translation = "zealot plate", note = "" }
+WordHunterWoW_Dictionary_DE["zentaurenbanner"] = { word = "Zentaurenbanner", translation = "centaur banner", note = "" }
+WordHunterWoW_Dictionary_DE["zentaurenhufwärmer"] = { word = "Zentaurenhufwärmer", translation = "centaur hoof warmers", note = "" }
+WordHunterWoW_Dictionary_DE["zentaurenkrieg"] = { word = "Zentaurenkrieg", translation = "centaur War", note = "" }
+WordHunterWoW_Dictionary_DE["zentaurenschädelberster"] = { word = "Zentaurenschädelberster", translation = "centaur skull buster", note = "" }
+WordHunterWoW_Dictionary_DE["zentaurenspeer"] = { word = "Zentaurenspeer", translation = "centaur spear", note = "" }
+WordHunterWoW_Dictionary_DE["zentaurentotem"] = { word = "Zentaurentotem", translation = "centaur totem", note = "" }
+WordHunterWoW_Dictionary_DE["zentaurenzelte"] = { word = "Zentaurenzelte", translation = "centaur tents", note = "" }
+WordHunterWoW_Dictionary_DE["zentaurische"] = { word = "Zentaurische", translation = "centaur", note = "" }
+WordHunterWoW_Dictionary_DE["zentaurräubers"] = { word = "Zentaurräubers", translation = "centaur raider", note = "" }
+WordHunterWoW_Dictionary_DE["zephras-alvarion-gespräch"] = { word = "Zephras-Alvarion-Gespräch", translation = "zephras Alvarion Conversation", note = "" }
+WordHunterWoW_Dictionary_DE["zephras-hoher"] = { word = "Zephras-Hoher", translation = "zephras High", note = "" }
+WordHunterWoW_Dictionary_DE["zephras-kultpläne-gespräch"] = { word = "Zephras-Kultpläne-Gespräch", translation = "zephras Cult Plans Conversation", note = "" }
+WordHunterWoW_Dictionary_DE["zephras-windformer-gespräch"] = { word = "Zephras-Windformer-Gespräch", translation = "zephras Windformer Conversation", note = "" }
+WordHunterWoW_Dictionary_DE["zephyriumsprengladung"] = { word = "Zephyriumsprengladung", translation = "zephyrium charge", note = "" }
+WordHunterWoW_Dictionary_DE["zephyriumsprengpulver"] = { word = "Zephyriumsprengpulver", translation = "zephyrium explosive powder", note = "" }
+WordHunterWoW_Dictionary_DE["zephyrs"] = { word = "Zephyrs", translation = "Zephyr's", note = "genitive of Zephyr" }
+WordHunterWoW_Dictionary_DE["zephyrsaat"] = { word = "Zephyrsaat", translation = "zephyr seed", note = "" }
+WordHunterWoW_Dictionary_DE["zephyrschmettern"] = { word = "Zephyrschmettern", translation = "zephyr Smash", note = "" }
+WordHunterWoW_Dictionary_DE["zeppelinpaket"] = { word = "Zeppelinpaket", translation = "zeppelin package", note = "" }
+WordHunterWoW_Dictionary_DE["zeppelintransporter"] = { word = "Zeppelintransporter", translation = "zeppelin transporter", note = "" }
+WordHunterWoW_Dictionary_DE["zerborstenen"] = { word = "zerborstenen", translation = "shattered", note = "" }
+WordHunterWoW_Dictionary_DE["zerbrechende"] = { word = "Zerbrechende", translation = "breaking ones", note = "" }
+WordHunterWoW_Dictionary_DE["zerbröckelnder"] = { word = "Zerbröckelnder", translation = "crumbling", note = "" }
+WordHunterWoW_Dictionary_DE["zerfallendes"] = { word = "Zerfallendes", translation = "decaying", note = "" }
+WordHunterWoW_Dictionary_DE["zerfetzendes"] = { word = "Zerfetzendes", translation = "shredding", note = "" }
+WordHunterWoW_Dictionary_DE["zerfleischungsangriff"] = { word = "Zerfleischungsangriff", translation = "mangle Attack", note = "" }
+WordHunterWoW_Dictionary_DE["zerhacken"] = { word = "Zerhacken", translation = "chop up", note = "" }
+WordHunterWoW_Dictionary_DE["zerklatschen"] = { word = "zerklatschen", translation = "smash", note = "" }
+WordHunterWoW_Dictionary_DE["zerklatscht"] = { word = "zerklatscht", translation = "smashed", note = "" }
+WordHunterWoW_Dictionary_DE["zerlegbare"] = { word = "zerlegbare", translation = "demountable", note = "" }
+WordHunterWoW_Dictionary_DE["zerlegbarer"] = { word = "zerlegbarer", translation = "more decomposable", note = "" }
+WordHunterWoW_Dictionary_DE["zermalmte"] = { word = "zermalmte", translation = "crushed", note = "" }
+WordHunterWoW_Dictionary_DE["zermürbendes"] = { word = "zermürbendes", translation = "grueling", note = "" }
+WordHunterWoW_Dictionary_DE["zerquetschende"] = { word = "Zerquetschende", translation = "crushing", note = "" }
+WordHunterWoW_Dictionary_DE["zerquetschender"] = { word = "Zerquetschender", translation = "more crushing", note = "" }
+WordHunterWoW_Dictionary_DE["zerreissende"] = { word = "Zerreißende", translation = "tearing", note = "" }
+WordHunterWoW_Dictionary_DE["zerrende"] = { word = "Zerrende", translation = "tugging", note = "" }
+WordHunterWoW_Dictionary_DE["zerrissenheit"] = { word = "Zerrissenheit", translation = "brokenness", note = "" }
+WordHunterWoW_Dictionary_DE["zerrten"] = { word = "zerrten", translation = "tugged", note = "" }
+WordHunterWoW_Dictionary_DE["zerrüttender"] = { word = "Zerrüttender", translation = "more disruptive", note = "" }
+WordHunterWoW_Dictionary_DE["zerschlagender"] = { word = "Zerschlagender", translation = "more smashing", note = "" }
+WordHunterWoW_Dictionary_DE["zerschlissene"] = { word = "zerschlissene", translation = "tattered ones", note = "" }
+WordHunterWoW_Dictionary_DE["zersplitterndes"] = { word = "Zersplitterndes", translation = "splintering", note = "" }
+WordHunterWoW_Dictionary_DE["zerstörungsritual"] = { word = "Zerstörungsritual", translation = "destruction ritual", note = "" }
+WordHunterWoW_Dictionary_DE["zerstückelung"] = { word = "Zerstückelung", translation = "dismemberment", note = "" }
+WordHunterWoW_Dictionary_DE["zerteiler"] = { word = "Zerteiler", translation = "divider", note = "" }
+WordHunterWoW_Dictionary_DE["zertifizierten"] = { word = "zertifizierten", translation = "certified", note = "" }
+WordHunterWoW_Dictionary_DE["zertifizierung"] = { word = "Zertifizierung", translation = "certification", note = "" }
+WordHunterWoW_Dictionary_DE["zertrampelbar"] = { word = "Zertrampelbar", translation = "trampleable", note = "" }
+WordHunterWoW_Dictionary_DE["zertrümmernder"] = { word = "Zertrümmernder", translation = "more smashing", note = "" }
+WordHunterWoW_Dictionary_DE["zertrümmerns"] = { word = "Zertrümmerns", translation = "smashing", note = "" }
+WordHunterWoW_Dictionary_DE["zieldämon"] = { word = "Zieldämon", translation = "target demon", note = "" }
+WordHunterWoW_Dictionary_DE["zielfernrohren"] = { word = "Zielfernrohren", translation = "rifle scopes", note = "" }
+WordHunterWoW_Dictionary_DE["zielgegner"] = { word = "Zielgegner", translation = "target opponent", note = "" }
+WordHunterWoW_Dictionary_DE["zielgesundheit"] = { word = "Zielgesundheit", translation = "target health", note = "" }
+WordHunterWoW_Dictionary_DE["zielscheibenwindstoss"] = { word = "Zielscheibenwindstoß", translation = "target wind gust", note = "" }
+WordHunterWoW_Dictionary_DE["zielsicherer"] = { word = "Zielsicherer", translation = "more accurate", note = "" }
+WordHunterWoW_Dictionary_DE["zielsuchender"] = { word = "zielsuchender", translation = "goal seeker", note = "" }
+WordHunterWoW_Dictionary_DE["zinkt"] = { word = "zinkt", translation = "zinc", note = "" }
+WordHunterWoW_Dictionary_DE["zinnader"] = { word = "Zinnader", translation = "tin vein", note = "zinn (tin) + ader (ore vein)" }
+WordHunterWoW_Dictionary_DE["zinnvorkommen"] = { word = "Zinnvorkommen", translation = "tin deposits", note = "" }
+WordHunterWoW_Dictionary_DE["zirrusfliegenstachel"] = { word = "Zirrusfliegenstachel", translation = "cirrus fly stinger", note = "" }
+WordHunterWoW_Dictionary_DE["zischbolz"] = { word = "Zischbolz", translation = "hissbolt", note = "" }
+WordHunterWoW_Dictionary_DE["zitronenbierschlückchen"] = { word = "Zitronenbierschlückchen", translation = "lemon beer sips", note = "" }
+WordHunterWoW_Dictionary_DE["zitterlanze"] = { word = "Zitterlanze", translation = "shiverlance", note = "" }
+WordHunterWoW_Dictionary_DE["zitterndes"] = { word = "Zitterndes", translation = "trembling", note = "" }
+WordHunterWoW_Dictionary_DE["zizplinks"] = { word = "Zizplinks", translation = "Zizplink's", note = "genitive of Zizplink" }
+WordHunterWoW_Dictionary_DE["zoids"] = { word = "Zoids", translation = "Zoid's", note = "genitive of Zoid" }
+WordHunterWoW_Dictionary_DE["zombiebrut"] = { word = "Zombiebrut", translation = "zombie spawn", note = "" }
+WordHunterWoW_Dictionary_DE["zombieexplosion"] = { word = "Zombieexplosion", translation = "zombie explosion", note = "" }
+WordHunterWoW_Dictionary_DE["zombieheiler"] = { word = "Zombieheiler", translation = "zombie healer", note = "" }
+WordHunterWoW_Dictionary_DE["zombiehorde"] = { word = "Zombiehorde", translation = "zombie horde", note = "" }
+WordHunterWoW_Dictionary_DE["zombietroll"] = { word = "Zombietroll", translation = "zombie troll", note = "" }
+WordHunterWoW_Dictionary_DE["zombietrolle"] = { word = "Zombietrolle", translation = "zombie trolls", note = "" }
+WordHunterWoW_Dictionary_DE["zonenkarte"] = { word = "Zonenkarte", translation = "zone map", note = "" }
+WordHunterWoW_Dictionary_DE["zornpfote"] = { word = "Zornpfote", translation = "wrathpaw", note = "" }
+WordHunterWoW_Dictionary_DE["zornring"] = { word = "Zornring", translation = "wrath Ring", note = "" }
+WordHunterWoW_Dictionary_DE["zornwurzel"] = { word = "Zornwurzel", translation = "wrathroot", note = "" }
+WordHunterWoW_Dictionary_DE["zugerittener"] = { word = "Zugerittener", translation = "rider", note = "" }
+WordHunterWoW_Dictionary_DE["zugewinn"] = { word = "Zugewinn", translation = "gain", note = "" }
+WordHunterWoW_Dictionary_DE["zugführer"] = { word = "Zugführer", translation = "platoon leader", note = "" }
+WordHunterWoW_Dictionary_DE["zugriffspunkt"] = { word = "Zugriffspunkt", translation = "access point", note = "" }
+WordHunterWoW_Dictionary_DE["zugstrahl"] = { word = "Zugstrahl", translation = "traction beam", note = "" }
+WordHunterWoW_Dictionary_DE["zunderfichte"] = { word = "Zunderfichte", translation = "tinder spruce", note = "" }
+WordHunterWoW_Dictionary_DE["zunders"] = { word = "Zunders", translation = "tinders", note = "" }
+WordHunterWoW_Dictionary_DE["zunderschneidensichel"] = { word = "Zunderschneidensichel", translation = "tinder cutting sickle", note = "" }
+WordHunterWoW_Dictionary_DE["zungenschlag"] = { word = "Zungenschlag", translation = "tongue lash", note = "" }
+WordHunterWoW_Dictionary_DE["zwielichtfokus"] = { word = "Zwielichtfokus", translation = "Twilight focus", note = "" }
+WordHunterWoW_Dictionary_DE["zwielichtmassaker"] = { word = "Zwielichtmassaker", translation = "Twilight Massacre", note = "" }
+WordHunterWoW_Dictionary_DE["zwielichtschlag"] = { word = "Zwielichtschlag", translation = "Twilight Strike", note = "" }
+WordHunterWoW_Dictionary_DE["zwielichtstacheln"] = { word = "Zwielichtstacheln", translation = "Twilight Spikes", note = "" }
+WordHunterWoW_Dictionary_DE["zwielichtverderbnis"] = { word = "Zwielichtverderbnis", translation = "Twilight Corruption", note = "" }
+WordHunterWoW_Dictionary_DE["zwillingsdisziplinen"] = { word = "Zwillingsdisziplinen", translation = "twin disciplines", note = "" }
+WordHunterWoW_Dictionary_DE["zwillingsempyreanerinnen"] = { word = "Zwillingsempyreanerinnen", translation = "twin Empyreans", note = "" }
+WordHunterWoW_Dictionary_DE["zwillingskonkubinen"] = { word = "Zwillingskonkubinen", translation = "twin concubines", note = "" }
+WordHunterWoW_Dictionary_DE["zwitscherrune"] = { word = "Zwitscherrune", translation = "chirp rune", note = "" }
+WordHunterWoW_Dictionary_DE["zündenden"] = { word = "Zündenden", translation = "igniting ends", note = "" }
+WordHunterWoW_Dictionary_DE["zündendes"] = { word = "Zündendes", translation = "igniting", note = "" }
+WordHunterWoW_Dictionary_DE["zünftige"] = { word = "Zünftige", translation = "hearty", note = "" }
+WordHunterWoW_Dictionary_DE["ältestenbaum"] = { word = "Ältestenbaum", translation = "elder tree", note = "" }
+WordHunterWoW_Dictionary_DE["ängstliche"] = { word = "ängstliche", translation = "anxious", note = "" }
+WordHunterWoW_Dictionary_DE["äonenerschütterung"] = { word = "Äonenerschütterung", translation = "aeon shock", note = "" }
+WordHunterWoW_Dictionary_DE["äonenkraft"] = { word = "Äonenkraft", translation = "eon Power", note = "" }
+WordHunterWoW_Dictionary_DE["äonenlang"] = { word = "äonenlang", translation = "for eons", note = "" }
+WordHunterWoW_Dictionary_DE["ätherlichtschienen"] = { word = "Ätherlichtschienen", translation = "ether light rails", note = "" }
+WordHunterWoW_Dictionary_DE["ätherstille"] = { word = "Ätherstille", translation = "aether silence", note = "" }
+WordHunterWoW_Dictionary_DE["öffentlicher"] = { word = "Öffentlicher", translation = "more public", note = "" }
+WordHunterWoW_Dictionary_DE["ökofreundlichen"] = { word = "ökofreundlichen", translation = "eco-friendly", note = "" }
+WordHunterWoW_Dictionary_DE["ökoschreiter"] = { word = "Ökoschreiter", translation = "eco strider", note = "" }
+WordHunterWoW_Dictionary_DE["übelgänger"] = { word = "Übelgänger", translation = "evildoer", note = "" }
+WordHunterWoW_Dictionary_DE["übelwind"] = { word = "Übelwind", translation = "evil wind", note = "" }
+WordHunterWoW_Dictionary_DE["übelwindschmettern"] = { word = "Übelwindschmettern", translation = "evil Wind Smash", note = "" }
+WordHunterWoW_Dictionary_DE["über-diablo"] = { word = "Über-Diablo", translation = "about Diablo", note = "" }
+WordHunterWoW_Dictionary_DE["über-diablostein"] = { word = "Über-Diablostein", translation = "about Diablostone", note = "" }
+WordHunterWoW_Dictionary_DE["überfliessende"] = { word = "Überfließende", translation = "overflowing", note = "" }
+WordHunterWoW_Dictionary_DE["überfluteter"] = { word = "Überfluteter", translation = "flooded", note = "" }
+WordHunterWoW_Dictionary_DE["übergangen"] = { word = "übergangen", translation = "passed over", note = "" }
+WordHunterWoW_Dictionary_DE["zurückerstattete"] = { word = "zurückerstattete", translation = "refunded", note = "" }
+WordHunterWoW_Dictionary_DE["zurückspringender"] = { word = "Zurückspringender", translation = "bouncing back", note = "" }
+WordHunterWoW_Dictionary_DE["zusammengebundene"] = { word = "zusammengebundene", translation = "tied together", note = "" }
+WordHunterWoW_Dictionary_DE["zusammengestückelten"] = { word = "zusammengestückelten", translation = "pieced together", note = "" }
+WordHunterWoW_Dictionary_DE["zusammengeworfene"] = { word = "zusammengeworfene", translation = "thrown together", note = "" }
+WordHunterWoW_Dictionary_DE["zusammenruf"] = { word = "Zusammenruf", translation = "convocation", note = "" }
+WordHunterWoW_Dictionary_DE["zusammenstossen"] = { word = "zusammenstoßen", translation = "collide", note = "" }
+WordHunterWoW_Dictionary_DE["zustandsaura"] = { word = "Zustandsaura", translation = "condition aura", note = "" }
+WordHunterWoW_Dictionary_DE["zutatenquestgeber"] = { word = "Zutatenquestgeber", translation = "ingredient quest giver", note = "" }
+WordHunterWoW_Dictionary_DE["zweckentfremdeter"] = { word = "Zweckentfremdeter", translation = "misused", note = "" }
+WordHunterWoW_Dictionary_DE["zweckentfremdetes"] = { word = "Zweckentfremdetes", translation = "misused", note = "" }
+WordHunterWoW_Dictionary_DE["zweihanstreitkolben"] = { word = "Zweihanstreitkolben", translation = "two-handed mace", note = "" }
+WordHunterWoW_Dictionary_DE["zweikämpfen"] = { word = "Zweikämpfen", translation = "duels", note = "" }
+WordHunterWoW_Dictionary_DE["zweitliebster"] = { word = "zweitliebster", translation = "second favorite", note = "" }
+WordHunterWoW_Dictionary_DE["zweitliebstes"] = { word = "zweitliebstes", translation = "second favorite", note = "" }
+WordHunterWoW_Dictionary_DE["zweitstein"] = { word = "Zweitstein", translation = "second stone", note = "" }
+WordHunterWoW_Dictionary_DE["zweitwaffe"] = { word = "Zweitwaffe", translation = "secondary weapon", note = "" }
+WordHunterWoW_Dictionary_DE["zweiäugiger"] = { word = "zweiäugiger", translation = "two-eyed", note = "" }
+WordHunterWoW_Dictionary_DE["zwergageddon"] = { word = "Zwergageddon", translation = "dwarfageddon", note = "" }
+WordHunterWoW_Dictionary_DE["zwergengeschichte"] = { word = "Zwergengeschichte", translation = "Dwarf story", note = "" }
+WordHunterWoW_Dictionary_DE["zwergenplatte"] = { word = "Zwergenplatte", translation = "Dwarven plate", note = "" }
+WordHunterWoW_Dictionary_DE["zwergenschädel"] = { word = "Zwergenschädel", translation = "Dwarven skull", note = "" }
+WordHunterWoW_Dictionary_DE["zwickys"] = { word = "Zwickys", translation = "Zwicky's", note = "genitive of Zwicky" }
+WordHunterWoW_Dictionary_DE["zwielicht-assistent"] = { word = "Zwielicht-Assistent", translation = "Twilight Wizard", note = "" }
+WordHunterWoW_Dictionary_DE["zwielicht-duo"] = { word = "Zwielicht-Duo", translation = "Twilight Duo", note = "" }
+WordHunterWoW_Dictionary_DE["zwielichtansturm"] = { word = "Zwielichtansturm", translation = "Twilight Rush", note = "" }
+WordHunterWoW_Dictionary_DE["zwielichtaszendenten"] = { word = "Zwielichtaszendenten", translation = "Twilight ascendants", note = "" }
+WordHunterWoW_Dictionary_DE["zwielichtatem"] = { word = "Zwielichtatem", translation = "Twilight Breath", note = "" }
+WordHunterWoW_Dictionary_DE["zwielichtdezimierer"] = { word = "Zwielichtdezimierer", translation = "Twilight Decimator", note = "" }
+WordHunterWoW_Dictionary_DE["zwielichtermächtigung"] = { word = "Zwielichtermächtigung", translation = "Twilight empowerment", note = "" }
+WordHunterWoW_Dictionary_DE["übergreifenden"] = { word = "übergreifenden", translation = "overarching", note = "" }
+WordHunterWoW_Dictionary_DE["überkopfschlitzer"] = { word = "Überkopfschlitzer", translation = "overhead slasher", note = "" }
+WordHunterWoW_Dictionary_DE["überlebenstaktik"] = { word = "Überlebenstaktik", translation = "survival tactics", note = "" }
+WordHunterWoW_Dictionary_DE["übernatürliches"] = { word = "Übernatürliches", translation = "supernatural", note = "" }
+WordHunterWoW_Dictionary_DE["überreich"] = { word = "Überreich", translation = "overabundant", note = "" }
+WordHunterWoW_Dictionary_DE["überschall"] = { word = "Überschall", translation = "supersonic", note = "" }
+WordHunterWoW_Dictionary_DE["überschallkreischen"] = { word = "Überschallkreischen", translation = "supersonic screech", note = "" }
+WordHunterWoW_Dictionary_DE["überschallschrei"] = { word = "Überschallschrei", translation = "supersonic scream", note = "" }
+WordHunterWoW_Dictionary_DE["überschreibenden"] = { word = "überschreibenden", translation = "overwriting", note = "" }
+WordHunterWoW_Dictionary_DE["überschreibender"] = { word = "Überschreibender", translation = "overrider", note = "" }
+WordHunterWoW_Dictionary_DE["überspringenden"] = { word = "überspringenden", translation = "skipping", note = "" }
+WordHunterWoW_Dictionary_DE["überwallende"] = { word = "Überwallende", translation = "overflowing", note = "" }
+WordHunterWoW_Dictionary_DE["überwallender"] = { word = "Überwallender", translation = "overflowing", note = "" }
+WordHunterWoW_Dictionary_DE["überwand"] = { word = "überwand", translation = "overcome", note = "" }
+WordHunterWoW_Dictionary_DE["übungszauberstab"] = { word = "Übungszauberstab", translation = "practice wand", note = "" }
+end)()

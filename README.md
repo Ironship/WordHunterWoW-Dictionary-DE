@@ -28,6 +28,8 @@ Nine nonlexical entries remain excluded from audio generation. The 145 previousl
 
 **6,786 more words were added on 2026-11-18** (6,206 ordinary words and 580 names): the words of the same retail text that occur two to four times. Their glosses are machine translations too, with the same rules for game terms; only the most frequent group was read through by hand (about 30 corrections), and the recordings passed only the technical checks, not a listen. Same model, voice and settings as above; see `verification/audio/fish-s2-pro-2026-10-13/inventory.jsonl`.
 
+**6,960 more words were added on 2026-12-14** (6,576 ordinary words and 384 names): 3,904 from German Forever data (wago.tools build 1.60.1.71346, Efficient Games Forever data, and text harvested in game) and 3,056 from Retail 12.1.7 data tables on wago.tools (build 12.1.7.71401). Only single words were taken; no sentence is shipped. The glosses are machine translations (Google) corrected by rules for game terms (126 rule fixes), 398 genitive proper-name resolutions, and 176 hand corrections; they have not been reviewed word by word, and the new recordings passed only the technical checks (decoding, format, SHA256, trailing-silence check), not a listen. Same model, voice and settings as above; see `verification/audio/fish-s2-pro-2026-10-13/inventory.jsonl`.
+
 The reader is included in this addon, so no separate voice engine is needed.
 
 If you have the older separate downloads, remove them: the *German Voiceover*
