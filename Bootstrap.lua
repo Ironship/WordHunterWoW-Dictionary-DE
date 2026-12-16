@@ -1,7 +1,7 @@
 local addonName = ...
 local base = WordHunterWoW_Addon
 if not base then return end
-local loaded, job = {}, nil
+local loaded, queued, job = {}, {}, nil
 local function descriptors() return WordHunterWoW_Dictionary_DataModules or {} end
 
 local function active(module)
@@ -16,50 +16,67 @@ local function loadModule(module)
   local load = C_AddOns and C_AddOns.LoadAddOn or LoadAddOn
   local errorKey = module.kind == "entity" and "dictionaryEntityDataError" or "dictionaryDataError"
   if type(load) ~= "function" then base[errorKey] = "UNAVAILABLE"; return false end
-  local ok, success, reason = pcall(load, module.name)
-  if not ok or not success then
-    base[errorKey] = reason or (not ok and success) or "UNAVAILABLE"
-    return false
-  end
-  loaded[module.name] = true
-  base[errorKey] = nil
-  if module.kind == "native" then
-    local data = WordHunterWoW_QuestDataByFlavor
-    local flavor = base.Compat and base.Compat.GameFlavor()
-    -- SeedForever has finished; native lookups use only the current game.
-    if type(data) == "table" then
-      if flavor == "forever" then data.classic = nil
-      elseif flavor == "classic" or flavor == "sod" then data.forever = nil end
+  if queued[module.name] then return false end
+  queued[module.name] = true
+  -- LoadAddOn from a tooltip/quest/login handler runs in a tainted stack
+  -- on current clients and trips the dangerous-scripts consent, whose
+  -- accept then fails with ADDON_ACTION_FORBIDDEN blamed on this pack
+  -- (the same deferral as WordHunterWoW's EnsureDictionary). Load on a
+  -- timer instead; callers that need the data now simply miss this once.
+  local function attempt()
+    queued[module.name] = nil
+    if loaded[module.name] then return end
+    local ok, success, reason = pcall(load, module.name)
+    if not ok or not success then
+      base[errorKey] = reason or (not ok and success) or "UNAVAILABLE"
+      return
+    end
+    loaded[module.name] = true
+    base[errorKey] = nil
+    if module.kind == "native" then
+      local data = WordHunterWoW_QuestDataByFlavor
+      local flavor = base.Compat and base.Compat.GameFlavor()
+      -- SeedForever has finished; native lookups use only the current game.
+      if type(data) == "table" then
+        if flavor == "forever" then data.classic = nil
+        elseif flavor == "classic" or flavor == "sod" then data.forever = nil end
+      end
     end
   end
-  return true
+  if C_Timer and C_Timer.After then C_Timer.After(0, attempt) else attempt() end
+  return false
 end
 
 local function nativeQuests()
+  -- Queue every pending module in one pass (loads now land on timers);
+  -- ready only when all of them already are loaded.
+  local ready = true
   for _, module in ipairs(descriptors()) do
-    if module.kind == "native" and active(module) and not loadModule(module) then return false end
+    if module.kind == "native" and active(module) and not loadModule(module) then ready = false end
   end
-  return true
+  return ready
 end
 
 local function questData(id, source)
   if base.IsSecretValue and base.IsSecretValue(id) then return false end
   if id ~= nil then id = tonumber(id); if not id then return false end end
   if not id and not nativeQuests() then return false end
+  local ready = true
   for _, module in ipairs(descriptors()) do
     if module.kind == "quest" and active(module) and (not source or source == module.source)
         and (not id or id >= module.first and id <= module.last) then
-      if not loadModule(module) then return false end
+      if not loadModule(module) then ready = false end
     end
   end
-  return true
+  return ready
 end
 
 local function entityData()
+  local ready = true
   for _, module in ipairs(descriptors()) do
-    if module.kind == "entity" and not loadModule(module) then return false end
+    if module.kind == "entity" and not loadModule(module) then ready = false end
   end
-  return true
+  return ready
 end
 
 local function requestCatalog(callback)
@@ -79,9 +96,11 @@ local function requestCatalog(callback)
     if job ~= current then return end
     local frame = base.questsFrame
     if frame and (not frame:IsShown() or frame.tab == "words") then job = nil; return end
-    local success = loadModule(pending[current.index])
+    -- Loads land on timers now, so a false here usually means "queued";
+    -- walk the whole list regardless and let the callback refresh once.
+    loadModule(pending[current.index])
     current.index = current.index + 1
-    if not success or current.index > #pending then
+    if current.index > #pending then
       job = nil
       callback()
     else
