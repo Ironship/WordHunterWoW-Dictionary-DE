@@ -124,6 +124,14 @@ def quote(text):
 
 def write_chunks(out, flavor, locale, records, names):
     ordered = sorted(records.items())
+    # Forever chunks share their table with the English Quest Panel, whose
+    # records carry the progress and completion lines the quest cache never
+    # sees. Assigning a native record wholesale would wipe those fields, so
+    # a Forever record merges into any record already there: the native
+    # fields (title, description, objectives, source) win, and anything the
+    # panel alone knows stays. Classic chunks have no such neighbour and
+    # keep plain assignment.
+    merge = flavor == "forever"
     for start in range(0, len(ordered), 250):
         name = f"Data/{flavor}/{locale}_{start // 250:03d}.lua"
         path = out / name
@@ -132,10 +140,23 @@ def write_chunks(out, flavor, locale, records, names):
                  f"WordHunterWoW_QuestDataByFlavor.{flavor} = WordHunterWoW_QuestDataByFlavor.{flavor} or {{}}",
                  f"WordHunterWoW_QuestDataByFlavor.{flavor}.{locale} = WordHunterWoW_QuestDataByFlavor.{flavor}.{locale} or {{}}",
                  f"local quests = WordHunterWoW_QuestDataByFlavor.{flavor}.{locale}"]
+        if merge:
+            lines += ["local function put(qid, row)",
+                      "    local cur = quests[qid]",
+                      "    if cur then",
+                      "        for key, value in pairs(row) do cur[key] = value end",
+                      '        if row.description ~= nil then cur.descriptionSource = row.descriptionSource end',
+                      "    else",
+                      "        quests[qid] = row",
+                      "    end",
+                      "end"]
         for qid, row in ordered[start:start + 250]:
             values = [key + " = " + (str(value) if isinstance(value, int) else quote(value))
                       for key, value in row.items()]
-            lines.append(f"quests[{qid}] = {{ " + ", ".join(values) + " }")
+            if merge:
+                lines.append(f"put({qid}, {{ " + ", ".join(values) + " })")
+            else:
+                lines.append(f"quests[{qid}] = {{ " + ", ".join(values) + " }")
         path.write_bytes(("\n".join(lines) + "\n").encode("utf-8"))
         names.append(name)
 
@@ -169,7 +190,7 @@ def main():
         write_chunks(args.out, "classic", locale, classic[locale], names)
     names.append("SeedForever.lua")
     seed = '''-- Classic texts are an explicit compatibility fallback on Forever.
--- Native Forever records below replace these copies without touching Classic.
+-- Native Forever records below merge into these copies without touching Classic.
 local data = WordHunterWoW_QuestDataByFlavor
 data.forever = data.forever or {}
 for _, locale in ipairs({"deDE", "enUS"}) do

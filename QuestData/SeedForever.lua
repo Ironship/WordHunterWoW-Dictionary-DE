@@ -1,5 +1,5 @@
 -- Classic texts are an explicit compatibility fallback on Forever.
--- Native Forever records below replace these copies without touching Classic.
+-- Native Forever records below merge into these copies without touching Classic.
 local data = WordHunterWoW_QuestDataByFlavor
 data.forever = data.forever or {}
 for _, locale in ipairs({"deDE", "enUS"}) do
