@@ -137,3 +137,23 @@ JIVESCORP/eg-link-output-wowf, derived from Efficient Games, https://efficient.g
 text the owner harvested in game) and 3,056 from the Retail 12.1.7 client's data tables published by
 wago.tools (build 12.1.7.71401). As above, what ships is a list of single words, not the text they were
 read from. The recordings were made the same way as in the 13 October 2026 entry above.
+
+German dictionary audit, 21 December 2026:
+
+The shipped dictionary was diffed against a rebuilt corpus: the current
+MultiLanguage German quest text for Retail, Classic Era, Burning Crusade
+Classic, Wrath, Cataclysm and Mists of Pandaria Classic, plus the Classic
+item/spell/NPC descriptions (same pinned snapshot as EntityData below).
+Of 110,471 corpus word types, 823 were not in the shipped dictionary;
+after classification (run-together scrape artifacts such as
+"BenötigtJuwelierskunst" and English residue from untranslated rows
+removed), 348 candidates were read through in quest context: 163 kept
+(133 new entries and 30 refreshed curated rows that the builder had
+previously dropped as not-live), 185 dropped as English residue or
+artifacts. The 1,000 most frequent legacy entries whose English gloss was
+identical to the German word were audited the same way: 49 corrected and
+18 removed. 60 pre-existing Lua-only rows that were shipped but missing
+from CuratedDE.jsonl were written into the curated source. The new
+entries carry status "new" where applicable and have no audio recordings
+yet; all previously shipped entries and recordings are unchanged apart
+from the audited corrections and removals above.

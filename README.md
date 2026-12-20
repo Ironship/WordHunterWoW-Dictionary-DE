@@ -8,7 +8,7 @@ This is a ready-made German→English glossary built from real quest text, so th
 
 ## Hand-checked core
 
-The original **73,863** Retail words were read against the quest sentence they appear in — not machine output. The pack now holds **122,058** entries. Its original **104,295** entries are preserved, with **17,763** incremental entries from the expanded public corpus added on top. The additions include 205 entries reviewed in their source context and 25 corrections to the earlier import. Other new entries use filtered machine glosses and unambiguous DE/EN source names; they have not all received individual human semantic review.
+The original **73,863** Retail words were read against the quest sentence they appear in — not machine output. The pack now holds **150,157** entries. Its original **104,295** entries are preserved, with later incremental additions from the expanded public corpus and the November/December 2026 word waves added on top. The additions include 205 entries reviewed in their source context and 25 corrections to the earlier import. Other new entries use filtered machine glosses and unambiguous DE/EN source names; they have not all received individual human semantic review.
 
 `Höllenhorde` is Fel Horde, not "Hell Horde". `bekommen` means to receive, never to become. `hinter'm` is "behind the", not "behind me".
 
@@ -29,6 +29,9 @@ Nine nonlexical entries remain excluded from audio generation. The 145 previousl
 **6,786 more words were added on 2026-11-18** (6,206 ordinary words and 580 names): the words of the same retail text that occur two to four times. Their glosses are machine translations too, with the same rules for game terms; only the most frequent group was read through by hand (about 30 corrections), and the recordings passed only the technical checks, not a listen. Same model, voice and settings as above; see `verification/audio/fish-s2-pro-2026-10-13/inventory.jsonl`.
 
 **6,960 more words were added on 2026-12-14** (6,576 ordinary words and 384 names): 3,904 from German Forever data (wago.tools build 1.60.1.71346, Efficient Games Forever data, and text harvested in game) and 3,056 from Retail 12.1.7 data tables on wago.tools (build 12.1.7.71401). Only single words were taken; no sentence is shipped. The glosses are machine translations (Google) corrected by rules for game terms (126 rule fixes), 398 genitive proper-name resolutions, and 176 hand corrections; they have not been reviewed word by word, and the new recordings passed only the technical checks (decoding, format, SHA256, trailing-silence check), not a listen. Same model, voice and settings as above; see `verification/audio/fish-s2-pro-2026-10-13/inventory.jsonl`.
+
+
+**163 more words were added on 2026-12-21** from a corpus diff against the current MultiLanguage German quest text (all editions) and Classic entity descriptions: of 823 candidate types the dictionary did not hold, 348 survived classification as real German words or names, and those were read through in quest context (163 kept, the rest English residue or run-together scrape artifacts). In the same pass the 1,000 most frequent entries whose gloss was identical to the German word were audited: 49 corrections (mostly genitive proper names to English possessives) and 18 removals. These 163 entries have no recordings yet - clicking them plays no sound until the next recording wave; everything recorded before is unchanged.
 
 The reader is included in this addon, so no separate voice engine is needed.
 
