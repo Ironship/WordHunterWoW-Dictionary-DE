@@ -8,7 +8,7 @@ This is a ready-made German→English glossary built from real quest text, so th
 
 ## Hand-checked core
 
-The original **73,863** Retail words were read against the quest sentence they appear in — not machine output. The pack now holds **150,157** entries. Its original **104,295** entries are preserved, with later incremental additions from the expanded public corpus and the November/December 2026 word waves added on top. The additions include 205 entries reviewed in their source context and 25 corrections to the earlier import. Other new entries use filtered machine glosses and unambiguous DE/EN source names; they have not all received individual human semantic review.
+The original **73,863** Retail words were read against the quest sentence they appear in — not machine output. The pack now holds **165,678** entries. Its original **104,295** entries are preserved, with later incremental additions from the expanded public corpus and the November/December 2026 word waves added on top. The additions include 205 entries reviewed in their source context and 25 corrections to the earlier import. Other new entries use filtered machine glosses and unambiguous DE/EN source names; they have not all received individual human semantic review.
 
 `Höllenhorde` is Fel Horde, not "Hell Horde". `bekommen` means to receive, never to become. `hinter'm` is "behind the", not "behind me".
 
@@ -32,6 +32,9 @@ Nine nonlexical entries remain excluded from audio generation. The 145 previousl
 
 
 **163 more words were added on 2026-12-21** from a corpus diff against the current MultiLanguage German quest text (all editions) and Classic entity descriptions: of 823 candidate types the dictionary did not hold, 348 survived classification as real German words or names, and those were read through in quest context (163 kept, the rest English residue or run-together scrape artifacts). In the same pass the 1,000 most frequent entries whose gloss was identical to the German word were audited: 49 corrections (mostly genitive proper names to English possessives) and 18 removals. These 163 entries have no recordings yet - clicking them plays no sound until the next recording wave; everything recorded before is unchanged.
+
+
+**15,521 more words were added later on 2026-12-21** from general German vocabulary rather than quest text: the 10,000 most frequent German lemmas (noun, verb, adjective, adverb) that the dictionary did not already hold, taken from Wiktionary with their English translations and, for nouns, their plural forms from the same source. Frequency order is from the wordfreq library's German frequency data. The 1,500 most frequent of these were read through and corrected; the rest ship with the Wiktionary glosses as they stand, with part-of-speech notes. Like the earlier wave the same day, they have no recordings yet.
 
 The reader is included in this addon, so no separate voice engine is needed.
 

@@ -157,3 +157,18 @@ from CuratedDE.jsonl were written into the curated source. The new
 entries carry status "new" where applicable and have no audio recordings
 yet; all previously shipped entries and recordings are unchanged apart
 from the audited corrections and removals above.
+
+German general-vocabulary additions, 21 December 2026:
+
+15,521 further single German words were added: 9,995 lemmas and 5,526
+plural forms (21 further candidates were already in the dictionary under
+the same key, and 5 audited lemmas with their plural were dropped as
+phrases or fragments). The lemmas are the most frequent German nouns,
+verbs, adjectives and adverbs from Wiktionary (German edition, extracted
+with Wiktextract via Kaikki; Wiktionary data is CC BY-SA 4.0 / GFDL, see
+https://kaikki.org) that the dictionary did not already hold, ranked by
+the wordfreq library's German frequency data; English glosses are the
+Wiktionary translations, with part-of-speech and gender notes from the
+same source. The 1,500 most frequent lemmas were read through and
+corrected in context-free audit passes for this project. No recordings
+exist for these entries yet.
