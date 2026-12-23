@@ -6,7 +6,7 @@
 ## Category: QuestWordHunter
 ## X-Curse-Project-ID: 1670281
 ## Author: Ironship
-## Version: 2.0.6
+## Version: 2.0.7
 ## Dependencies: WordHunterWoW-Dictionary-DE
 ## LoadOnDemand: 1
 
