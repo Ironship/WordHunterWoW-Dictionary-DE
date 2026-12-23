@@ -916,31 +916,36 @@ end
 
 SLASH_WHWVOICE1 = "/whwvoice"
 SLASH_WHWVOICE2 = "/whwv"
-SlashCmdList = SlashCmdList or {}
-SlashCmdList["WHWVOICE"] = function(input)
-  local command = (input or ""):lower():gsub("^%s+", ""):gsub("%s+$", "")
-  if command == "on" or command == "off" then
-    Addon.SetEnabled(command == "on")
-  elseif command == "words" then
-    Addon.SetWordsEnabled(not Addon.GetWordsEnabled())
-  elseif command == "demo" then
-    Addon.SetDemo(not Addon.GetDemo())
-    if Addon.GetDemo() then
-      say("stand-ins on: every quest will say something, but only the ones "
-        .. "already generated say their own words.")
+-- Never assign to global SlashCmdList itself: writing `_G.SlashCmdList = ...`
+-- taints Blizzard's slash-command table and causes ChatFrameEditBox:ParseText
+-- (via ChatFrameUtil.ImportAllListsToHash) to taint protected slash commands
+-- such as /tm (SetRaidTarget) and /run (SetAllowDangerousScripts).
+if type(SlashCmdList) == "table" then
+  SlashCmdList["WHWVOICE"] = function(input)
+    local command = (input or ""):lower():gsub("^%s+", ""):gsub("%s+$", "")
+    if command == "on" or command == "off" then
+      Addon.SetEnabled(command == "on")
+    elseif command == "words" then
+      Addon.SetWordsEnabled(not Addon.GetWordsEnabled())
+    elseif command == "demo" then
+      Addon.SetDemo(not Addon.GetDemo())
+      if Addon.GetDemo() then
+        say("stand-ins on: every quest will say something, but only the ones "
+          .. "already generated say their own words.")
+      end
+    elseif command == "stop" then
+      Addon.Stop()
+    elseif command == "config" or command == "options" then
+      if Addon.OpenSettings then Addon.OpenSettings() end
+      return
+    else
+      say(status())
+      say(engineLine())
+      say("/whwv on | off | words | demo | stop | config")
+      return
     end
-  elseif command == "stop" then
-    Addon.Stop()
-  elseif command == "config" or command == "options" then
-    if Addon.OpenSettings then Addon.OpenSettings() end
-    return
-  else
     say(status())
-    say(engineLine())
-    say("/whwv on | off | words | demo | stop | config")
-    return
   end
-  say(status())
 end
 
 -- Clicking a word in QuestWordHunter should say it. Done by wrapping the base
