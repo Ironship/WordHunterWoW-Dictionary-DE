@@ -33,13 +33,24 @@ move-folders:
   WordHunterWoW-Dictionary-DE/LoadOnDemand/Entities: WordHunterWoW-Dictionary-DE-Entities
 
 ignore:
+  - AGENTS.md
   - art
   - curseforge
   - Tools
   - QuestData/Tools
+  - QuestData/References/wrath
+  - QuestData/References/cata
+  - QuestData/References/mop-classic
+  - QuestData/References/retail/enUS_191.lua
+  - QuestData/References/retail/enUS_192.lua
+  - QuestData/References/retail/enUS_193.lua
+  - QuestData/References/retail/enUS_194.lua
+  - QuestData/source-manifest.json
   - EntityData/Tools
   - EntityData/tests
   - EntityData/Source
+  - EntityData/Variants
+  - EntityData/source-manifest.json
   - Data/cache
   - Data/CuratedDE.jsonl
   - Data/quest_ids.csv

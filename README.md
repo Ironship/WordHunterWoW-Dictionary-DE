@@ -14,7 +14,7 @@ The original **73,863** Retail words were read against the quest sentence they a
 
 ## It speaks, too
 
-Click a recorded word and hear it said. **122,049 recordings** now use the approved female voice generated locally with **Fish Audio S2 Pro**, replacing the previous Voxtral word audio. All 122,049 clips passed full decoding, mono 24 kHz format checks, file-size and SHA256 verification against the generation inventory.
+Click a recorded word and hear it said. **122,049 recordings** now use the approved female voice generated locally with **Fish Audio S2 Pro**, replacing the previous Voxtral word audio. All 122,049 clips passed full decoding, mono 24 kHz format checks, file-size and SHA256 verification against the generation inventory (as of **2.0.7**, the repository ships mono **16 kHz / 32 kbps OGG Vorbis** copies so CurseForge packages under its ~1.1 GB ceiling; the original 24 kHz masters remain preserved in git history at tag `v2.0.6`).
 
 Nine nonlexical entries remain excluded from audio generation. The 145 previously withheld word paths are now included. Dictionary translations and quest narration are unchanged.
 
@@ -94,11 +94,7 @@ Retail 12.1, Classic Era and World of Warcraft: Forever. GPL v3 — see
 
 ## Where the audio comes from, and the one rule about it
 
-`sounds/w/` in this repository is the only active master of published word
-recordings. The old Words repository is retained as history. The dictionary
-builder reads this directory directly; no audio synchronization is required.
-`Tools/put_voice_in_dictionary.py` in the sibling Tools repository refreshes
-the embedded reader and manifests, leaving word recordings untouched.
+`sounds/w/` in this repository holds the published word recordings (re-encoded to mono **16 kHz / 32 kbps OGG Vorbis** since `2.0.7` so CurseForge's packager stays under its ~1.1 GB ceiling; the original 24 kHz masters are preserved in git history at tag `v2.0.6`). The old Words repository is retained as history. The dictionary builder reads this directory directly; no audio synchronization is required. `Tools/put_voice_in_dictionary.py` in the sibling Tools repository refreshes the embedded reader and manifests, leaving word recordings untouched.
 
 Keep unconfirmed repairs in the workspace staging folder until their text and
 audio are checked. Commit approved OGG recordings together with their dictionary
